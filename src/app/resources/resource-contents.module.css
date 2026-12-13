@@ -1,0 +1,14 @@
+.sidebar { position: sticky; top: 112px; }
+.sidebar h2 { margin-bottom: 8px; font-size: 1rem; letter-spacing: 0; }
+.sidebar ul { border-left: 1px solid var(--line); list-style: none; padding: 0; margin: 0 0 12px; }
+.sidebar a { display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 5px 12px; border-radius: 4px; color: var(--muted); font-size: .9rem; }
+.sidebar a:hover { color: var(--navy); background: var(--soft); text-decoration: underline; }
+.sidebar a[aria-current='location'] { color: var(--navy); background: #e6f0f2; font-weight: 700; box-shadow: inset 3px 0 #197057; }
+.sidebar .relatedLink { padding-left: 0; color: var(--navy); font-weight: 700; }
+.sidebar svg { width: 16px; }
+
+@media (max-width: 900px) {
+  .sidebar { position: static; }
+  .sidebar ul { display: flex; flex-wrap: wrap; gap: 8px; border: 0; margin-bottom: 0; }
+  .sidebar li a { min-height: 44px; border: 1px solid var(--line); color: var(--navy); }
+}

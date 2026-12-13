@@ -18,5 +18,26 @@ function LondonSkyline() {
 
 export function CoverageSection() {
   const boroughs = ['Westminster','Camden','Islington','Hackney','Tower Hamlets','Southwark','Lambeth','Wandsworth','Ealing','Newham','Brent','Barnet','Croydon','Haringey','Lewisham','Greenwich','Hammersmith & Fulham','Kensington & Chelsea','Hounslow','Waltham Forest','Redbridge','Enfield','Bromley','Hillingdon','Harrow','Kingston upon Thames','Richmond upon Thames','Merton','Sutton','Bexley','Havering','Barking & Dagenham','City of London'];
-  return <section className={styles.section} aria-labelledby="coverage-heading"><LondonSkyline /><div className="container"><div className={styles.heading}><span className={styles.badge}><Icon name="location" />Starting in London</span><h2 id="coverage-heading">Safety enquiries <span>across London.</span></h2><p>We’re preparing our London pilot. These are the areas we’re exploring; service and postcode availability will be confirmed when you enquire.</p></div><div className={styles.panel}><ul className={styles.boroughs} aria-label="London areas we are exploring">{boroughs.map(borough => <li key={borough}><Icon name="location" /><span>{borough}</span></li>)}</ul><div className={styles.bottom}><div className={styles.prompt}><span className={styles.mapIcon}><Icon name="location" /></span><div><h3>Don’t see your area?</h3><p>Enquire with your postcode and we’ll confirm availability.</p></div></div><a className="button button-green" href="/contact">Enquire about your postcode <Icon name="arrow" /></a></div></div></div></section>;
+  return (
+    <section className={styles.section} aria-labelledby="coverage-heading">
+      <LondonSkyline />
+      <div className="container">
+        <div className={styles.heading}>
+          <span className={styles.badge}><Icon name="location" />Safety enquiries across London</span>
+          <h2 id="coverage-heading">Landlord Certificates in London: All 32 Boroughs</h2>
+          <p>Our planned service covers the 32 London boroughs and the City of London. Whether you need a gas safety record in Croydon or an HMO assessment in Hackney, share your postcode so we can check provider availability.</p>
+        </div>
+        <div className={styles.panel}>
+          <h3 id="borough-list-heading">Boroughs we cover</h3>
+          <ul className={styles.boroughs} aria-labelledby="borough-list-heading">{boroughs.map(borough => (
+            <li key={borough}><Icon name="location" /><span>{borough}</span></li>
+          ))}</ul>
+          <div className={styles.bottom}>
+            <div className={styles.prompt}><span className={styles.mapIcon}><Icon name="location" /></span><div><h3>Don’t see your area?</h3><p>Enquire with your postcode and we’ll confirm availability.</p></div></div>
+            <a className="button button-dark" href="#request">Enquire about your postcode <Icon name="arrow" /></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
 }

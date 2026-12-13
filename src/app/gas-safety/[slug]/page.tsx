@@ -1,21 +1,30 @@
 import type { Metadata } from 'next';
-import { notFound } from 'next/navigation';
-import { serviceGroups } from '@/content/services';
-import { ServiceDetailPage } from '@/components/service-detail-page';
+import { notFound, permanentRedirect } from 'next/navigation';
+import { GasSafetyPage } from '@/components/gas-safety-page';
+import { gasHubPath, gasServices } from '@/content/gas-safety';
 
-const category = "gas-safety";
-const group = serviceGroups.find(item => item.id === category)!;
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
-export function generateStaticParams() { return group.services.map(service => ({ slug: service.slug })); }
+
+export function generateStaticParams() {
+  return gasServices.flatMap(({ slug, route }) => slug === route ? [{ slug }] : [{ slug }, { slug: route }]);
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const service = group.services.find(item => item.slug === slug);
+  const service = gasServices.find(item => item.route === slug || item.slug === slug);
   if (!service) notFound();
-  return { title: `${service.name} in London | London Fire Safety Group`, description: service.body };
+  return {
+    title: service.title,
+    description: service.description,
+    alternates: { canonical: `${gasHubPath}/${service.route}` },
+  };
 }
+
 export default async function Page({ params }: Props) {
   const { slug } = await params;
-  if (!group.services.some(service => service.slug === slug)) notFound();
-  return <ServiceDetailPage category={category} slug={slug} />;
+  const service = gasServices.find(item => item.route === slug || item.slug === slug);
+  if (!service) notFound();
+  if (slug !== service.route) permanentRedirect(`${gasHubPath}/${service.route}`);
+  return <GasSafetyPage service={service} />;
 }

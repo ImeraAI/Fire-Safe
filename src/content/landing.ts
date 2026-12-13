@@ -1,6 +1,7 @@
 // Preview configuration. Contact details and live fulfilment remain to be confirmed.
 export const pilot = {
-  location: 'London', phone: '', phoneLabel: 'Phone number coming soon', email: 'info@imeraai.com',
+  location: 'London', phone: '', phoneLabel: 'Phone number coming soon', email: process.env.NEXT_PUBLIC_ENQUIRY_EMAIL?.trim() || '',
+  backBeamPrivacyUrl: 'https://www.backbeamstudio.co.uk/privacy',
   services: [
     { name: 'Fire safety', id: 'fire-safety', detail: 'Assessments, doors, alarms and protective equipment.', icon: 'shield' },
     { name: 'Electrical safety', id: 'electrical-safety', detail: 'Fixed wiring inspections and appliance testing.', icon: 'shield' },

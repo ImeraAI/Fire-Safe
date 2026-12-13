@@ -1,6 +1,6 @@
-# London Fire Safety Group — powered by Mango
+# London Fire Safety Group — powered by BackBeam
 
-Local Next.js preview for London fire and property safety enquiries, powered by Mango.
+Local Next.js preview for London fire and property safety enquiries, powered by BackBeam.
 
 ## Run
 
@@ -25,14 +25,14 @@ Visit the local URL printed by Next.js. Validation: `npm run build` and `npm run
 - `src/components/lead-form.tsx`: local callback prototype.
 - `src/content/landing.ts`: phone settings, main categories, process and FAQs.
 - `src/content/services.ts`: safety service categories, card content and individual service details.
-- `public/images/`: user-supplied London logo, Mango logo and hero photo.
+- `public/images/`: user-supplied London logo, BackBeam credit and hero photo.
 
 The hero follows the supplied Maverick screenshot composition. Lower sections follow the London Safety Checks information layout with original pilot copy and the supplied green/navy branding.
 
 ## Preview boundaries
 
 - The callback form validates locally and explicitly reports that no request was sent. It does not transmit or store contact details.
-- The contact email (info@imeraai.com) and phone availability are configured in `src/content/landing.ts`.
+- Set `NEXT_PUBLIC_ENQUIRY_EMAIL` to enable the public contact email. Phone availability is configured in `src/content/landing.ts`.
 - Detailed service categories are proposals; the catalogue states that availability and provider details need confirmation.
 - No competitor ratings, testimonials, prices, registrations or contact details are attributed to this business.
 - Search indexing is disabled for the draft. No hosting deployment has been made.

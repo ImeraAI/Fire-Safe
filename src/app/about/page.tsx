@@ -1,21 +1,21 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import { Header, Footer, FinalCta, PoweredByMango } from '@/components/landing-sections';
+import { Header, Footer, FinalCta, PoweredByBackBeam } from '@/components/landing-sections';
 import { Icon } from '@/components/icon';
 import { serviceCards, serviceGroups } from '@/content/services';
 import { ServiceCardStrip } from './service-card-strip';
 import styles from './page.module.css';
 
 export const metadata: Metadata = {
-  title: 'About Us | London Fire Safety Group · Powered by Mango',
-  description: 'Meet London Fire Safety Group: a focused approach to fire assessments, inspections and property safety enquiries across London, powered by Mango.',
+  title: 'About Us | London Fire Safety Group · Powered by BackBeam',
+  description: 'Meet London Fire Safety Group: a focused approach to fire assessments, inspections and property safety enquiries across London, powered by BackBeam.',
 };
 
 const principles = [
   { icon: 'people', title: 'People before process', body: 'Every building is used differently. We start with the people, activities and practical details that shape your property safety needs.' },
   { icon: 'shield', title: 'Clarity before commitment', body: 'Know the scope, price, availability and provider before you agree to a booking. A clear next step matters more than a rushed promise.' },
   { icon: 'building', title: 'The whole picture', body: 'Fire precautions, electrical checks and gas safety often need planning together. Share your existing reports and outstanding actions in one conversation.' },
-  { icon: 'phone', title: 'Technology with a purpose', body: 'Mango gathers the practical details so your enquiry can move forward. The goal is simple: make asking for help feel easier.' },
+  { icon: 'phone', title: 'Technology with a purpose', body: 'The planned BackBeam-powered assistant will gather the practical details so your enquiry can move forward. The goal is simple: make asking for help feel easier.' },
 ];
 
 const serviceCount = serviceGroups.reduce((count, group) => count + group.services.length, 0);
@@ -29,9 +29,9 @@ export default function AboutPage() {
           <span className="eyebrow">ABOUT LONDON FIRE SAFETY GROUP</span>
           <h1>Safer buildings.<br /><span>Clearer next steps.</span></h1>
           <p>A home, a shared building or a busy workplace. Understanding your property’s safety needs starts with asking the right questions.</p>
-          <p>London Fire Safety Group brings fire and property safety enquiries together, powered by Mango and shaped around the people responsible for the premises.</p>
+          <p>London Fire Safety Group brings fire and property safety enquiries together, powered by BackBeam and shaped around the people responsible for the premises.</p>
           <a className="button button-dark" href="/contact">Let’s talk about your property <Icon name="arrow" /></a>
-          <PoweredByMango />
+          <PoweredByBackBeam />
         </div>
         <figure className={styles.heroPhoto}>
           <Image src="/images/london-fire-safety-hero-navy-red.png" alt="Fire safety professional handling a hose beside a London Fire Safety Group vehicle" fill sizes="(max-width: 760px) 100vw, 50vw" preload />

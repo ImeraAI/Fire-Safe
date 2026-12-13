@@ -1,21 +1,25 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { serviceGroups } from '@/content/services';
-import { ServiceDetailPage } from '@/components/service-detail-page';
+import { FireSafetyPage } from '@/components/fire-safety-page';
+import { fireServices, getFireService } from '@/content/fire-safety';
 
-const category = "fire-safety";
-const group = serviceGroups.find(item => item.id === category)!;
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
-export function generateStaticParams() { return group.services.map(service => ({ slug: service.slug })); }
+
+export function generateStaticParams() {
+  return fireServices.map(({ slug }) => ({ slug }));
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const service = group.services.find(item => item.slug === slug);
+  const service = getFireService(slug);
   if (!service) notFound();
-  return { title: `${service.name} in London | London Fire Safety Group`, description: service.body };
+  return { title: service.title, description: service.description };
 }
+
 export default async function Page({ params }: Props) {
   const { slug } = await params;
-  if (!group.services.some(service => service.slug === slug)) notFound();
-  return <ServiceDetailPage category={category} slug={slug} />;
+  const service = getFireService(slug);
+  if (!service) notFound();
+  return <FireSafetyPage service={service} />;
 }
