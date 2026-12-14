@@ -1,114 +1,133 @@
-export const propertyChecks = [
-  ['Private rented home', 'Gas safety check every 12 months where gas safety duties apply, an EICR at least every five years, smoke alarms on every storey used as living accommodation, carbon monoxide alarms where required, and an EPC rated E or above where the minimum standard applies, unless exempt.'],
-  ['House in multiple occupation (HMO)', 'The applicable rented-home checks plus a fire risk assessment for shared areas. Fire doors, emergency lighting and alarm testing may also be needed. Check the council’s licence conditions.'],
-  ['Block of flats (shared areas)', 'Fire risk assessment and suitable fire door checks, plus emergency lighting and fire alarm testing where fitted. Check for asbestos management duties in applicable buildings.'],
-  ['Shop, office or other business', 'Fire risk assessment, with alarms, extinguishers and emergency lighting as needed. Maintain fixed wiring and portable equipment safely and check whether asbestos management applies.'],
-  ['Owner-occupied home', 'Keep suitable smoke, heat and carbon monoxide alarms working. Arrange regular gas appliance maintenance and consider an electrical inspection about every ten years, or earlier if advised.'],
-];
+export const safetyIntro = "Plain-English guides to the fire, electrical and gas checks that London landlords, agents, businesses and homeowners need: who needs each check, how often, and what you receive. Use this page to work out what applies to your property, then open the service page for details. The rules below are for England, so check current GOV.UK guidance for your property.";
+export const safetyReview = "Reviewed by [name and qualification] · Last reviewed [date]";
 
-export const inspectionChecks = [
-  ['Gas safety check', 'Every 12 months where required', 'Gas Safe registered engineer', 'Landlord Gas Safety Record'],
-  ['Residential EICR', 'At least every five years for covered rented homes, or sooner if specified', 'Qualified person competent in inspection and testing', 'Electrical Installation Condition Report'],
-  ['Fire risk assessment', 'Review regularly and after significant changes', 'Responsible person or competent assessor', 'Written assessment and action plan'],
-  ['Fire door inspection', 'Quarterly for communal doors and best endeavours annually for flat entrance doors in qualifying blocks above 11 m', 'Responsible person or competent inspector, depending on scope', 'Door-by-door check records or inspection report'],
-  ['Fire alarm', 'Typically a weekly call-point test and six-monthly servicing', 'Designated tester and competent service engineer', 'Test or service record'],
-  ['Emergency lighting', 'Typically monthly function tests and an annual full-duration test', 'Designated tester and competent engineer', 'Test record and logbook entry'],
-  ['Fire extinguishers', 'Typically annual servicing', 'Competent engineer', 'Service record and labels'],
-  ['PAT testing', 'Risk-based schedule with no blanket annual requirement', 'Competent tester', 'Test record for each item tested'],
-  ['Asbestos management survey', 'Survey as needed. Review the management plan and register at least annually where the duty applies', 'Competent surveyor and an accredited laboratory for samples', 'Survey report to inform the asbestos register'],
-];
+export const propertyChecks = {
+  headings: ["Property", "Usual checks"],
+  rows: [
+    ["Rented home (private landlord, England)", "Gas safety check every 12 months where there is gas, an EICR at least every 5 years, working smoke alarms on every storey, carbon monoxide alarms where there is a fixed combustion appliance, and an EPC rated E or above"],
+    ["HMO", "All of the above, plus a fire risk assessment. Many HMOs also need fire door inspections, emergency lighting and alarm testing, and council licence conditions can add more"],
+    ["Block of flats (shared areas)", "Fire risk assessment, fire door checks, emergency lighting where fitted, fire alarm testing, and asbestos management for older buildings"],
+    ["Shop, office or other business premises", "Fire risk assessment, alarms, extinguishers and emergency lighting, a commercial EICR, PAT testing, and asbestos management for older buildings"],
+    ["Homeowner", "Working smoke, heat and carbon monoxide alarms, a yearly gas check (recommended), and an electrical inspection about every 10 years (recommended)"],
+  ],
+};
+
+export const inspectionChecks = {
+  headings: ["Check", "How often", "Who issues it", "What you receive"],
+  rows: [
+    ["Gas safety check", "Every 12 months", "Gas Safe registered engineer", "Landlord Gas Safety Record"],
+    ["Residential EICR", "At least every 5 years", "Qualified electrician", "Electrical Installation Condition Report"],
+    ["Fire risk assessment", "Reviewed regularly, often yearly", "Competent assessor", "Written report and action plan"],
+    ["Fire door inspection", "Quarterly or yearly in buildings over 11 metres, otherwise as your assessment says", "Trained inspector", "Door-by-door report"],
+    ["Fire alarm", "Weekly call point test, service every 6 months", "Fire alarm engineer", "Test or service record"],
+    ["Emergency lighting", "Monthly test, full-duration test yearly", "Competent engineer", "Test record and log book entry"],
+    ["Fire extinguishers", "Yearly", "Competent engineer", "Service record and labels"],
+    ["PAT testing", "No fixed interval", "Competent tester", "Test record per item"],
+    ["Asbestos management survey", "Survey once, register reviewed regularly", "Surveyor and laboratory", "Survey report and register"],
+  ],
+};
+
+export const inspectionNote = "For typical prices, see our Cost Guides.";
+export const landlordNote = "Keep your renewal dates together with property safety management, or see answers to common questions on our FAQs page.";
 
 export const landlordChecklist = [
-  ['Gas safety record', 'Arrange a check every 12 months where required. Give existing tenants the record within 28 days of the check and new tenants a copy before they move in.'],
-  ['Electrical report (EICR)', 'Arrange an inspection at least every five years, or sooner if the report specifies. Give tenants the report and complete required remedial work within 28 days or the shorter period stated.'],
-  ['Energy Performance Certificate (EPC)', 'An EPC usually lasts ten years. Where minimum energy standards apply, aim for rating E or above unless you have a valid exemption. The government plans a higher standard equivalent to EPC C from October 2030.'],
-  ['Smoke and carbon monoxide alarms', 'Fit a smoke alarm on each storey used as living accommodation. Fit a CO alarm in any room used as living accommodation that contains a fixed combustion appliance, excluding gas cookers. Check the required alarms at the start of each new tenancy.'],
-  ['Fire risk assessment', 'Check the duties that apply to HMOs and the shared areas of multi-occupied residential buildings. Record and regularly review any required assessment.'],
-  ['Records and renewals', 'Keep copies of certificates, inspection reports and evidence of remedial work. Set reminders before the next due dates.'],
+  ["Gas safety record", "every 12 months where there are gas appliances. Give existing tenants a copy within 28 days and new tenants a copy before they move in."],
+  ["EICR", "at least every five years. Give tenants a copy and complete any required repairs within 28 days, or sooner if the report says so."],
+  ["EPC", "rated E or above, valid for ten years. The government plans to raise the minimum to C from October 2030."],
+  ["Alarms", "at least one smoke alarm on every storey used as living space, carbon monoxide alarms where there is a fixed combustion appliance, and a test at the start of each tenancy."],
+  ["Fire risk assessment", "needed for HMOs and the shared areas of multi-occupied buildings."],
+  ["Records", "keep every certificate and diarise each renewal date."],
 ];
 
 export const safetyGuideGroups = [
   {
-    id: 'fire', title: 'Fire Safety Guides', icon: 'shield', hub: '/fire-safety', hubLabel: 'Explore fire safety services',
+    id: "fire", title: "Fire Safety Guides", icon: "shield", hub: "/fire-safety",
+    hubCopy: "For an overview of all fire services, see our fire safety hub.",
     guides: [
       {
-        title: 'Fire Risk Assessment', href: '/fire-safety/fire-risk-assessment',
-        body: 'A fire risk assessment looks at hazards, escape routes and existing precautions. The responsible person must arrange one where the fire safety rules apply, including most non-domestic premises and common parts of multi-occupied buildings. Review it regularly and after significant changes. You receive a written assessment and action plan.',
+        title: "Fire Risk Assessment", href: "/fire-safety/fire-risk-assessment",
+        body: "A fire risk assessment is a written review of fire hazards, escape routes and the precautions in place. The responsible person must have one for most non-domestic premises and the shared areas of multi-occupied residential buildings, including HMOs. It should be reviewed regularly and after any change to the building. You receive a written report and action plan, not an official certificate. Read more on our fire risk assessment page.",
       },
       {
-        title: 'Fire Door Inspection', href: '/fire-safety/fire-door-inspection',
-        body: 'Fire doors slow the spread of fire and smoke along escape routes. In qualifying blocks of flats with a top storey more than 11 metres above ground, check communal doors at least quarterly and use best endeavours to check flat entrance doors annually. Elsewhere, follow the applicable duties and assessment. A technical inspection records defects and recommended repairs door by door.',
+        title: "Fire Door Inspection", href: "/fire-safety/fire-door-inspection",
+        body: "Fire doors hold back fire and smoke so people can escape. In residential buildings over 11 metres, communal fire doors should be checked at least every three months and flat entrance doors at least yearly. Elsewhere, your fire risk assessment sets the interval. The inspector gives a door-by-door report listing defects and repairs. Read more on our fire door inspection page.",
       },
       {
-        title: 'Fire Extinguisher Servicing', href: '/fire-safety/fire-extinguisher-servicing',
-        body: 'Keep extinguishers in working order with regular visual checks and servicing by a competent person, typically once a year. Many water, foam and powder units have an extended service around five years. CO₂ units commonly need an overhaul around ten years. Confirm the schedule for the equipment and keep the service record and labels.',
+        title: "Fire Extinguisher Servicing", href: "/fire-safety/fire-extinguisher-servicing",
+        body: "Extinguishers must be kept in efficient working order. Most are serviced once a year by a competent engineer. Water, foam and powder units also need an extended service about every five years, and CO2 units a pressure test about every ten. Check them visually each month. You receive a service record, and each unit gets a label. Read more on our fire extinguisher servicing page.",
       },
       {
-        title: 'Fire Alarm Installation and Testing', href: '/fire-safety/fire-alarm-installation-testing',
-        body: 'Fire alarms give people early warning. For a typical commercial system, test a different manual call point each week and arrange servicing by a competent person at least every six months. For a new system, ask for the design, installation and commissioning documents at handover.',
+        title: "Fire Alarm Installation and Testing", href: "/fire-safety/fire-alarm-installation-testing",
+        body: "A fire alarm gives early warning in shared areas and commercial premises. Test a manual call point weekly, using a different one each time, and have the system serviced by an engineer at least every six months. A new system should be handed over with design, installation and commissioning certificates. Read more on our fire alarm installation and testing page.",
       },
       {
-        title: 'Emergency Lighting', href: '/fire-safety/emergency-lighting',
-        body: 'Emergency lighting illuminates escape routes if the mains power fails. Typical schedules include a short monthly function test and an annual full-duration test, often three hours. Keep the results in the logbook and ask for handover documentation for a new system.',
+        title: "Emergency Lighting", href: "/fire-safety/emergency-lighting",
+        body: "Emergency lighting lights escape routes when the mains power fails. Do a short function test monthly and a full-duration test, commonly three hours, once a year, and record every result in the log book. A new installation is handed over with a completion certificate. Read more on our emergency lighting page.",
       },
       {
-        title: 'Smoke and Heat Alarms', href: '/fire-safety/smoke-heat-alarms',
-        body: 'Smoke alarms suit circulation spaces such as hallways and landings. Heat alarms are recommended for kitchens. Relevant landlords in England must provide a smoke alarm on every storey used as living accommodation and check required alarms work at the start of a new tenancy. Interlinked alarms sound together when one activates.',
+        title: "Smoke and Heat Alarms", href: "/fire-safety/smoke-heat-alarms",
+        body: "Fit smoke alarms in hallways, landings and living rooms, and a heat alarm in the kitchen. Private landlords in England must fit at least one smoke alarm on every storey used as living space and test alarms at the start of each tenancy. Mains alarms can be interlinked so they all sound together. Read more on our smoke and heat alarms page.",
       },
       {
-        title: 'Fire Strategy Report', href: '/fire-safety/fire-strategy-report',
-        body: 'A fire strategy sets out how the building design addresses fire safety. It can support building control submissions for new buildings, conversions and major changes. A fire risk assessment deals with hazards and precautions in a building already in use.',
+        title: "Fire Strategy Report", href: "/fire-safety/fire-strategy-report",
+        body: "A fire strategy report is a written plan, prepared at design stage, showing how a building keeps people safe in a fire. It is used for new builds, conversions and major changes, and by building control. It differs from a fire risk assessment, which covers a building already in use. Read more on our fire strategy report page.",
       },
     ],
   },
   {
-    id: 'electrical', title: 'Electrical Safety Guides', icon: 'bolt', hub: '/electrical-safety', hubLabel: 'Explore electrical safety services',
+    id: "electrical", title: "Electrical Safety Guides", icon: "bolt", hub: "/electrical-safety",
+    hubCopy: "For an overview of all electrical services, see our electrical safety hub.",
     guides: [
       {
-        title: 'Residential EICR', href: '/electrical-safety/residential-eicr',
-        body: 'An EICR reports on the condition of fixed wiring. Landlords covered by the rules in England need an inspection at least every five years, or sooner if specified. C1 and C2 observations make the report unsatisfactory. Under the current reporting standard, C3 recommends improvement and FI advises further investigation. If you have an older report, check the requirements recorded by the inspector.',
+        title: "Residential EICR", href: "/electrical-safety/residential-eicr",
+        body: "An EICR is an inspection and test of a property’s fixed wiring. Landlords in England must have one at least every five years, give tenants a copy and complete any required repairs within 28 days. Codes C1, C2 and FI make a report unsatisfactory, while C3 is improvement advice. Read more on our residential EICR page.",
       },
       {
-        title: 'Commercial EICR', href: '/electrical-safety/commercial-eicr',
-        body: 'Businesses must keep electrical installations safe. An EICR records their condition and any faults. About five years for offices and shops and three years for some industrial premises are common starting points. Agree a schedule based on the installation, use, previous findings and any lease or insurance requirements.',
+        title: "Commercial EICR", href: "/electrical-safety/commercial-eicr",
+        body: "Business premises must keep their electrical installation safe, and an EICR is the usual evidence. There is no fixed legal interval. About every five years for offices and shops and about every three years for industrial premises is a common guide, or as your insurer or lease requires. Read more on our commercial EICR page.",
       },
       {
-        title: 'PAT Testing', href: '/electrical-safety/pat-testing',
-        body: 'Portable appliance testing helps check the safety of items such as kettles, tools and extension leads. Set a schedule based on what is used, how it is handled and the likelihood of damage. Check any applicable licence, insurance or sector requirements.',
+        title: "PAT Testing", href: "/electrical-safety/pat-testing",
+        body: "PAT testing inspects and tests portable appliances that plug into a socket. No law names it, but it is the usual way to show supplied appliances are safe, and HMO licences and insurers often ask for it. How often depends on the equipment and how it is used. Read more on our PAT testing page.",
       },
       {
-        title: 'Consumer Unit Replacement', href: '/electrical-safety/consumer-unit-replacement',
-        body: 'A consumer unit, or fuse box, controls and protects the circuits. Replacement is notifiable work in England. Ask a competent electrician about testing, the Electrical Installation Certificate and the notification process. Use the EICR and the electrician’s assessment to decide whether replacement is needed.',
+        title: "Consumer Unit Replacement", href: "/electrical-safety/consumer-unit-replacement",
+        body: "A consumer unit (fuse box) controls and protects your circuits. Replacing one is notifiable work for a registered electrician, who tests the installation and issues an Electrical Installation Certificate. Rewirable fuses, no RCD protection or an EICR recommendation are common reasons to replace. Read more on our consumer unit replacement page.",
       },
     ],
   },
   {
-    id: 'gas', title: 'Gas Safety Guides', icon: 'flame', hub: '/gas-safety', hubLabel: 'Explore gas safety services',
+    id: "gas", title: "Gas Safety Guides", icon: "flame", hub: "/gas-safety",
+    hubCopy: "For an overview of gas services, see our gas safety hub.",
     guides: [
       {
-        title: 'Gas Safety Check', href: '/gas-safety/gas-safety-checks',
-        body: 'A Gas Safe registered engineer checks the gas appliances and flues covered by the landlord’s duty every 12 months. Landlords must also maintain gas fittings and installation pipework safely. The engineer issues a Landlord Gas Safety Record. Give it to existing tenants within 28 days and to new tenants before they move in.',
+        title: "Gas Safety Check", href: "/gas-safety/gas-safety-checks",
+        body: "Landlords must have every gas appliance, flue and pipe they supply checked every 12 months by a Gas Safe registered engineer. The check produces the Landlord Gas Safety Record. Give existing tenants a copy within 28 days and new tenants a copy before they move in. Read more on our gas safety check page.",
       },
       {
-        title: 'Carbon Monoxide Alarms', href: '/gas-safety/carbon-monoxide-alarms',
-        body: 'Relevant landlords in England must fit a CO alarm in any room used as living accommodation containing a fixed combustion appliance, excluding gas cookers. Check that the required alarms work at the start of each new tenancy. Keep up with gas safety checks and appliance maintenance as well.',
+        title: "Carbon Monoxide Alarms", href: "/gas-safety/carbon-monoxide-alarms",
+        body: "In England, landlords must fit a carbon monoxide alarm in any room used as living space with a fixed combustion appliance, apart from a gas cooker, and test it at the start of each tenancy. An alarm warns you if carbon monoxide is present, but it does not replace a gas safety check. Read more on our carbon monoxide alarms page.",
       },
     ],
   },
   {
-    id: 'surveys', title: 'Property Surveys and Safety Management Guides', icon: 'building', hub: '/property-surveys', hubLabel: 'Explore property surveys',
+    id: "surveys", title: "Property Surveys and Safety Management Guides", icon: "building", hub: "/property-surveys",
+    hubCopy: "For an overview, see our property surveys hub.",
     guides: [
       {
-        title: 'Asbestos Management Survey', href: '/property-surveys/asbestos-management-survey',
-        body: 'The duty to manage asbestos applies to non-domestic premises and common parts of multi-occupancy residential buildings where relevant. A competent surveyor locates and assesses suspected materials and takes samples where appropriate. Use the survey report to prepare or update the asbestos register and management plan.',
+        title: "Asbestos Management Survey", href: "/property-surveys/asbestos-management-survey",
+        body: "The duty holder of non-domestic buildings and the shared areas of residential buildings must manage asbestos, which starts by finding out whether it is there. A management survey locates and records suspected asbestos materials without disturbing them. You receive a report that feeds your asbestos register. Read more on our asbestos management survey page.",
       },
       {
-        title: 'Property Safety Management', href: '/property-surveys/property-safety-management',
-        body: 'Track which fire, electrical, gas and asbestos checks apply to each property. Keep renewal dates, certificates and follow-up actions together. This helps owners and agents manage safety work alongside their wider lettings responsibilities.',
+        title: "Property Safety Management", href: "/property-surveys/property-safety-management",
+        body: "Property safety management means arranging and tracking the safety checks a property needs, such as gas, electrical, fire and asbestos, and keeping certificates and renewal dates in one place. It differs from lettings management, which covers rent, tenants and repairs. Read more on our property safety management page.",
       },
     ],
   },
-];
+] as const;
+
+export const certificateCopy = "Each certificate has its own renewal date, so one missed date is easy. Keep a single schedule per property, set reminders weeks ahead and store copies together. Give tenants the documents they are due, and keep each gas safety record for at least two years. Ask every provider what certificate or report they issue before you rely on it.";
+export const safetyQuote = "Tell us your postcode, building type and the checks you need. We connect you with suitable providers, and scope and price are agreed before any work is booked. The provider carries out the work and issues the certificate or report. Get a quote or see typical prices in our Cost Guides.";
 
 export const safetyGuideSources = [
   ['Landlord gas safety duties', 'https://www.hse.gov.uk/gas/domestic/faqlandlord.htm'],

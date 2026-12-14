@@ -1,14 +1,42 @@
 .sidebar { position: sticky; top: 112px; }
 .sidebar h2 { margin-bottom: 8px; font-size: 1rem; letter-spacing: 0; }
-.sidebar ul { border-left: 1px solid var(--line); list-style: none; padding: 0; margin: 0 0 12px; }
+.sidebar ul { list-style: none; padding: 0; margin: 0 0 12px; }
 .sidebar a { display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 5px 12px; border-radius: 4px; color: var(--muted); font-size: .9rem; }
-.sidebar a:hover { color: var(--navy); background: var(--soft); text-decoration: underline; }
-.sidebar a[aria-current='location'] { color: var(--navy); background: #e6f0f2; font-weight: 700; box-shadow: inset 3px 0 #197057; }
+.sidebar a:hover { color: #197057; text-decoration: underline; text-underline-offset: 5px; }
+.sidebar a[aria-current='location'] { color: #197057; font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
 .sidebar .relatedLink { padding-left: 0; color: var(--navy); font-weight: 700; }
 .sidebar svg { width: 16px; }
+
+.panel {
+  top: 115px;
+  max-height: calc(100dvh - 135px);
+  overflow: auto;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #f7fafb;
+}
+.panel h2 { margin: 1px 7px 9px; }
+.panel ul { border-left: 0; margin-bottom: 4px; }
+.panel a { min-height: 35px; padding: 5px 10px; }
+.panel .relatedLink { padding-inline: 10px; border-top: 1px solid var(--line); border-radius: 0; }
+.panel a:focus-visible, .mobileContents summary:focus-visible { outline-offset: -3px; }
+.mobileContents { display: none; }
+
+@media (pointer: coarse) {
+  .panel a { min-height: 44px; }
+}
 
 @media (max-width: 900px) {
   .sidebar { position: static; }
   .sidebar ul { display: flex; flex-wrap: wrap; gap: 8px; border: 0; margin-bottom: 0; }
-  .sidebar li a { min-height: 44px; border: 1px solid var(--line); color: var(--navy); }
+  .sidebar li a { min-height: 44px; }
+  .panel { max-height: none; overflow: visible; padding: 0; }
+  .panel .desktopContents { display: none; }
+  .mobileContents { display: block; padding: 0 12px; border: 0; }
+  .mobileContents summary { display: flex; min-height: 48px; justify-content: space-between; gap: 12px; padding: 7px 3px; }
+  .mobileContents summary::after { content: ''; width: 8px; height: 8px; margin-right: 4px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  .mobileContents[open] summary::after { transform: rotate(225deg); }
+  .mobileContents ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 8px; }
+  .mobileContents a { min-height: 44px; }
 }

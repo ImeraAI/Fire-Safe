@@ -1,0 +1,95 @@
+export const about = {
+  eyebrow: "About London Fire Safety Group",
+  title: "About London Fire Safety Group | Property Safety in London",
+  description: "About London Fire Safety Group: who we are, how we check providers, and how we arrange and coordinate fire, gas, electrical and survey checks across London.",
+  heading: "Property safety checks, arranged and coordinated in one place.",
+  intro: "London Fire Safety Group helps property owners, landlords, managing agents and businesses across London arrange fire, gas, electrical and survey checks with independent providers. We make the enquiry and coordination process simpler, so you reach the right professionals without managing it alone.",
+  trust: "Company No. 17096331 · Enquiries taken 24/7 · Provider licences checked before onboarding · No payment when you enquire",
+  who: ["London Fire Safety Group is a technology-enabled property safety enquiry and coordination platform operated by BACKBEAM LTD. BACKBEAM LTD is the parent company and core technology provider behind the platform, supplying the infrastructure that supports how enquiries are handled and coordinated.", "We bring customers and independent providers together. We help you identify the service you need, share the right information and arrange the next steps, and we are clear about who is doing the work and where responsibility sits."],
+  why: "Arranging property safety work means understanding different requirements, finding an appropriately qualified provider, and coordinating the work and its paperwork. We exist to make that process clearer and easier to manage, by connecting each requirement with a suitable provider and keeping you informed throughout.",
+  whatWeDo: [
+    "Answer your enquiry and capture the details of your property and the service you need",
+    "Identify a suitable independent provider from our network",
+    "Coordinate the next steps between you and the provider",
+    "Remain a point of contact for coordination and service-related concerns on jobs arranged through us",
+  ],
+  whatWeDontDo: "London Fire Safety Group does not carry out inspections, installations, maintenance or remedial work in its personal capacity, and we do not issue certificates or technical reports by ourselves ‘London Fire & Safety Group’. We are not the London Fire Brigade, a public body, or an inspection or certification body. An enquiry is not a booking, and no work starts until the scope, price and arrangements have been confirmed.",
+  steps: [
+    "Tell us what you need. Contact us with details of your property and the service you want to arrange.",
+    "We capture and route your enquiry. Our AI assistant answers inbound calls immediately, captures the details and generates a call summary. The summary is routed to the relevant team, and a member of our team follows up with you.",
+    "We identify a suitable provider. We use the information you give us to identify an appropriate independent provider from our network, taking account of the nature of the work and the provider’s credentials.",
+    "The provider confirms and carries out the work. The independent provider confirms the scope and arrangements with you and, if the job goes ahead, carries out the technical work.",
+    "Documentation and follow-up. The provider responsible for the work supplies the applicable report or certificate. We remain a point of contact for coordination and service-related concerns about jobs arranged through us.",
+  ],
+  serviceInformation: [
+    [
+      "How We Check Our Providers",
+      [
+        "We take provider checks seriously. Before onboarding a provider, our team checks the relevant licences and credentials and cross-checks them with the issuing authority. The aim is to help ensure that providers introduced through the platform meet the requirements for the services they offer.",
+        "Checks are carried out in relation to the provider and the specific service, because requirements differ by type of work. For example, gas work must be done by a Gas Safe registered engineer, and you can check any engineer on the Gas Safe Register.",
+        "Provider checks are not a guarantee of work quality, statutory compliance or a particular outcome. Before work begins, confirm the scope, the provider’s details and any service-specific requirements.",
+      ],
+    ],
+    [
+      "Who Does the Work and Who Certifies It",
+      ["The independent provider that accepts the job is responsible for carrying out the agreed technical work and for arranging or issuing the applicable certificate, report or other documentation. This is done through the relevant qualified person, competent body or certification scheme, where required. The issuing route depends on the service.", "Any certificate or report is the responsibility of the provider or issuing body named on that document, not London Fire Safety Group or BACKBEAM LTD."],
+    ],
+    [
+      "Service Quality and Complaints",
+      [
+        "For jobs arranged through us, we take responsibility for coordinating the customer journey, monitoring service quality and helping to resolve service-related concerns. If you raise a concern, we act as your point of contact and work with the appointed provider to understand what happened and pursue an appropriate resolution.",
+        "The provider remains responsible for the technical work it carries out, its professional obligations, and the accuracy and validity of any report or certificate it issues. Our coordination and complaints support does not replace the provider’s own legal or professional responsibilities.",
+        "To raise a concern, email info@backbeam.com with your name, the property postcode and a short description of the issue. We aim to address concerns as quickly as possible.",
+      ],
+    ],
+    [
+      "Availability and Response",
+      ["Our enquiry channel is designed to be available 24 hours a day, 7 days a week. Inbound calls are answered immediately by our AI assistant, which captures your requirements, generates a summary and routes it to the relevant team for prompt handling.", "Immediate call answering does not mean that a provider, appointment, emergency response or completed service is guaranteed immediately. Availability and resolution times depend on the request and on the provider’s capacity. In an emergency, call 999. For a gas leak, call the National Gas Emergency Service on 0800 111 999."],
+    ],
+    [
+      "Technology and the Role of AI",
+      ["We use technology to make enquiries easier to handle and information easier to route. Our AI assistant answers inbound calls, captures key details, creates a summary and passes the enquiry to the right team. This helps our team understand what you need and decide the next step.", "AI supports communication and workflow. It does not replace a qualified professional’s technical assessment, determine statutory compliance or issue certificates. Technical decisions and the work itself stay with the independent provider carrying out the job."],
+    ],
+    [
+      "Your Information and Privacy",
+      ["We do not sell customer data. We keep a limited set of information to manage enquiries and maintain service history, currently your name, telephone number and details of previous jobs, for up to one year. Where it is needed to coordinate a service you have requested, relevant enquiry or job information may be shared with the independent provider being considered for, or carrying out, the work.", "Our privacy notice explains what personal information we collect, why we use it, who it may be shared with, how long we keep it and how you can exercise your data protection rights."],
+    ],
+  ],
+  principles: [
+    ["People Before Process", "We start by understanding your situation and your property, then help you find a practical next step."],
+    ["Clarity Before Commitment", "We aim to make the process, the provider’s role, the scope and the expectations clear before you commit to any work."],
+    ["The Whole Picture", "Property safety often involves several services and professionals. We help you manage them through one point of coordination."],
+    ["Technology With a Purpose", "We use technology and AI to make enquiries easier to handle and information easier to route, while technical work stays with qualified professionals."],
+  ],
+  services: [
+    ["Fire Safety", "risk assessments, fire doors, alarms, extinguishers, emergency lighting and fire strategy reports"],
+    ["Electrical Safety", "EICR reports, PAT testing and consumer unit replacement"],
+    ["Gas Safety", "gas safety checks, landlord records and carbon monoxide alarms"],
+    ["Property Surveys", "asbestos management surveys and property safety management"],
+  ],
+  coverage: "We arrange checks across all 32 London boroughs and the City. Enter your postcode on our homepage and we confirm availability for your area.",
+  faqs: [
+    ["Who is the London Fire Safety Group?", "A technology-enabled property safety enquiry and coordination platform operated by BACKBEAM LTD. We connect property owners, landlords, managing agents and businesses across London with independent providers for fire, gas, electrical and survey checks."],
+    ["Are you the London Fire Brigade?", "No. The London Fire Brigade is the public emergency and enforcement service. We are a private company that arranges and coordinates property safety checks. In an emergency, always call 999."],
+    ["Do you carry out the work yourselves?", "No. An independent provider carries out the work. We arrange and coordinate the process and remain your point of contact for service-related concerns."],
+    ["Who issues the certificate or report?", "The provider that carries out the work, through the relevant qualified person, competent body or certification scheme. The London Fire Safety Group does not issue certificates or technical reports."],
+    ["How do you check providers?", "Before onboarding, our team checks the relevant licences and credentials and cross-checks them with the issuing authority. Gas work must be done by a Gas Safe registered engineer, which you can verify on the Gas Safe Register. Checks are not a guarantee of outcome."],
+    ["Will I speak to a person or an AI assistant?", "Both. Our AI assistant answers inbound calls immediately, captures your details and passes a summary to our team, who follow up with you. The assistant does not carry out technical assessments or issue certificates."],
+    ["How is my information used?", "We use it to handle your enquiry and coordinate the service you request, and we share relevant details with the provider being considered for the work. We do not sell customer data. Our privacy notice has the full details."],
+    ["How do I make a complaint?", "Email info@backbeam.com with your name, the property postcode and a short description of the issue. We act as your point of contact and work with the provider to reach a resolution."],
+  ],
+  contact: [
+    "Email: info@backbeam.com",
+    "Enquiries: taken 24 hours a day, 7 days a week",
+    "Registered office: Flat 4, Aspects, 1 Throwley Way, Sutton, Surrey, SM1 4FD, United Kingdom",
+    "Tell us your postcode, building type and the checks you need. There is no payment when you enquire.",
+  ],
+  company: [
+    ["Brand", "London Fire Safety Group"],
+    ["Operated by", "BACKBEAM LTD"],
+    ["Company number", "17096331"],
+    ["Registered in", "England and Wales"],
+    ["Registered office", "Flat 4, Aspects, 1 Throwley Way, Sutton, Surrey, SM1 4FD, United Kingdom"],
+  ],
+  companySummary: "London Fire Safety Group is operated by BACKBEAM LTD (Company No. 17096331), registered in England and Wales. Registered office: Flat 4, Aspects, 1 Throwley Way, Sutton, Surrey, SM1 4FD, United Kingdom.",
+} as const;

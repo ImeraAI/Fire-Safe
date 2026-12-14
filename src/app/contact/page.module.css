@@ -32,9 +32,9 @@
 .email small, .email strong { display: block; }
 .email small { color: var(--muted); font-size: .8125rem; }
 .email strong { margin-top: 3px; color: var(--navy); overflow-wrap: anywhere; }
-.details { margin-bottom: 14px; }
-.details h3 { margin-top: 20px; font-size: 1rem; letter-spacing: 0; }
-.details p, .details address { margin-top: 5px; color: var(--muted); font-size: .9375rem; font-style: normal; line-height: 1.55; }
+.details { display: grid; gap: 12px; margin-block: 16px 14px; }
+.details p, .details address { color: var(--muted); font-size: .9375rem; font-style: normal; line-height: 1.55; }
+.details strong { color: var(--ink); }
 .form :global(.lead-form) { padding: clamp(18px, 3.5vw, 34px); border-radius: 12px; box-shadow: 0 8px 28px #052c3410; }
 .form :global(.form-heading h2) { font-size: clamp(1.6rem, 2.8vw, 2.25rem); letter-spacing: -.025em; }
 .form :global(.form-heading p) { margin: 7px 0 18px; font-size: .875rem; }
@@ -45,7 +45,6 @@
 .steps { counter-reset: enquiry-step; }
 .steps li { counter-increment: enquiry-step; padding: 16px; background: #f5f8f9; border: 1px solid var(--line); border-radius: 8px; }
 .steps li::before { content: counter(enquiry-step); display: grid; place-items: center; width: 28px; height: 28px; margin-bottom: 10px; border-radius: 50%; background: #e3eff0; color: var(--navy); font-weight: 700; }
-.steps h3 { font-size: 1rem; letter-spacing: 0; }
 .steps p { margin-top: 5px; font-size: .9rem; line-height: 1.55; }
 .services a { display: flex; align-items: flex-start; gap: 9px; height: 100%; padding: 15px; border: 1px solid var(--line); border-radius: 8px; }
 .services a:hover { background: var(--soft); }

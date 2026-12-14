@@ -25,7 +25,7 @@ export const landlordRulesPost = {
   date: '2026-12-10',
   dateLabel: '10 December 2026',
   readTime: '8 min read',
-  summary: 'What changed for private landlords in England, when London registration opens, and which safety records you still need.',
+  summary: 'New rules for landlords 2026: what the Renters’ Rights Act changed, what hasn’t, EPC C by 2030, penalties and a landlord compliance checklist for England.',
   image: '/images/services-offices.webp',
   featured: true,
 } satisfies BlogPostSummary;

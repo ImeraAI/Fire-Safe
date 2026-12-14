@@ -10,6 +10,7 @@
 .heroAction:hover { background: #244655; }
 .heroAction svg { width: 18px; transform: rotate(90deg); }
 .hero a:focus-visible { outline-color: white; }
+.hero p a, .article p a { text-decoration: underline; text-underline-offset: 3px; }
 .heroImage { position: relative; align-self: center; aspect-ratio: 3 / 2; border-radius: 12px; overflow: hidden; background: #244252; }
 .heroImage img { object-fit: cover; object-position: center bottom; }
 

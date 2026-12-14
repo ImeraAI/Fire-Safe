@@ -3,7 +3,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Icon } from '@/components/icon';
 import { Footer, Header } from '@/components/landing-sections';
-import { inspectionChecks, landlordChecklist, propertyChecks, safetyGuideGroups, safetyGuideSources } from '@/content/safety-guides';
+import {
+  certificateCopy, inspectionChecks, inspectionNote, landlordChecklist, landlordNote, propertyChecks,
+  safetyGuideGroups, safetyGuideSources, safetyIntro, safetyQuote, safetyReview,
+} from '@/content/safety-guides';
+import { BriefLinks } from '../brief-links';
 import { ResourceContents } from '../resource-contents';
 import styles from './page.module.css';
 
@@ -14,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 const jumpLinks = [
-  ['Which checks do I need?', 'property-checks'],
+  ['Which checks do I need', 'property-checks'],
   ['At a glance', 'at-a-glance'],
   ['Landlord checklist', 'landlord-checklist'],
   ['Fire', 'fire'],
@@ -62,7 +66,8 @@ export default function SafetyGuidesPage() {
                 <span aria-current="page">Safety guides</span>
               </nav>
               <h1>Property Safety Guides for London Landlords, Agents and Owners</h1>
-              <p>Find out which fire, electrical and gas checks apply to your property, how often to arrange them and what records you’ll receive. This guide covers England.</p>
+              <p><BriefLinks text={safetyIntro} /></p>
+              <p><small>{safetyReview}</small></p>
               <a className={styles.heroAction} href="#property-checks">Find your property checks <Icon name="arrow" /></a>
             </div>
             <div className={styles.heroImage}>
@@ -72,31 +77,27 @@ export default function SafetyGuidesPage() {
         </header>
 
         <div className={`container ${styles.layout}`}>
-          <ResourceContents links={jumpLinks} related={{ href: '/resources/cost-guides', label: 'Compare typical costs' }} />
+          <ResourceContents links={jumpLinks} heading="Jump to:" related={{ href: '/resources/cost-guides', label: 'Compare typical costs' }} />
           <article className={styles.article}>
             <section id="property-checks" data-resource-topic="property-checks" className={styles.section}>
               <h2 id="property-checks-heading">Which Safety Checks Does My Property Need?</h2>
-              <p>Start with how the property is used. Licence conditions, building layout and the people using it can affect what you need.</p>
-              <ComparisonTable headings={['Property', 'Usual checks']} rows={propertyChecks} labelId="property-checks-heading" />
+              <ComparisonTable {...propertyChecks} labelId="property-checks-heading" />
             </section>
 
             <section id="at-a-glance" data-resource-topic="at-a-glance" className={styles.section}>
               <h2 id="inspection-checks-heading">Safety Checks at a Glance</h2>
-              <ComparisonTable headings={['Check', 'How often', 'Who carries it out', 'What you receive']} rows={inspectionChecks} labelId="inspection-checks-heading" stacked />
-              <p><Link className={styles.textLink} href="/resources/cost-guides">See typical London prices <Icon name="arrow" /></Link></p>
+              <ComparisonTable {...inspectionChecks} labelId="inspection-checks-heading" stacked />
+              <p><BriefLinks text={inspectionNote} /></p>
             </section>
 
             <section id="landlord-checklist" data-resource-topic="landlord-checklist" className={styles.section}>
               <h2>Landlord Safety Certificates: The Checklist for England</h2>
               <ul className={styles.checklist}>
                 {landlordChecklist.map(([label, body]) => (
-                  <li key={label}><Icon name="check" /><div><strong>{label}</strong><p>{body}</p></div></li>
+                  <li key={label}><Icon name="check" /><p><strong>{label}:</strong> {body}</p></li>
                 ))}
               </ul>
-              <p className={styles.links}>
-                <Link className={styles.textLink} href="/property-surveys/property-safety-management">Property safety management <Icon name="arrow" /></Link>
-                <Link className={styles.textLink} href="/resources/faqs#landlord-law">Landlord FAQs <Icon name="arrow" /></Link>
-              </p>
+              <p><BriefLinks text={landlordNote} links={{ 'property safety management': '/property-surveys/property-safety-management', 'FAQs page': '/resources/faqs#landlord-law' }} /></p>
             </section>
 
             {safetyGuideGroups.map(group => (
@@ -106,18 +107,17 @@ export default function SafetyGuidesPage() {
                   {group.guides.map(guide => (
                     <li key={guide.href}>
                       <h3>{guide.title}</h3>
-                      <p>{guide.body}</p>
-                      <Link className={styles.textLink} href={guide.href}>Explore {guide.title.toLowerCase()} <Icon name="arrow" /></Link>
+                      <p><BriefLinks text={guide.body} /></p>
                     </li>
                   ))}
                 </ul>
-                <p><Link className={styles.textLink} href={group.hub}>{group.hubLabel} <Icon name="arrow" /></Link></p>
+                <p><BriefLinks text={group.hubCopy} /></p>
               </section>
             ))}
 
             <section id="certificates" data-resource-topic="certificates" className={styles.section}>
               <h2>Keeping Your Certificates in Order</h2>
-              <p>Keep one schedule per property and set reminders ahead of each renewal. Store the reports together, note any recommended or required follow-up work, and give tenants the documents they are due. Keep each gas safety record for at least two years. Before booking, ask the provider which record or report they will issue.</p>
+              <p>{certificateCopy}</p>
               <details className={styles.sources}>
                 <summary>Official guidance for England <span className="faq-plus" aria-hidden="true">+</span></summary>
                 <p>Selected guidance checked <time dateTime="2026-12">December 2026</time>.</p>
@@ -127,7 +127,7 @@ export default function SafetyGuidesPage() {
 
             <section id="arrange" data-resource-topic="arrange" className={styles.quote}>
               <h2>Arrange Your Safety Checks</h2>
-              <p>When the service launches, tell us your postcode, building type and the checks you need. We’ll help you find suitable providers and agree the scope and price before booking. The provider carries out the work and issues the record or report.</p>
+              <p><BriefLinks text={safetyQuote} /></p>
               <div className={styles.links}>
                 <Link className="button button-dark" href="/contact#request">Get a quote <Icon name="arrow" /></Link>
                 <Link className={styles.textLink} href="/resources/cost-guides">Cost guides <Icon name="arrow" /></Link>

@@ -1,10 +1,13 @@
 type CostBlock =
   | { kind: 'paragraph' | 'heading'; text: string }
   | { kind: 'list'; items: string[] }
-  | { kind: 'table'; headings: string[]; rows: string[][]; targets?: string[] }
-  | { kind: 'link'; label: string; href: string };
+  | { kind: 'table'; headings: string[]; rows: string[][]; targets?: string[] };
 
 type CostSection = { id: string; title: string; blocks: CostBlock[] };
+
+export const costIntro = "Most London landlords pay about £80 to £120 for a gas safety check, £130 to £350 for an EICR and from about £300 for a fire risk assessment. This guide gives typical London prices for every check we arrange, what changes the price, and what a quote should include. Figures are indicative ranges drawn from published UK price guides and provider quotes, reviewed December 2026. We confirm your price before any work is booked.";
+export const costReview = "Reviewed by [name and qualification] · Prices reviewed December 2026 · Next review March 2027";
+export const costFaqTitle = "Cost Guide FAQs";
 
 export const costSections: CostSection[] = [
   {
@@ -13,22 +16,22 @@ export const costSections: CostSection[] = [
     blocks: [
       {
         kind: "table",
-        headings: ["Check", "Typical London price", "Typical timing"],
+        headings: ["Check", "Typical London price", "How often"],
         rows: [
           ["Gas safety check (landlord record)", "£80 to £120", "Every 12 months"],
           ["Landlord electrical safety certificate (EICR)", "£130 to £350", "At least every 5 years"],
-          ["Commercial EICR", "£250 to £900", "Depends on the premises and report"],
-          ["PAT testing", "£1 to £3 per item, minimum £70 to £140", "Based on equipment and risk"],
+          ["Commercial EICR", "£250 to £900", "About every 5 years"],
+          ["PAT testing", "£1 to £3 per item, minimum £70 to £140", "Yearly or as risk requires"],
           ["Consumer unit replacement", "£600 to £1,200", "When needed"],
-          ["Fire risk assessment", "£300 to £1,100 plus VAT", "Review regularly and after significant changes"],
-          ["Fire door inspection", "£10 to £65 per door", "Depends on building height and door type"],
-          ["Commercial fire alarm installation", "£800 to £3,500 for small premises", "Typically serviced every 6 months"],
-          ["Smoke alarm installation", "£55 to £125 per alarm fitted", "Follow the manufacturer’s replacement date"],
-          ["Fire extinguisher servicing", "£5 to £15 per unit plus visit charge", "Typically yearly"],
-          ["Emergency lighting installation", "£100 to £300 per fitting", "Typically monthly and annual tests"],
+          ["Fire risk assessment", "£300 to £1,100 plus VAT", "Reviewed at least yearly"],
+          ["Fire door inspection", "£10 to £65 per door", "Quarterly or yearly, by building"],
+          ["Commercial fire alarm installation", "£800 to £3,500 for small premises", "Serviced every 6 months"],
+          ["Smoke alarm installation", "£55 to £125 per alarm fitted", "Replace after about 10 years"],
+          ["Fire extinguisher servicing", "£5 to £15 per unit plus visit charge", "Yearly"],
+          ["Emergency lighting installation", "£100 to £300 per fitting", "Monthly test, yearly full test"],
           ["Fire strategy report", "From about £2,500 plus VAT", "At design stage"],
           ["Carbon monoxide alarm", "£15 to £25 per alarm", "Replace by end-of-life date"],
-          ["Asbestos management survey", "£200 to £400 residential, £350 to £2,000+ commercial", "Review the register at least annually where the duty applies"],
+          ["Asbestos management survey", "£200 to £400 residential, £350 to £2,000+ commercial", "Register reviewed yearly"],
         ],
         targets: ["gas", "residential-eicr", "commercial-eicr", "pat-testing", "consumer-unit", "fire-risk-assessment", "fire-doors", "fire-alarms", "smoke-alarms", "fire-extinguishers", "emergency-lighting", "fire-strategy", "carbon-monoxide", "asbestos"],
       },
@@ -39,10 +42,10 @@ export const costSections: CostSection[] = [
     id: "quote-factors",
     title: "What Affects the Cost of Property Safety Checks?",
     blocks: [
-      { kind: "paragraph", text: "Safety check prices depend on the size and type of the property, how many appliances, circuits, doors or alarms there are, and how easy access is. Travel, parking and labour can raise the price in London. Providers may charge a premium for urgent or out-of-hours bookings." },
+      { kind: "paragraph", text: "Safety check prices depend on the size and type of the property, how many appliances, circuits, doors or alarms there are, and how easy access is. London prices are usually 10 to 25% above the national average because of travel, parking and labour costs. Urgent bookings can cost 20 to 30% more than planned visits." },
       { kind: "paragraph", text: "When you compare quotes, check what each includes:" },
       { kind: "list", items: ["the certificate or report itself", "VAT, which is often shown separately on commercial and landlord quotes", "any minimum or call-out charge", "repairs, parts and re-tests, which are usually quoted separately"] },
-      { kind: "link", label: "Explore our safety guides", href: "/resources/safety-guides" },
+      { kind: "paragraph", text: "See our Safety Guides for what each check involves." },
     ],
   },
   {
@@ -54,7 +57,7 @@ export const costSections: CostSection[] = [
       { kind: "paragraph", text: "Each extra appliance, such as a gas hob or fire, usually adds £10 to £20. The record is normally included in the engineer’s fee, so always ask. Landlords often search for the cost of a “gas safety cert”, which is the same document. Combining the check with a boiler service often costs less than booking them separately." },
       { kind: "heading", text: "What Affects the Cost of a Gas Safety Certificate?" },
       { kind: "list", items: ["The number of gas appliances and flues", "Access to the boiler, pipework and flues", "The size and type of property", "Whether you book several properties together", "Urgent or out-of-hours bookings"] },
-      { kind: "link", label: "Gas safety checks", href: "/gas-safety/gas-safety-checks" },
+      { kind: "paragraph", text: "See what the check covers on our gas safety check page." },
     ],
   },
   {
@@ -77,9 +80,8 @@ export const costSections: CostSection[] = [
       { kind: "heading", text: "Electrical Safety Check Cost: What Affects the Price?" },
       { kind: "paragraph", text: "Circuit count is the biggest factor. Older installations, extra consumer units, hard-to-reach wiring and the number of properties booked together also change the price. Some electricians price per circuit instead of per property." },
       { kind: "heading", text: "What Is Included, and What Is Extra?" },
-      { kind: "paragraph", text: "The written report is included. Repairs are not. If the report identifies required remedial work or further investigation, landlords covered by the rules in England must complete it within 28 days or the shorter time specified in the report. The work is quoted separately. A faulty consumer unit adds the cost shown in the consumer unit section below." },
-      { kind: "link", label: "GOV.UK electrical safety standards for landlords", href: "https://www.gov.uk/government/publications/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance" },
-      { kind: "link", label: "Residential EICR", href: "/electrical-safety/residential-eicr" },
+      { kind: "paragraph", text: "The written report is included. Repairs are not. If the report lists C1, C2 or FI codes, landlords must complete the remedial work within 28 days or any shorter time stated, and the work is quoted separately. A faulty consumer unit adds the cost shown in the consumer unit section below." },
+      { kind: "paragraph", text: "See our residential EICR page for the full process." },
     ],
   },
   {
@@ -89,7 +91,7 @@ export const costSections: CostSection[] = [
       { kind: "paragraph", text: "A small office or shop with up to about 10 circuits typically costs £250 to £450, and medium premises with 10 to 30 circuits cost £400 to £900. Large or industrial premises are quoted individually after the number of circuits and distribution boards is known." },
       { kind: "heading", text: "Commercial EICR Cost per Circuit" },
       { kind: "paragraph", text: "Many providers price per circuit or per distribution board, with a minimum charge of about £200 to £500. Per-circuit rates vary from roughly £10 to £50, so ask how many circuits and boards your quote assumes and whether the minimum applies." },
-      { kind: "link", label: "Commercial EICR", href: "/electrical-safety/commercial-eicr" },
+      { kind: "paragraph", text: "See our commercial EICR page." },
     ],
   },
   {
@@ -101,8 +103,7 @@ export const costSections: CostSection[] = [
       { kind: "list", items: ["Small flat (6 to 8 circuits): £450 to £700", "Typical 2 to 3 bed house: £650 to £950", "Larger home, full RCBO board or surge protection: £950 to £1,200 or more"] },
       { kind: "heading", text: "What Is Included in a New Consumer Unit Cost?" },
       { kind: "paragraph", text: "A quote should cover the unit, labour, testing of every circuit, the Electrical Installation Certificate and building control notification. Extras can include surge protection (about £80 to £150) and minor remedial work (about £150 to £400) if the wiring needs attention." },
-      { kind: "paragraph", text: "If an EICR recommends a new unit, landlords should price it into the repair plan." },
-      { kind: "link", label: "Consumer unit replacement", href: "/electrical-safety/consumer-unit-replacement" },
+      { kind: "paragraph", text: "If an EICR recommends a new unit, landlords should price it into the repair plan. See our consumer unit replacement page." },
     ],
   },
   {
@@ -112,14 +113,14 @@ export const costSections: CostSection[] = [
       { kind: "paragraph", text: "PAT testing usually costs about £1 to £3 per item, but most London providers apply a minimum visit charge of about £70 to £140. Small flats and offices with fewer than 30 items are normally priced at that minimum. A small office with around 100 items often costs about £150 to £250." },
       { kind: "heading", text: "What Changes the PAT Testing Price?" },
       { kind: "list", items: ["The number and type of items", "Whether items are easy to reach", "Minor repairs such as plug or fuse changes, usually £5 to £10 per item", "Whether you need an asset register and reports", "Annual contracts, which often reduce the per-item rate"] },
-      { kind: "link", label: "PAT testing", href: "/electrical-safety/pat-testing" },
+      { kind: "paragraph", text: "See our PAT testing page." },
     ],
   },
   {
     id: "fire-risk-assessment",
     title: "Fire Risk Assessment Cost",
     blocks: [
-      { kind: "paragraph", text: "A fire risk assessment typically costs about £300 to £450 plus VAT for a small HMO and £400 to £750 for a small shop or office, rising to £1,200 or more for large premises. Published London prices vary by provider, the scope of the assessment and whether VAT is included." },
+      { kind: "paragraph", text: "A fire risk assessment typically costs about £300 to £450 plus VAT for a small HMO and £400 to £750 for a small shop or office, rising to £1,200 or more for large premises. London adds roughly 15 to 25% to national rates." },
       {
         kind: "table",
         headings: ["Premises", "Typical cost (plus VAT)"],
@@ -134,10 +135,10 @@ export const costSections: CostSection[] = [
         ],
       },
       { kind: "heading", text: "What Affects the Cost of a Fire Risk Assessment?" },
-      { kind: "paragraph", text: "Size, number of floors, sleeping accommodation and vulnerable occupants matter most. Whether flat interiors are included, access to roofs and plant rooms, and urgent booking fees also change the price." },
+      { kind: "paragraph", text: "Size, number of floors, sleeping accommodation and vulnerable occupants matter most. Whether flat interiors are included, access to roofs and plant rooms, and urgent booking (usually 20 to 30% extra) also change the price." },
       { kind: "heading", text: "Fire Safety Cost Beyond the Assessment" },
       { kind: "paragraph", text: "The assessment produces an action plan. Fire doors, alarms, emergency lighting, extinguishers and repairs are quoted separately, often by different providers. Ask for the assessment price first, then price each action as it comes up." },
-      { kind: "link", label: "Fire risk assessments", href: "/fire-safety/fire-risk-assessment" },
+      { kind: "paragraph", text: "See our fire risk assessment page." },
     ],
   },
   {
@@ -149,7 +150,7 @@ export const costSections: CostSection[] = [
       { kind: "paragraph", text: "An installed internal FD30 fire door usually costs about £300 to £600. Flat entrance and higher-specification doors often cost £600 to £1,200 or more, depending on size, hardware and frame work." },
       { kind: "heading", text: "What Affects Fire Door Inspection Cost?" },
       { kind: "paragraph", text: "Door count, access to individual flats, the depth of the report and how the building is arranged all matter. Flat entrance doors may need resident appointments, which adds time." },
-      { kind: "link", label: "Fire door inspections", href: "/fire-safety/fire-door-inspection" },
+      { kind: "paragraph", text: "See our fire door inspection page." },
     ],
   },
   {
@@ -159,7 +160,7 @@ export const costSections: CostSection[] = [
       { kind: "paragraph", text: "For commercial premises, a small shop or café typically costs £800 to £1,800 installed, a small office £1,200 to £3,500, and a medium building £3,000 to £10,000. A small HMO system commonly costs about £2,000 to £6,000, depending on size." },
       { kind: "heading", text: "Conventional vs Addressable Fire Alarm Cost" },
       { kind: "paragraph", text: "A small conventional system usually costs £800 to £2,500. A small addressable system costs more, often £1,500 to £3,500, but shows the exact device that triggered. A quote should include programming, commissioning and certificates. Ongoing servicing is a separate cost." },
-      { kind: "link", label: "Fire alarm installation and testing", href: "/fire-safety/fire-alarm-installation-testing" },
+      { kind: "paragraph", text: "See our fire alarm installation and testing page." },
     ],
   },
   {
@@ -171,7 +172,7 @@ export const costSections: CostSection[] = [
       { kind: "paragraph", text: "Battery alarms cost about £10 to £25, mains-powered alarms about £15 to £45, and a heat alarm about £20 to £35. Sealed ten-year and smart alarms cost more." },
       { kind: "heading", text: "Smoke Alarm Installers Cost by Property" },
       { kind: "paragraph", text: "Fitting labour is typically £110 to £200 for a flat with two alarms, £220 to £400 for a terraced house, £275 to £500 for a semi-detached house and £330 to £600 for a detached house. Add the cost of the alarms." },
-      { kind: "link", label: "Smoke and heat alarms", href: "/fire-safety/smoke-heat-alarms" },
+      { kind: "paragraph", text: "See our smoke and heat alarms page." },
     ],
   },
   {
@@ -182,7 +183,7 @@ export const costSections: CostSection[] = [
       { kind: "paragraph", text: "A 1 kg domestic powder extinguisher costs about £20, a 6-litre water or foam unit £45 to £60, a 2 kg CO2 unit £53 to £60, and a 6-litre wet chemical unit for kitchens about £135." },
       { kind: "heading", text: "Fire Extinguisher Servicing Cost" },
       { kind: "paragraph", text: "Annual servicing usually costs £5 to £15 per extinguisher, plus a minimum visit charge of about £40 to £120. An extended service every five years costs more, and for small units replacement can cost about the same." },
-      { kind: "link", label: "Fire extinguisher servicing", href: "/fire-safety/fire-extinguisher-servicing" },
+      { kind: "paragraph", text: "See our fire extinguisher servicing page." },
     ],
   },
   {
@@ -191,7 +192,7 @@ export const costSections: CostSection[] = [
     blocks: [
       { kind: "paragraph", text: "Emergency lighting installation typically costs £100 to £300 per fitting. A London HMO LED bulkhead with new wiring can reach about £450, and a complete small HMO system of 4 to 8 fittings usually costs £800 to £2,000." },
       { kind: "paragraph", text: "An annual test and certificate costs about £100 to £200 for a small system, up to about £400 for around 30 fittings. A replacement battery costs £40 to £80 per fitting." },
-      { kind: "link", label: "Emergency lighting", href: "/fire-safety/emergency-lighting" },
+      { kind: "paragraph", text: "See our emergency lighting page." },
     ],
   },
   {
@@ -199,7 +200,7 @@ export const costSections: CostSection[] = [
     title: "Fire Strategy Report Cost",
     blocks: [
       { kind: "paragraph", text: "Fire strategy reports for small projects typically start from about £2,500 plus VAT. Taller, larger or more complex buildings cost more. The price depends on size, height, project stage, building control liaison and the number of revisions, and it is quoted after the drawings are reviewed." },
-      { kind: "link", label: "Fire strategy reports", href: "/fire-safety/fire-strategy-report" },
+      { kind: "paragraph", text: "See our fire strategy report page." },
     ],
   },
   {
@@ -208,7 +209,7 @@ export const costSections: CostSection[] = [
     blocks: [
       { kind: "heading", text: "Carbon Monoxide Detector Cost" },
       { kind: "paragraph", text: "A ten-year carbon monoxide alarm costs about £15 to £25, and twin packs about £40 to £50. Battery alarms are simple to fit. Hard-wired or combined smoke and CO alarms cost more to install." },
-      { kind: "link", label: "Carbon monoxide alarms", href: "/gas-safety/carbon-monoxide-alarms" },
+      { kind: "paragraph", text: "See our carbon monoxide alarms page." },
     ],
   },
   {
@@ -217,7 +218,7 @@ export const costSections: CostSection[] = [
     blocks: [
       { kind: "paragraph", text: "A residential asbestos management survey typically costs about £200 to £400, with a 3-bed London house around £375. Commercial surveys cost about £350 to £2,000 or more, depending on building size and complexity." },
       { kind: "paragraph", text: "A refurbishment or demolition survey is intrusive and costs more, often £350 to £700 for a house. Laboratory analysis may be extra, so check whether it is included." },
-      { kind: "link", label: "Asbestos management surveys", href: "/property-surveys/asbestos-management-survey" },
+      { kind: "paragraph", text: "See our asbestos management survey page." },
     ],
   },
   {
@@ -234,21 +235,21 @@ export const costSections: CostSection[] = [
           ["Block of flats (communal areas)", "Fire risk assessment, fire door checks, emergency lighting test", "Quoted per building"],
         ],
       },
-      { kind: "link", label: "Keep renewal dates and certificates together with property safety management", href: "/property-surveys/property-safety-management" },
+      { kind: "paragraph", text: "To keep every renewal date and certificate in one schedule, see property safety management." },
     ],
   },
   {
     id: "save-on-costs",
     title: "How to Keep Safety Check Costs Down",
     blocks: [
-      { kind: "list", items: ["Bundle checks. Booking several checks for one property or portfolio can cut call-out and travel charges.", "Plan ahead. Ask about any surcharge for urgent or out-of-hours bookings.", "Prepare access. Clear access to the boiler, consumer unit, doors and plant rooms reduces visit time.", "Share earlier reports. Gas records, EICRs and fire risk assessments help the provider scope the job.", "Compare like for like. Check that each quote includes the certificate, VAT, minimum charges and re-tests."] },
+      { kind: "list", items: ["Bundle checks. Booking several checks for one property or portfolio can cut call-out and travel charges.", "Plan ahead. Urgent bookings usually cost 20 to 30% more.", "Prepare access. Clear access to the boiler, consumer unit, doors and plant rooms reduces visit time.", "Share earlier reports. Gas records, EICRs and fire risk assessments help the provider scope the job.", "Compare like for like. Check that each quote includes the certificate, VAT, minimum charges and re-tests."] },
     ],
   },
   {
     id: "confirm-price",
     title: "How We Confirm Your Price",
     blocks: [
-      { kind: "paragraph", text: "When the service launches, tell us your postcode, property type and the checks you need. We match you with suitable providers, and scope, price and access are agreed before any work is booked. There is no payment when you enquire. The provider carries out the work and issues the certificate or report." },
+      { kind: "paragraph", text: "Tell us your postcode, property type and the checks you need. We match you with suitable providers, and scope, price and access are agreed before any work is booked. There is no payment when you enquire. The provider carries out the work and issues the certificate or report. Get a quote." },
     ],
   },
 ];
@@ -260,7 +261,7 @@ export const costFaqs = [
   },
   {
     question: "Why are London prices higher than elsewhere?",
-    answer: "Travel time, parking, access and labour costs can all add to a London quote. The difference varies by service and provider.",
+    answer: "Travel time, parking, access and labour costs are higher, so London prices are usually 10 to 25% above the national average.",
   },
   {
     question: "Do these prices include VAT?",
@@ -272,6 +273,6 @@ export const costFaqs = [
   },
   {
     question: "Where can I find more answers?",
-    answer: "Find more answers about the rules, what each check involves and who carries out the work.",
+    answer: "See our FAQs page for questions on rules, process and who does the work, and our Safety Guides for what each check involves.",
   },
 ];

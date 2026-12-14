@@ -54,7 +54,8 @@ export function LeadForm({ initialService = '', quote = false, detailsFor }: { i
   return <form className={`lead-form${detailed ? ` ${styles.detailed}` : ''}`} method={detailed ? 'post' : undefined} onChange={detailed ? () => setPreviewed(false) : undefined} onSubmit={(event) => { event.preventDefault(); setPreviewed(true); }}>
     <div className="form-heading">
       {detailsFor === 'home' ? <h3>Tell Us What Your Property Needs</h3> : detailsFor === 'contact' || quote ? <h2>Request a quote</h2> : <><span className="eyebrow">LET’S START WITH YOU</span><h3>What does your property need?</h3></>}
-      <p>{detailsFor === 'contact' ? 'Tell us about your property and what you need. This form is a preview and does not send or store your details.' : detailed ? 'This form is a preview and does not send or store your details.' : quote ? 'Preview the callback form. Your details stay on this page.' : 'Try the callback journey. This preview does not send or save your details.'}</p>
+      {detailsFor === 'contact' && <p>Tell us about your property and what you need.</p>}
+      <p>{detailed ? 'This form is a preview and does not send or store your details.' : quote ? 'Preview the callback form. Your details stay on this page.' : 'Try the callback journey. This preview does not send or save your details.'}</p>
     </div>
     {detailed ? <>
       <div className={styles.fields}>

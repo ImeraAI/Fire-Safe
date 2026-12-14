@@ -2,6 +2,8 @@
 
 import { useRef, useState } from 'react';
 import type { propertyFaqSections } from '@/content/property-faqs';
+import { BriefLinks } from '../brief-links';
+import { ResourceContents } from '../resource-contents';
 import styles from './page.module.css';
 
 const topics = [
@@ -36,28 +38,23 @@ export function FaqDirectory({ sections }: { sections: typeof propertyFaqSection
         </div>
         <p aria-live="polite" aria-atomic="true">{count} {count === 1 ? 'question' : 'questions'}{words.length ? ' found' : ''}</p>
       </div>
-      {results.length > 0 && <aside className={styles.sidebar}>
-        <nav aria-labelledby="faq-topics">
-          <h2 id="faq-topics">Browse by topic</h2>
-          <ul>{topics.map(({ label, sections: topicSections }) => {
+      {results.length > 0 && <div className={styles.sidebar}>
+        <ResourceContents heading="Jump to:" links={topics.flatMap(({ label, sections: topicSections }) => {
             const target = results.find(section => topicSections.includes(section.id));
-            return target ? <li key={label}><a href={`#${target.id}`}>{label}</a></li> : null;
-          })}</ul>
-          <p>Selected guidance checked <time dateTime="2026-12">December 2026</time>.</p>
-        </nav>
-      </aside>}
+            return target ? [[label, target.id] as const] : [];
+          })} />
+      </div>}
       <div className={styles.results}>
         {results.map(section => (
-          <section id={section.id} className={styles.topic} key={section.id} aria-labelledby={`${section.id}-heading`}>
+          <section id={section.id} data-resource-topic={topics.find(topic => topic.sections.includes(section.id))?.sections.find(id => results.some(result => result.id === id))} className={styles.topic} key={section.id} aria-labelledby={`${section.id}-heading`}>
             <h2 id={`${section.id}-heading`}>{section.title}</h2>
-            {section.intro && <p>{section.intro}</p>}
-            {section.link && <p><a href={section.link.href}>{section.link.label}</a></p>}
+            {section.intro && <p><BriefLinks text={section.intro} /></p>}
             <div className={styles.accordion}>
               {section.questions.map(({ question, answer, links }) => (
                 <details key={question}>
                   <summary><h3>{question}</h3></summary>
                   <div className={styles.answer}>
-                    <p>{answer}</p>
+                    <p><BriefLinks text={answer} /></p>
                     {links && <ul>{links.map(({ label, href }) => <li key={href}><a href={href}>{label}</a></li>)}</ul>}
                   </div>
                 </details>

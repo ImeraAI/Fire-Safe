@@ -3,7 +3,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Icon } from '@/components/icon';
 import { Footer, Header } from '@/components/landing-sections';
-import { costFaqs, costSections } from '@/content/cost-guide';
+import { costFaqs, costFaqTitle, costIntro, costReview, costSections } from '@/content/cost-guide';
+import { BriefLinks } from '../brief-links';
 import { ResourceContents } from '../resource-contents';
 import styles from './page.module.css';
 
@@ -18,10 +19,10 @@ export const metadata: Metadata = {
 const jumpLinks = [
   ['At a glance', 'at-a-glance'],
   ['What affects the price', 'quote-factors'],
-  ['Gas safety', 'gas'],
-  ['Electrical safety', 'residential-eicr'],
-  ['Fire safety', 'fire-risk-assessment'],
-  ['Property surveys', 'asbestos'],
+  ['Gas', 'gas'],
+  ['Electrical', 'residential-eicr'],
+  ['Fire', 'fire-risk-assessment'],
+  ['Surveys', 'asbestos'],
   ['Annual budgets', 'annual-costs'],
   ['Cost guide FAQs', 'faqs'],
   ['Sources', 'pricing-sources'],
@@ -79,14 +80,14 @@ function CostTable({ table, label }: { table: Extract<CostBlock, { kind: 'table'
 function GuideBlock({ block, label }: { block: CostBlock; label: string }) {
   switch (block.kind) {
     case 'heading': return <h3>{block.text}</h3>;
-    case 'paragraph': return <p>{block.text}</p>;
+    case 'paragraph': return (
+      <p><BriefLinks text={block.text} links={{
+        'consumer unit section below': '#consumer-unit',
+        'property safety management': '/property-surveys/property-safety-management',
+      }} /></p>
+    );
     case 'table': return <CostTable table={block} label={label} />;
     case 'list': return <ul className={styles.checklist}>{block.items.map(item => <li key={item}>{item}</li>)}</ul>;
-    case 'link': return (
-      <p className={styles.related}>
-        <Link href={block.href}>{block.label} <Icon name="arrow" /></Link>
-      </p>
-    );
   }
 }
 
@@ -102,7 +103,8 @@ export default function CostGuidePage() {
                 <Link href="/">Home</Link><Link href="/resources">Resources</Link><span aria-current="page">Cost guide</span>
               </nav>
               <h1>{title}</h1>
-              <p>Budget about £80 to £120 for a gas safety check, £130 to £350 for a landlord EICR and from about £300 for a fire risk assessment. Compare London prices, see what changes the cost and know what to look for in a quote.</p>
+              <p>{costIntro}</p>
+              <p><small>{costReview}</small></p>
               <a className={styles.heroAction} href="#at-a-glance">Compare typical prices <Icon name="arrow" /></a>
             </div>
             <div className={styles.heroImage}>
@@ -112,12 +114,11 @@ export default function CostGuidePage() {
         </header>
 
         <div className={`container ${styles.layout}`}>
-          <ResourceContents links={jumpLinks} related={{ label: 'Safety guides', href: '/resources/safety-guides' }} />
+          <ResourceContents links={jumpLinks} heading="Jump to:" related={{ label: 'Safety Guide', href: '/resources/safety-guides' }} extra={{ label: 'Cost Guide', href: '#main' }} />
           <article className={styles.article}>
             {costSections.map(section => (
               <section id={section.id} key={section.id} data-resource-topic={sectionTopics[section.id] ?? section.id} className={section.id === 'confirm-price' ? styles.quote : styles.section}>
                 <h2>{section.title}</h2>
-                {section.id === 'at-a-glance' && <p className={styles.tableNote}>Indicative budgeting figures for London. Check the scope, VAT and minimum charges when you compare quotes.</p>}
                 {section.blocks.map((block, index) => <GuideBlock key={index} block={block} label={section.title} />)}
                 {section.id === 'at-a-glance' && <a className={styles.sourceJump} href="#pricing-sources">Price examples and timing guidance <Icon name="arrow" /></a>}
                 {section.id === 'confirm-price' && <>
@@ -127,12 +128,12 @@ export default function CostGuidePage() {
               </section>
             ))}
             <section id="faqs" data-resource-topic="faqs" className={styles.section}>
-              <h2>Cost Guide FAQs</h2>
+              <h2>{costFaqTitle}</h2>
               <div className={styles.faqs}>
                 {costFaqs.map(({ question, answer }) => (
                   <details key={question}>
                     <summary>{question}<span className="faq-plus" aria-hidden="true">+</span></summary>
-                    <p>{answer}{question === 'Where can I find more answers?' && <> See our <Link href="/resources/faqs">general FAQs</Link> and <Link href="/resources/safety-guides">safety guides</Link>.</>}</p>
+                    <p><BriefLinks text={answer} /></p>
                   </details>
                 ))}
               </div>

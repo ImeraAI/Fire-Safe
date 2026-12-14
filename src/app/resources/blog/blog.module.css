@@ -39,6 +39,7 @@
 .articleLayout { display: grid; grid-template-columns: minmax(170px, 220px) minmax(0, 900px); align-items: start; justify-content: space-between; gap: clamp(26px, 5vw, 64px); padding-block: clamp(28px, 4.5vw, 64px) 0; }
 .article { min-width: 0; }
 .article .lead { margin-top: 0; font-size: clamp(1.05rem, 1.8vw, 1.2rem); color: var(--ink); }
+.article .lead + .lead { margin-top: 12px; }
 .article section { padding-block: 30px; border-top: 1px solid var(--line); }
 .article h2, .relatedSection h2, .quote h2 { font-size: clamp(1.5rem, 2.8vw, 2.35rem); line-height: 1.16; letter-spacing: -.025em; text-wrap: pretty; }
 .article h3 { margin-top: 20px; font-size: 1.125rem; line-height: 1.3; }
@@ -63,8 +64,7 @@
 .faqs { margin-top: 12px; }
 .faqs summary { padding-block: 8px; min-height: 44px; }
 .faqs p { margin-top: 0; padding-bottom: 14px; }
-.article .sources { margin-bottom: 16px; }
-.sources ul { font-size: .9375rem; }
+.sources { margin-top: 18px; padding-top: 14px; border-top: 1px solid #cadbe0; font-size: .9375rem; }
 
 .relatedSection { margin-block: 26px 40px; }
 .relatedCards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; list-style: none; margin: 16px 0 0; padding: 0; }
@@ -75,6 +75,7 @@
 .relatedCards p { margin-top: 5px; font-size: .9rem; line-height: 1.45; }
 .quote { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(18px, 5vw, 54px); margin-bottom: 64px; padding: clamp(20px, 4vw, 40px); border: 1px solid #cadbe0; border-radius: 10px; background: #edf4f5; }
 .quote p { margin-top: 8px; }
+.quote p a { text-decoration: underline; text-underline-offset: 3px; }
 .quote :global(.lead-form) { min-width: 0; }
 .quote :global(.form-heading h2) { font-size: 1.5rem; }
 

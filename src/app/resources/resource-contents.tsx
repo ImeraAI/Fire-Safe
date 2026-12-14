@@ -7,10 +7,13 @@ import styles from './resource-contents.module.css';
 
 type Props = {
   links: ReadonlyArray<readonly [label: string, id: string]>;
-  related: { href: string; label: string };
+  heading?: string;
+  related?: { href: string; label: string };
+  extra?: { href: string; label: string };
+  panel?: boolean;
 };
 
-export function ResourceContents({ links, related }: Props) {
+export function ResourceContents({ links, heading = 'On this page', related, extra, panel = true }: Props) {
   const firstTopic = links[0]?.[1];
   const [currentTopic, setCurrentTopic] = useState(firstTopic);
 
@@ -47,18 +50,36 @@ export function ResourceContents({ links, related }: Props) {
       window.removeEventListener('resize', updateReadingLine);
       if (frame !== null) window.cancelAnimationFrame(frame);
     };
-  }, [firstTopic]);
+  }, [firstTopic, links]);
+
+  const contents = (
+    <>
+      <ul>
+        {links.map(([label, id]) => (
+          <li key={id}><a href={`#${id}`} aria-current={currentTopic === id ? 'location' : undefined}>{label}</a></li>
+        ))}
+      </ul>
+      {related && <Link className={styles.relatedLink} href={related.href}>{related.label} <Icon name="arrow" /></Link>}
+      {extra && <Link className={styles.relatedLink} href={extra.href}>{extra.label} <Icon name="arrow" /></Link>}
+    </>
+  );
 
   return (
-    <aside className={styles.sidebar}>
-      <nav aria-labelledby="resource-contents-heading">
-        <h2 id="resource-contents-heading">On this page</h2>
-        <ul>
-          {links.map(([label, id]) => (
-            <li key={id}><a href={`#${id}`} aria-current={currentTopic === id ? 'location' : undefined}>{label}</a></li>
-          ))}
-        </ul>
-        <Link className={styles.relatedLink} href={related.href}>{related.label} <Icon name="arrow" /></Link>
+    <aside className={panel ? `${styles.sidebar} ${styles.panel}` : styles.sidebar}>
+      <nav aria-label={panel ? heading : undefined} aria-labelledby={panel ? undefined : 'resource-contents-heading'}>
+        {panel ? <>
+          <div className={styles.desktopContents}>
+            <h2>{heading}</h2>
+            {contents}
+          </div>
+          <details className={styles.mobileContents}>
+            <summary>{heading}</summary>
+            {contents}
+          </details>
+        </> : <>
+          <h2 id="resource-contents-heading">{heading}</h2>
+          {contents}
+        </>}
       </nav>
     </aside>
   );

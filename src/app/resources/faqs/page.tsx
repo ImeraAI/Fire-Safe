@@ -3,7 +3,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Icon } from '@/components/icon';
 import { Footer, Header } from '@/components/landing-sections';
-import { propertyFaqSections } from '@/content/property-faqs';
+import { faqIntro, faqQuote, propertyFaqSections } from '@/content/property-faqs';
+import { BriefLinks } from '../brief-links';
 import { FaqDirectory } from './faq-directory';
 import styles from './page.module.css';
 
@@ -27,7 +28,7 @@ export default function PropertyFaqPage() {
                 <span aria-current="page">FAQs</span>
               </nav>
               <h1>Property Safety FAQs for London Landlords, Agents and Owners</h1>
-              <p>Find out which fire, electrical and gas checks or property surveys you may need, what they involve and how much to budget in London.</p>
+              <p><BriefLinks text={faqIntro} /></p>
               <div className={styles.heroLinks}>
                 <Link href="/resources/cost-guides">Cost guides <Icon name="arrow" /></Link>
                 <Link href="/resources/safety-guides">Safety guides <Icon name="arrow" /></Link>
@@ -41,8 +42,8 @@ export default function PropertyFaqPage() {
         <FaqDirectory sections={propertyFaqSections} />
         <section className={`container ${styles.quote}`} aria-labelledby="faq-quote-title">
           <div>
-            <h2 id="faq-quote-title">Get a Quote for Your Property Safety Checks</h2>
-            <p>When the service launches, tell us your postcode, building type and the checks you need. We’ll help you find suitable providers and agree the scope and price before any work starts. There’s no payment when you enquire.</p>
+            <h2 id="faq-quote-title">{faqQuote.title}</h2>
+            <p><BriefLinks text={faqQuote.body} /></p>
             <p className={styles.preview}>The current enquiry form is a preview.</p>
           </div>
           <Link className="button button-dark" href="/contact#request">Get a quote <Icon name="arrow" /></Link>

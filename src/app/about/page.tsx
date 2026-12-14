@@ -1,109 +1,202 @@
+import { Fragment } from 'react';
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import { Header, Footer, FinalCta, PoweredByBackBeam } from '@/components/landing-sections';
+import { Header, Footer, PoweredByBackBeam } from '@/components/landing-sections';
 import { Icon } from '@/components/icon';
-import { serviceCards, serviceGroups } from '@/content/services';
+import { serviceCards } from '@/content/services';
+import { ResourceContents } from '../resources/resource-contents';
+import { about } from './copy';
 import { ServiceCardStrip } from './service-card-strip';
 import styles from './page.module.css';
 
 export const metadata: Metadata = {
-  title: 'About Us | London Fire Safety Group · Powered by BackBeam',
-  description: 'Meet London Fire Safety Group: a focused approach to fire assessments, inspections and property safety enquiries across London, powered by BackBeam.',
+  title: about.title,
+  description: about.description,
+  alternates: { canonical: '/about' },
 };
 
-const principles = [
-  { icon: 'people', title: 'People before process', body: 'Every building is used differently. We start with the people, activities and practical details that shape your property safety needs.' },
-  { icon: 'shield', title: 'Clarity before commitment', body: 'Know the scope, price, availability and provider before you agree to a booking. A clear next step matters more than a rushed promise.' },
-  { icon: 'building', title: 'The whole picture', body: 'Fire precautions, electrical checks and gas safety often need planning together. Share your existing reports and outstanding actions in one conversation.' },
-  { icon: 'phone', title: 'Technology with a purpose', body: 'The planned BackBeam-powered assistant will gather the practical details so your enquiry can move forward. The goal is simple: make asking for help feel easier.' },
-];
+const principleIcons = ['people', 'shield', 'building', 'phone'];
+const serviceTopics = [
+  ['Provider checks', 'provider-checks'],
+  ['Who does the work', 'who-does-the-work'],
+  ['Quality and complaints', 'quality-and-complaints'],
+  ['Availability and response', 'availability'],
+  ['Technology and AI', 'technology-and-ai'],
+  ['Privacy', 'privacy'],
+] as const;
+const contents = [
+  ['Who we are', 'who-we-are'],
+  ['What we do', 'what-we-do'],
+  ['How it works', 'how-it-works'],
+  ...serviceTopics,
+  ['Our principles', 'principles'],
+  ['Our services', 'services'],
+  ['Where we work', 'coverage'],
+  ['FAQs', 'faqs'],
+  ['Get in touch', 'get-in-touch'],
+  ['Company information', 'company-information'],
+] as const;
+const serviceIds = ['fire-safety', 'electrical-safety', 'gas-safety', 'property-surveys'] as const;
+const copyLinks: Record<string, string> = {
+  'info@backbeam.com': 'mailto:info@backbeam.com',
+  'privacy notice': '/privacy-policy',
+  'our homepage': '/#request',
+  '999': 'tel:999',
+  '0800 111 999': 'tel:0800111999',
+};
 
-const serviceCount = serviceGroups.reduce((count, group) => count + group.services.length, 0);
+function LinkedCopy({ text }: { text: string }) {
+  return text.split(/(info@backbeam\.com|privacy notice|our homepage|0800 111 999|\b999\b)/).map((part, index) => (
+    copyLinks[part] ? <a href={copyLinks[part]} key={index}>{part}</a> : <Fragment key={index}>{part}</Fragment>
+  ));
+}
 
 export default function AboutPage() {
-  return <><Header /><main id="main">
-    <section className={`container ${styles.hero}`}>
-      <nav className={styles.breadcrumb} aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">About us</span></nav>
-      <div className={styles.heroGrid}>
-        <div className={styles.heroCopy}>
-          <span className="eyebrow">ABOUT LONDON FIRE SAFETY GROUP</span>
-          <h1>Safer buildings.<br /><span>Clearer next steps.</span></h1>
-          <p>A home, a shared building or a busy workplace. Understanding your property’s safety needs starts with asking the right questions.</p>
-          <p>London Fire Safety Group brings fire and property safety enquiries together, powered by BackBeam and shaped around the people responsible for the premises.</p>
-          <a className="button button-dark" href="/contact">Let’s talk about your property <Icon name="arrow" /></a>
-          <PoweredByBackBeam />
-        </div>
-        <figure className={styles.heroPhoto}>
-          <Image src="/images/london-fire-safety-hero-navy-red.png" alt="Fire safety professional handling a hose beside a London Fire Safety Group vehicle" fill sizes="(max-width: 760px) 100vw, 50vw" preload />
-        </figure>
-      </div>
-    </section>
-
-    <section className={`container ${styles.trackRecord}`} aria-label="Our service catalogue">
-      <div><strong>{serviceCount}</strong><p>Safety services</p></div>
-      <div><strong>{serviceGroups.length}</strong><p>Service categories</p></div>
-      <div><strong>1</strong><p>Place to enquire</p></div>
-      <p className={styles.statNote}>Figures describe the planned catalogue in this preview. Provider availability and service scope require confirmation.</p>
-    </section>
-
-    <section className={`section container ${styles.story}`}>
-      <div><span className="eyebrow">OUR FOCUS</span><h2>London properties.<br />Safety priorities.<br /><span>A practical approach.</span></h2></div>
-      <div><p className={styles.lead}>Property safety starts with understanding the building and the work it needs.</p><p>The occupancy, existing equipment, inspection records and access arrangements all matter. We are building an enquiry journey that brings these details together before a provider is appointed.</p><p>Our planned services cover fire risk assessments, doors, alarms, extinguishers and emergency lighting, alongside electrical checks, gas safety and specialist surveys.</p><p>Whether you look after one rental or several commercial premises, our aim is to make the next step clear. Suitability, scope, price and timing must be agreed before any work is arranged.</p></div>
-    </section>
-
-    <section className={styles.principles} aria-labelledby="about-principles-title"><div className="section container">
-      <div className={styles.sectionIntro}><span className="eyebrow">WHAT WE STAND FOR</span><h2 id="about-principles-title">High standards.<br />Human priorities.</h2><p>Four principles behind the experience we’re building.</p></div>
-      <div className={styles.principleGrid}>
-        {principles.map((item, index) => <article className={styles.principle} key={item.title}>
-          <div className={styles.principleMarker} aria-hidden="true">
-            <Icon name={item.icon} />
-            <span>{String(index + 1).padStart(2, '0')}</span>
+  return (
+    <>
+      <Header />
+      <main id="main">
+        <section className={`container ${styles.hero}`}>
+          <nav className={styles.breadcrumb} aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">About us</span></nav>
+          <div className={styles.heroGrid}>
+            <div className={styles.heroCopy}>
+              <span className="eyebrow">{about.eyebrow}</span>
+              <h1>{about.heading}</h1>
+              <p>{about.intro}</p>
+              <a className="button button-dark" href="/contact#request">Get a Quote <Icon name="arrow" /></a>
+              <PoweredByBackBeam />
+            </div>
+            <figure className={styles.heroPhoto}>
+              <Image src="/images/london-fire-safety-hero-navy-red.png" alt="Fire safety professional handling a hose beside a London Fire Safety Group vehicle" fill sizes="(max-width: 760px) 100vw, 50vw" preload />
+            </figure>
           </div>
-          <div><h3>{item.title}</h3><p>{item.body}</p></div>
-        </article>)}
-      </div>
-    </div></section>
+        </section>
+        <p className={`container ${styles.trackRecord}`}>{about.trust}</p>
 
-    <section className="section container" aria-labelledby="about-services-title">
-      <div className={styles.serviceIntro}>
-        <span className={styles.serviceEyebrow}>Our services</span>
-        <h2 id="about-services-title" className={styles.serviceHeading}>Browse <span>safety</span> services</h2>
-        <p>Explore fire, electrical, gas and property safety services.</p>
-      </div>
-      <p className={styles.swipeHint}>Swipe to see all {serviceGroups.length} categories <Icon name="arrow" /></p>
-      <ServiceCardStrip>
-        {serviceGroups.map(group => {
-          const card = serviceCards[group.id];
-          const titleId = `about-${group.id}-title`;
-          const detailsId = `about-${group.id}-details`;
-          return <li key={group.id}>
-            <a className={styles.serviceCard} data-service={group.id} href={'/' + group.id} aria-labelledby={titleId} aria-describedby={detailsId}>
-              <div className={styles.servicePreview}>
-                <div className={styles.servicePhoto}>
-                  <Image src={card.image} alt="" fill sizes="(max-width: 500px) 84vw, (max-width: 760px) 420px, (max-width: 1000px) 48vw, (max-width: 1360px) 24vw, 310px" />
-                </div>
-                <div className={styles.serviceCopy}>
-                  <span className={styles.serviceBadge}><Icon name={card.icon} /></span>
-                  <h3 id={titleId}>{card.title}</h3>
-                  <div className={styles.serviceSummary}>
-                    <p>{card.summary}</p>
-                    <span className={styles.serviceArrow}><Icon name="arrow" /></span>
-                  </div>
-                </div>
+        <div className={`container ${styles.layout}`}>
+          <ResourceContents links={contents} related={{ label: 'Contact us', href: '/contact' }} panel />
+          <div className={styles.body}>
+            <section id="who-we-are" data-resource-topic="who-we-are" className={styles.story}>
+              <h2>Who We Are</h2>
+              <div>
+                {about.who.map(text => <p key={text}>{text}</p>)}
+                <h3>Why We Exist</h3>
+                <p>{about.why}</p>
               </div>
-              <div className={styles.serviceDetails}>
-                <span className={styles.serviceMeta} aria-hidden="true">Safety services</span>
-                <strong className={styles.serviceTitle} aria-hidden="true">{card.title}</strong>
-                <p id={detailsId}>{group.description}</p>
-                <span className={styles.serviceCount} aria-hidden="true"><strong>{group.services.length}</strong> services to explore</span>
-                <span className={styles.serviceAction} aria-hidden="true">Explore services <Icon name="arrow" /></span>
+            </section>
+
+            <section id="what-we-do" data-resource-topic="what-we-do" className={styles.story}>
+              <h2>What We Do and What We Don’t</h2>
+              <div>
+                <h3>What We Do</h3>
+                <ul>{about.whatWeDo.map(text => <li key={text}>{text}</li>)}</ul>
+                <h3>What We Don’t Do</h3>
+                <p>{about.whatWeDontDo}</p>
               </div>
-            </a>
-          </li>;
-        })}
-      </ServiceCardStrip>
-      <div className={styles.promise}><Icon name="check" /><p>Your requirements come first. Provider availability, scope, price and booking details are confirmed before work is arranged.</p></div>
-    </section>
-    <FinalCta />
-  </main><Footer /></>;
+            </section>
+
+            <section id="how-it-works" data-resource-topic="how-it-works" className={styles.story}>
+              <h2>How We Arrange Your Safety Checks</h2>
+              <ol>{about.steps.map(text => <li key={text}>{text}</li>)}</ol>
+            </section>
+
+            {about.serviceInformation.map(([title, paragraphs], index) => {
+              const [, id] = serviceTopics[index];
+              return (
+                <section id={id} data-resource-topic={id} className={styles.story} key={id}>
+                  <h2>{title}</h2>
+                  <div>{paragraphs.map(text => <p key={text}><LinkedCopy text={text} /></p>)}</div>
+                </section>
+              );
+            })}
+
+            <section id="principles" data-resource-topic="principles" className={`${styles.story} ${styles.principles}`} aria-labelledby="about-principles-title">
+              <h2 id="about-principles-title">Our Principles</h2>
+              <div className={styles.principleGrid}>
+                {about.principles.map(([title, body], index) => (
+                  <article className={styles.principle} key={title}>
+                    <div className={styles.principleMarker} aria-hidden="true">
+                      <Icon name={principleIcons[index]} />
+                    </div>
+                    <div><h3>{title}</h3><p>{body}</p></div>
+                  </article>
+                ))}
+              </div>
+            </section>
+
+            <section id="services" data-resource-topic="services" className={styles.story} aria-labelledby="about-services-title">
+              <h2 id="about-services-title">Our Services</h2>
+              <p className={styles.swipeHint}>Swipe to see all {serviceIds.length} categories <Icon name="arrow" /></p>
+              <ServiceCardStrip>
+                {about.services.map(([title, description], index) => {
+                  const id = serviceIds[index];
+                  const card = serviceCards[id];
+                  return (
+                    <li key={id}>
+                      <a className={styles.serviceCard} data-service={id} href={'/' + id} aria-labelledby={`about-${id}-title`} aria-describedby={`about-${id}-details`}>
+                        <div className={styles.servicePreview}>
+                          <div className={styles.servicePhoto}>
+                            <Image src={card.image} alt="" fill sizes="(max-width: 500px) 84vw, (max-width: 760px) 420px, (max-width: 900px) 45vw, (max-width: 1150px) 38vw, 240px" />
+                          </div>
+                          <div className={styles.serviceCopy}>
+                            <span className={styles.serviceBadge}><Icon name={card.icon} /></span>
+                            <h3 id={`about-${id}-title`}>{title}:</h3>
+                            <div className={styles.serviceSummary}>
+                              <p id={`about-${id}-details`}>{description}</p>
+                              <span className={styles.serviceArrow}><Icon name="arrow" /></span>
+                            </div>
+                          </div>
+                        </div>
+                        <div className={styles.serviceDetails} aria-hidden="true">
+                          <strong className={styles.serviceTitle}>{title}:</strong>
+                          <p>{description}</p>
+                          <span className={styles.serviceArrow}><Icon name="arrow" /></span>
+                        </div>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ServiceCardStrip>
+            </section>
+
+            <section id="coverage" data-resource-topic="coverage" className={styles.story}>
+              <h2>Where We Work</h2>
+              <p><LinkedCopy text={about.coverage} /></p>
+            </section>
+
+            <section id="faqs" data-resource-topic="faqs" className={styles.story} aria-labelledby="about-faq-heading">
+              <h2 id="about-faq-heading">Questions About London Fire Safety Group</h2>
+              <div className={styles.faq}>
+                {about.faqs.map(([question, answer]) => (
+                  <details key={question}>
+                    <summary>{question}<span className="faq-plus" aria-hidden="true">+</span></summary>
+                    <p><LinkedCopy text={answer} /></p>
+                  </details>
+                ))}
+              </div>
+            </section>
+
+            <section id="get-in-touch" data-resource-topic="get-in-touch" className={`${styles.story} ${styles.contact}`} aria-labelledby="about-contact-heading">
+              <h2 id="about-contact-heading">Get in Touch</h2>
+              <div>
+                {about.contact.map(text => <p key={text}><LinkedCopy text={text} /></p>)}
+                <a className="button button-dark" href="/contact#request">Get a Quote <Icon name="arrow" /></a>
+              </div>
+            </section>
+
+            <section id="company-information" data-resource-topic="company-information" className={styles.story}>
+              <h2>Company Information</h2>
+              <div>
+                <dl className={styles.company}>{about.company.map(([label, value]) => (
+                  <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
+                ))}</dl>
+                <p>{about.companySummary}</p>
+              </div>
+            </section>
+          </div>
+        </div>
+      </main>
+      <Footer />
+    </>
+  );
 }
