@@ -1,12 +1,13 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { electricalChooser, electricalHub, electricalServices } from '@/content/electrical-safety';
+import { electricalHub, electricalServices } from '@/content/electrical-safety';
 import { pilot } from '@/content/landing';
 import features from '@/content/service-features.json';
 import { Icon } from './icon';
 import { Footer, Header } from './landing-sections';
 import { LeadForm } from './lead-form';
 import { SafetyServiceFinder } from './safety-service-finder';
+import { ServiceBriefBody } from './service-brief-body';
 import styles from './safety-service-page.module.css';
 
 type Service = (typeof electricalServices)[number];
@@ -94,165 +95,6 @@ function ElectricalTrust({ hub }: { hub: boolean }) {
   );
 }
 
-function ServiceCards({ services }: { services: Service[] }) {
-  return (
-    <div className={styles.serviceGrid}>
-      {services.map(service => (
-        <Link className={styles.serviceCard} key={service.slug} id={service.slug} href={servicePath(service.slug)}>
-          <div className={styles.cardImage}>
-            <Image src={cardImages[service.slug]} alt="" fill sizes="(max-width: 560px) calc(100vw - 36px), (max-width: 1000px) 45vw, 410px" />
-            <span>{service.deliverable}</span>
-          </div>
-          <div className={styles.cardBody}>
-            <h3><Icon name={service.icon} /> {service.name}</h3>
-            <p>{service.summary}</p>
-            <span className={styles.cardAction} aria-hidden="true">Explore service <Icon name="arrow" /></span>
-          </div>
-        </Link>
-      ))}
-    </div>
-  );
-}
-
-function ServiceChooser() {
-  return (
-    <section className={styles.chooser} id="choose-a-service">
-      <div className={`section container ${styles.split}`}>
-        <div className={styles.sectionIntro}>
-          <h2>Which electrical service does your property need?</h2>
-          <p>Choose what sounds like your situation to see the recommended starting point.</p>
-          <QuoteLink />
-        </div>
-        <div className={styles.chooserOptions}>
-          {electricalChooser.map(({ prompt, slug, answer }, index) => (
-            <details key={slug} name="electrical-service-chooser" open={index === 0}>
-              <summary>{prompt}<span className="faq-plus" aria-hidden="true">+</span></summary>
-              <div className={styles.chooserAnswer}>
-                <p>{answer}</p>
-                <Link href={servicePath(slug)}>See recommended service <Icon name="arrow" /></Link>
-              </div>
-            </details>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function ElectricalFaq({ service }: { service?: Service }) {
-  return (
-    <section className={styles.faqBand} id="questions">
-      <div className={`section container ${styles.split}`}>
-        <div className={styles.sectionIntro}>
-          <h2>{service ? `${service.name} questions, answered` : 'Electrical safety questions, answered'}</h2>
-          <p>Find out what to expect before you arrange a visit.</p>
-        </div>
-        <div className={styles.faqList}>
-          {(service ?? electricalHub).faqs.map(({ question, answer }) => (
-            <details key={question} name="electrical-questions">
-              <summary>{question}<span className="faq-plus" aria-hidden="true">+</span></summary>
-              <p>{answer}</p>
-            </details>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function QuoteSection({ service, inlineForm }: { service?: Service; inlineForm: boolean }) {
-  return (
-    <section className={styles.quoteBand} id={inlineForm ? undefined : 'request'}>
-      <div className={`section container ${inlineForm ? styles.quoteClose : styles.split}`}>
-        <div className={styles.sectionIntro}>
-          <h2>{service ? `${service.name} quote` : 'Request an electrical safety quote'}</h2>
-          <p>Have your London postcode, property type and any previous reports handy. The provider confirms the scope, price and timing before work is arranged.</p>
-          {pilot.phone && <p><a className={styles.contactLink} href={`tel:${pilot.phone}`}>Call {pilot.phoneLabel}</a></p>}
-        </div>
-        {inlineForm ? <QuoteLink /> : <div className={styles.quotePanel}><LeadForm initialService={service?.slug} quote /></div>}
-      </div>
-    </section>
-  );
-}
-
-function HubContent() {
-  return (
-    <>
-      <section className="section container" id="category-services">
-        <div className={styles.sectionIntro}>
-          <h2>Electrical safety inspections and upgrades</h2>
-          <p>Compare the checks and paperwork available for your property.</p>
-        </div>
-        <ServiceCards services={electricalServices} />
-      </section>
-      <ServiceChooser />
-      <section className="section container" id="how-electrical-enquiries-work">
-        <div className={styles.sectionIntro}>
-          <h2>How to arrange an electrical safety visit</h2>
-        </div>
-        <ol className={styles.topicGrid}>
-          <li><span className={styles.topicIcon}><Icon name="location" /></span><h3>Tell us about the property</h3><p>Share your postcode, how the property is used and the work you have in mind.</p></li>
-          <li><span className={styles.topicIcon}><Icon name="check" /></span><h3>Agree the scope and price</h3><p>Confirm what is included, what access the provider needs and when the work can take place.</p></li>
-          <li><span className={styles.topicIcon}><Icon name="shield" /></span><h3>Get the agreed paperwork</h3><p>After the visit, your provider issues the report, test record or installation certificate for the work carried out.</p></li>
-        </ol>
-      </section>
-      <ElectricalFaq />
-      <section className="section container" aria-labelledby="related-electrical-hub">
-        <div className={styles.sectionIntro}><h2 id="related-electrical-hub">Other property safety services</h2></div>
-        <div className={styles.relatedLinks}>
-          <Link href="/fire-safety"><Icon name="flame" /> Fire safety <Icon name="arrow" /></Link>
-          <Link href="/gas-safety"><Icon name="shield" /> Gas safety <Icon name="arrow" /></Link>
-          <Link href="/property-surveys"><Icon name="building" /> Property surveys <Icon name="arrow" /></Link>
-        </div>
-      </section>
-    </>
-  );
-}
-
-function DetailContent({ service }: { service: Service }) {
-  return (
-    <>
-      <section className="section container" id="what-you-receive">
-        <div className={styles.sectionIntro}>
-          <h2>What you receive</h2>
-          <p>Know what to expect and what to keep in your property records.</p>
-        </div>
-        <div className={styles.topicGrid}>
-          {service.deliverables.map(({ title, body, source }) => (
-            <article key={title}>
-              <span className={styles.topicIcon}><Icon name="check" /></span>
-              <h3>{title}</h3><p>{body}</p>
-              {source && <a href={source.href}>{source.label}</a>}
-            </article>
-          ))}
-        </div>
-      </section>
-      <section className={styles.detailBand} id="before-the-visit">
-        <div className={`section container ${styles.split}`}>
-          <div className={styles.sectionIntro}>
-            <h2>What to know before the visit</h2>
-            <p>Plan access, understand the scope and prepare the details that affect your quote.</p>
-            <QuoteLink />
-          </div>
-          <div className={styles.detailTopics}>
-            {service.topics.map(({ title, body, source }) => (
-              <article key={title}><h3>{title}</h3><p>{body}</p>{source && <a href={source.href}>{source.label}</a>}</article>
-            ))}
-          </div>
-        </div>
-      </section>
-      <ElectricalFaq service={service} />
-      <section className="section container" aria-labelledby="related-electrical-services">
-        <div className={`${styles.sectionIntro} ${styles.relatedIntro}`}>
-          <h2 id="related-electrical-services">Other electrical safety services</h2>
-          <Link className="text-link" href={hubPath}>See all electrical services <Icon name="arrow" /></Link>
-        </div>
-        <ServiceCards services={electricalServices.filter(item => item.slug !== service.slug)} />
-      </section>
-    </>
-  );
-}
-
 export function ElectricalSafetyPage({ service }: { service?: Service }) {
   const inlineForm = Boolean(service && service.slug !== 'consumer-unit-replacement');
   return (
@@ -261,8 +103,7 @@ export function ElectricalSafetyPage({ service }: { service?: Service }) {
       <main id="main" className={styles.page}>
         <ElectricalHero service={service} inlineForm={inlineForm} />
         <div className={service ? styles.trustBand : `${styles.trustBand} ${styles.hubTrustBand}`}><ElectricalTrust hub={!service} /></div>
-        {service ? <DetailContent service={service} /> : <HubContent />}
-        <QuoteSection service={service} inlineForm={inlineForm} />
+        <ServiceBriefBody family="electrical-safety" slug={service?.slug} inlineForm={inlineForm} />
       </main>
       <Footer />
     </>

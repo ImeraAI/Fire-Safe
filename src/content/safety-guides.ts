@@ -1,5 +1,5 @@
 export const safetyIntro = "Plain-English guides to the fire, electrical and gas checks that London landlords, agents, businesses and homeowners need: who needs each check, how often, and what you receive. Use this page to work out what applies to your property, then open the service page for details. The rules below are for England, so check current GOV.UK guidance for your property.";
-export const safetyReview = "Reviewed by [name and qualification] · Last reviewed [date]";
+export const safetyReview = "Last updated 15 December 2026";
 
 export const propertyChecks = {
   headings: ["Property", "Usual checks"],

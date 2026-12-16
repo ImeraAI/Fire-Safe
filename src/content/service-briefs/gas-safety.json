@@ -1,0 +1,1492 @@
+{
+  "hub": {
+    "title": "Gas Safety Services London | Landlords, Homes and CO Alarms",
+    "description": "Gas safety checks and carbon monoxide alarms in London with Gas Safe registered engineers. Landlord records. Price confirmed before any visit.",
+    "sections": [
+      {
+        "title": "What Worries Property Owners About Gas Safety?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Gas is easy to overlook until something goes wrong. The same questions come up:"
+          },
+          {
+            "kind": "text",
+            "text": "Is my gas appliance safe, and how would I know?"
+          },
+          {
+            "kind": "text",
+            "text": "What does a landlord have to do, and what document proves it?"
+          },
+          {
+            "kind": "text",
+            "text": "How often must the check be done?"
+          },
+          {
+            "kind": "text",
+            "text": "Do I need a carbon monoxide alarm?"
+          },
+          {
+            "kind": "text",
+            "text": "What does it cost, and who can I trust to do it?"
+          },
+          {
+            "kind": "text",
+            "text": "The sections below answer each one and link to the service that covers it."
+          }
+        ],
+        "id": "what-worries-property-owners-about-gas-safety"
+      },
+      {
+        "title": "Our Gas Safety Services",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Our gas safety services cover two things. Choose the one that matches your property."
+          }
+        ],
+        "kind": "services",
+        "id": "category-services",
+        "cards": [
+          {
+            "title": "Gas Safety Checks",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "An annual check on gas appliances, flues and pipework, with a Landlord Gas Safety Record for the property.",
+                "action": {
+                  "label": "Explore gas safety checks",
+                  "href": "/gas-safety/gas-safety-checks"
+                }
+              }
+            ],
+            "tag": "Certificate",
+            "href": "/gas-safety/gas-safety-checks"
+          },
+          {
+            "title": "Carbon Monoxide Alarms",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Carbon monoxide alarms installed, tested and replaced, with a record for your files.",
+                "action": {
+                  "label": "Explore carbon monoxide alarms",
+                  "href": "/gas-safety/carbon-monoxide-alarms"
+                }
+              }
+            ],
+            "href": "/gas-safety/carbon-monoxide-alarms"
+          }
+        ]
+      },
+      {
+        "title": "Which Gas Safety Service Does Your Property Need?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Searching for gas safety near me? We arrange gas safety checks across all London boroughs, and a gas safety check London landlords need is the same annual check wherever the property is. Use this to find the right service."
+          },
+          {
+            "kind": "table",
+            "headings": [
+              "If this sounds like you...",
+              "You usually need..."
+            ],
+            "rows": [
+              [
+                "I rent out a home with a gas boiler, hob or fire",
+                "Gas safety check"
+              ],
+              [
+                "I am a landlord and my gas record is about to expire",
+                "Gas safety check"
+              ],
+              [
+                "I live in my own home and want to know the gas appliances are safe",
+                "Gas safety check"
+              ],
+              [
+                "I have a gas boiler, a solid fuel fire or another fixed appliance with no alarm",
+                "Carbon monoxide alarm"
+              ],
+              [
+                "I let a home and need alarms for the start of a tenancy",
+                "Carbon monoxide alarm"
+              ]
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "A Rented Home With Gas Appliances",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A landlord must have every gas appliance, flue and pipe checked each year, give tenants a copy of the record, and fit carbon monoxide alarms where the rules require them. See the gas safety checks page for the details."
+          },
+          {
+            "kind": "subheading",
+            "text": "An Owner-Occupied Home",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "There is no legal duty on someone who lives in their own home, but an annual check is sensible, especially for an older boiler. A carbon monoxide alarm is worth having in any home with a fuel-burning appliance."
+          }
+        ],
+        "kind": "chooser",
+        "id": "choose-a-service"
+      },
+      {
+        "title": "How Often Do Gas Safety Checks Need to Happen?",
+        "blocks": [
+          {
+            "kind": "table",
+            "headings": [
+              "Check",
+              "Typical interval"
+            ],
+            "rows": [
+              [
+                "Gas safety check (rented homes)",
+                "Every 12 months, and before a new tenancy if the record has expired"
+              ],
+              [
+                "Gas safety check (own home)",
+                "Yearly is recommended, but it is not a legal duty"
+              ],
+              [
+                "Carbon monoxide alarm",
+                "Test regularly, often monthly, and replace at the end of the alarm's life"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "A gas safety inspection is also worth arranging after a new appliance is fitted, after a repair, or if you notice signs of a problem such as a yellow flame or soot marks."
+          }
+        ],
+        "id": "how-often-do-gas-safety-checks-need-to-happen"
+      },
+      {
+        "title": "What Does the Law Say About Gas Safety?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Landlord Gas Safety Duties",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The Gas Safety (Installation and Use) Regulations 1998 require landlords to have gas appliances, flues and pipework checked every 12 months by a Gas Safe registered engineer. The landlord must give tenants a copy of the record within 28 days of the check, or to new tenants before they move in, and keep the record for two years. Carbon monoxide alarm rules for rented homes are in separate regulations. Check current government guidance for the details."
+          },
+          {
+            "kind": "subheading",
+            "text": "Gas Safe Registration",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "By law, anyone who works on gas appliances in Great Britain must be on the Gas Safe Register. Engineers carry an ID card showing what they are qualified to work on. You can check any engineer on the Gas Safe Register website before you let them in."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "What Gas Safety Problems Are Commonly Found?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Boilers and fires that have not been checked for more than a year"
+              },
+              {
+                "kind": "text",
+                "text": "Flues that are damaged, blocked or badly fitted"
+              },
+              {
+                "kind": "text",
+                "text": "Gas appliances in rooms with poor ventilation"
+              },
+              {
+                "kind": "text",
+                "text": "Appliances that burn badly, with yellow flames or soot marks"
+              },
+              {
+                "kind": "text",
+                "text": "No carbon monoxide alarm in a room with a fuel-burning appliance"
+              },
+              {
+                "kind": "text",
+                "text": "Gas appliances fitted or repaired by someone who is not Gas Safe registered"
+              },
+              {
+                "kind": "text",
+                "text": "No record of the last check"
+              }
+            ]
+          }
+        ],
+        "id": "what-gas-safety-problems-are-commonly-found"
+      },
+      {
+        "title": "What Affects the Cost of Gas Safety Checks?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The cost of a gas safety check depends on the property, not on a standard rate. The main factors are the number of gas appliances, such as a boiler, a hob and a fire, the type and position of the flues, access, how soon you need it, and whether you want a boiler service as well. Landlords with several properties can often arrange them together. Compare quotes by what they include, and check that the record is included. Repairs found by the check are separate."
+          }
+        ],
+        "id": "what-affects-the-cost-of-gas-safety-checks"
+      },
+      {
+        "title": "How Our Gas Safety Services Work: Check, Alarm and Record",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "1. Tell Us About Your Property",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, property type and the gas appliances you have."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. We Confirm the Service and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. The Work Is Carried Out",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The engineer carries out the check or installs the alarm, and you receive the record afterwards."
+          },
+          {
+            "kind": "subheading",
+            "text": "Choosing a Gas Safe Registered Engineer",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Ask to see the engineer's Gas Safe ID card and check the number on the Gas Safe Register website. Make sure the card lists the type of appliance you have. Ask what the record looks like and what happens if a fault is found."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the engineer. The engineer carries out the work and issues the record. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-gas-enquiries-work"
+      },
+      {
+        "title": "Gas Safety Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "What gas safety checks does a landlord need?",
+            "answer": {
+              "kind": "text",
+              "text": "An annual check of every gas appliance, flue and pipe in the rented property by a Gas Safe registered engineer, with a copy of the record given to tenants within 28 days. Landlords must also fit carbon monoxide alarms where the rules require them."
+            }
+          },
+          {
+            "question": "How often is a gas safety check required?",
+            "answer": {
+              "kind": "text",
+              "text": "Every 12 months for rented homes. For an owner-occupied home it is not a legal duty, but an annual check is recommended."
+            }
+          },
+          {
+            "question": "Do I get a gas safety certificate?",
+            "answer": {
+              "kind": "text",
+              "text": "You receive a Landlord Gas Safety Record, which people often call a gas safety certificate. It lists the appliances checked, the result and any faults."
+            }
+          },
+          {
+            "question": "Who do I call for a gas leak in London?",
+            "answer": {
+              "kind": "text",
+              "text": "Call the National Gas Emergency Service on 0800 111 999. It is free and open 24 hours, and the call is passed to the gas network operator for your area. Leave the property first if you can do so safely."
+            }
+          },
+          {
+            "question": "Is it free to get a gas leak checked?",
+            "answer": {
+              "kind": "text",
+              "text": "Reporting a suspected leak is free, and the emergency service will usually make the supply safe at no charge. Repairs to appliances or pipes inside your property are your responsibility and are not free."
+            }
+          },
+          {
+            "question": "How much does a gas safety check cost in the UK?",
+            "answer": {
+              "kind": "text",
+              "text": "A gas safety check usually costs £60 to £90 for a boiler and one other appliance, with each extra appliance adding £10 to £20. In London, expect about £80 to £120. The price depends on the number of appliances, the flues and access. Combining the check with a boiler service often costs less than booking them separately. Quotes should say whether the record is included. We confirm the price before any visit."
+            }
+          },
+          {
+            "question": "What is the difference between a boiler service and a gas safety check?",
+            "answer": {
+              "kind": "text",
+              "text": "A gas safety check tests that appliances, flues and pipework are safe to use, and produces the record a landlord needs. A boiler service is a deeper maintenance visit that checks efficiency and keeps the boiler running well. They are separate jobs, and some engineers offer both. We arrange the safety check."
+            }
+          },
+          {
+            "question": "Do I need a carbon monoxide alarm?",
+            "answer": {
+              "kind": "text",
+              "text": "In a rented home in England, yes, in any room used as living space that has a fixed combustion appliance, such as a gas boiler. Owners are not legally required to fit one, but it is strongly recommended."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Other Property Safety Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Fire Safety",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Risk assessments, fire doors, alarms, extinguishers and emergency lighting."
+              }
+            ],
+            "href": "/fire-safety"
+          },
+          {
+            "title": "Electrical Safety",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "EICR, PAT testing and consumer unit replacement."
+              }
+            ],
+            "href": "/electrical-safety"
+          },
+          {
+            "title": "Property Surveys",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Asbestos surveys and property safety management."
+              }
+            ],
+            "href": "/property-surveys"
+          }
+        ],
+        "id": "other-property-safety-services"
+      }
+    ],
+    "quote": {
+      "title": "Request a Gas Safety Quote",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, property type and the gas appliances you have. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us What Your Property Needs",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  },
+  "gas-safety-checks": {
+    "title": "Gas Safety Certificate London | Landlord Gas Safety Check",
+    "description": "Gas safety certificate in London for landlords and homeowners. Gas Safe registered engineers, landlord gas safety record, price confirmed before any visit.",
+    "sections": [
+      {
+        "title": "What You Receive After a Gas Safety Check",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "After the check you receive a written record you can give to tenants, keep on file and show to a council or an insurer."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Landlord Gas Safety Record",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Technically it is a record, not a certificate, and it used to be known as a CP12. Landlords, agents and tenants still call it a gas safety certificate. Gas safety certificates London landlords hold for each property are all the same document. It is the proof that the check was done by a Gas Safe registered engineer."
+          },
+          {
+            "kind": "subheading",
+            "text": "What the Record Includes",
+            "level": 3
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "The property address and the date of the check"
+              },
+              {
+                "kind": "text",
+                "text": "The engineer's name, signature and Gas Safe registration number"
+              },
+              {
+                "kind": "text",
+                "text": "Each gas appliance and flue checked, and where it is"
+              },
+              {
+                "kind": "text",
+                "text": "The tests carried out and the result for each appliance"
+              },
+              {
+                "kind": "text",
+                "text": "Any fault found and the action taken or advised"
+              },
+              {
+                "kind": "text",
+                "text": "The date the next check is due"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Must Receive a Copy",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A landlord must give tenants a copy within 28 days of the check, and give new tenants a copy before they move in. Keep your own copy for two years.",
+            "links": [
+              {
+                "label": "",
+                "href": "/resources/safety-guides#gas"
+              }
+            ]
+          }
+        ],
+        "id": "what-you-receive",
+        "kind": "deliverables"
+      },
+      {
+        "title": "Who Needs a Gas Safety Check?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Private landlords of houses, flats and rooms that have gas appliances"
+              },
+              {
+                "kind": "text",
+                "text": "Letting agents managing rented homes"
+              },
+              {
+                "kind": "text",
+                "text": "Owners of HMOs and shared houses"
+              },
+              {
+                "kind": "text",
+                "text": "Landlords of holiday lets and furnished lets where rent is paid"
+              },
+              {
+                "kind": "text",
+                "text": "Homeowners who want to know their appliances are safe"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "A gas safety certificate for landlords is a legal duty in England. A landlord who does not hold a valid record can be prosecuted. A landlord's gas safety certificate is not a one-off, because it has to be renewed every year."
+          }
+        ],
+        "id": "who-needs-a-gas-safety-check"
+      },
+      {
+        "title": "What Does the Law Require?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "The Gas Safety Regulations",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The Gas Safety (Installation and Use) Regulations 1998 require landlords to have every gas appliance, flue and pipe they supply checked every 12 months by a Gas Safe registered engineer. A landlord gas safety certificate London councils or tenants ask for must be in date. Tenants' own appliances are not covered, but the flue that serves them is."
+          },
+          {
+            "kind": "subheading",
+            "text": "Gas Safe Registration",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "By law, anyone who works on gas appliances in Great Britain must be on the Gas Safe Register. The engineer carries an ID card showing what they can work on. Check the number on the Gas Safe Register website before they start.",
+            "links": [
+              {
+                "label": "Gas Safe Register website",
+                "href": "https://www.gassaferegister.co.uk/find-an-engineer-or-check-the-register/"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "Giving the Record to Tenants",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Copy to existing tenants within 28 days of each check, and to new tenants before they move in. Keep records for two years. Check current government guidance for the details."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "What Does the Engineer Check?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The engineer checks that each appliance is safe to use, not that it is efficient."
+          },
+          {
+            "kind": "subheading",
+            "text": "Appliances and Flues",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Boilers, hobs, ovens and gas fires are checked for safe operation. The flue is checked to make sure fumes escape safely and are not leaking into the room. Flue gas analysis may be used."
+          },
+          {
+            "kind": "subheading",
+            "text": "Safety Devices",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The engineer tests flame failure devices, controls and gas pressure where needed, and checks the pipework for signs of damage and leaks."
+          },
+          {
+            "kind": "subheading",
+            "text": "Ventilation",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Appliances need enough air to burn safely. The engineer checks the room has the ventilation the appliance requires."
+          }
+        ],
+        "id": "what-does-the-engineer-check"
+      },
+      {
+        "title": "Which Type of Check Do You Need?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Rented Homes",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The annual check is a legal duty. The engineer checks every appliance and flue the landlord supplies and issues the record. Pair it with a carbon monoxide alarm check.",
+            "links": [
+              {
+                "label": "carbon monoxide alarm check",
+                "href": "/gas-safety/carbon-monoxide-alarms"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "HMOs",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Houses let to several households usually have more appliances and shared areas. Allow more time, and keep one record for each gas appliance on site."
+          },
+          {
+            "kind": "subheading",
+            "text": "Owner-Occupied Homes",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Do homeowners need a gas safety certificate? Not by law, but a yearly check is strongly recommended, especially for an older boiler. A record is also useful when you sell."
+          }
+        ],
+        "id": "which-type-of-check-do-you-need"
+      },
+      {
+        "title": "How to Get a Gas Safety Certificate: 4 Simple Steps",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "How do I get a gas safety certificate? These are the four steps."
+          },
+          {
+            "kind": "subheading",
+            "text": "1. Request a Quote",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, property type and the gas appliances you have, such as a boiler, a hob or a fire."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. We Confirm Details and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. The Gas Safety Visit",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The engineer checks each appliance and flue, and may need access to every room with gas. Allow an hour or more, depending on how many appliances there are."
+          },
+          {
+            "kind": "subheading",
+            "text": "4. You Receive the Record",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The Landlord Gas Safety Record follows the visit, often on the same day. Your provider confirms timings when you book."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the engineer. The engineer carries out the check and issues the record. Ask to see the Gas Safe ID card and check it on the register. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-to-get-a-gas-safety-certificate-4-simple-steps"
+      },
+      {
+        "title": "What If the Engineer Finds a Fault?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Unsafe Appliances",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "An appliance can be classed as immediately dangerous, at risk, or not to current standards. If it is immediately dangerous, the engineer can disconnect it and label it, and it must not be used until it is made safe."
+          },
+          {
+            "kind": "subheading",
+            "text": "Repairs and Next Steps",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A Gas Safe registered engineer must carry out any repair. After the repair, ask for the record to be updated or re-issued. Keep both copies and the repair invoice."
+          }
+        ],
+        "id": "what-if-the-engineer-finds-a-fault"
+      },
+      {
+        "title": "What If a Gas Safety Certificate Is Late or Missing?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "For Tenants",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "If a tenant's gas safety certificate is late, ask your landlord for it in writing, and keep a copy of your request. If you do not receive it, you can contact the local council's environmental health team. If you smell gas at any time, call the National Gas Emergency Service.",
+            "links": [
+              {
+                "label": "",
+                "href": "/resources/safety-guides#gas"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "For Landlords",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The check can be done up to two months before the record expires without losing the original date, so book early. A landlord who lets a property without a valid record can be prosecuted."
+          }
+        ],
+        "id": "what-if-a-gas-safety-certificate-is-late-or-missing"
+      },
+      {
+        "title": "How Long Does a Gas Safety Certificate Last?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A gas safety certificate lasts 12 months. How long a gas safety certificate lasts is set by the next check date written on the record. Keep each record for two years."
+          }
+        ],
+        "id": "how-long-does-a-gas-safety-certificate-last"
+      },
+      {
+        "title": "Gas Safety Certificate Cost: What Affects the Price in London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The cost of a gas safety certificate depends on the property, not on a standard rate. The main factors are the number of gas appliances, the type and position of the flues, access, and how soon you need it. Landlords with several properties can often arrange them together. Compare quotes by what they include, and check the record is included. Repairs are separate.",
+            "links": [
+              {
+                "label": "",
+                "href": "/resources/cost-guides#gas"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "How Much Is a Landlord Gas Safety Certificate?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "How much a landlord gas safety certificate is depends mainly on the number of appliances. A flat with a single boiler costs less than a house with a boiler, hob and fire, or an HMO. We confirm the price before any visit."
+          }
+        ],
+        "id": "gas-safety-certificate-cost-what-affects-the-price-in-london"
+      },
+      {
+        "title": "What Problems Are Commonly Found?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Records that have expired"
+              },
+              {
+                "kind": "text",
+                "text": "Flues that are damaged, blocked or badly fitted"
+              },
+              {
+                "kind": "text",
+                "text": "Poor ventilation in the room"
+              },
+              {
+                "kind": "text",
+                "text": "Appliances that burn badly, with yellow flames or soot"
+              },
+              {
+                "kind": "text",
+                "text": "Gas fires and boilers that were never checked"
+              },
+              {
+                "kind": "text",
+                "text": "Appliances fitted by someone who was not Gas Safe registered"
+              },
+              {
+                "kind": "text",
+                "text": "No carbon monoxide alarm in the room"
+              }
+            ]
+          }
+        ],
+        "id": "what-problems-are-commonly-found"
+      },
+      {
+        "title": "Gas Safety Certificate Near Me? Coverage Across London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Looking for a gas safety certificate near me? We cover all 32 London boroughs and the City, and arrange a gas safety certificate London-wide, including a gas safety certificate in west London, from Ealing and Hammersmith to Croydon and Richmond. Enter your postcode and we confirm availability."
+          },
+          {
+            "kind": "action",
+            "text": "Check my postcode",
+            "href": "#request"
+          }
+        ],
+        "id": "gas-safety-certificate-near-me-coverage-across-london"
+      },
+      {
+        "title": "Gas Safety Certificate Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "What is a gas safety certificate?",
+            "answer": {
+              "kind": "text",
+              "text": "A record, officially called a Landlord Gas Safety Record, showing a Gas Safe registered engineer has checked the gas appliances and flues in a property and whether they are safe."
+            }
+          },
+          {
+            "question": "Do homeowners need a gas safety certificate?",
+            "answer": {
+              "kind": "text",
+              "text": "Not by law. A yearly check is still recommended, especially for an older boiler, and a record is useful when you sell."
+            }
+          },
+          {
+            "question": "How much is a gas safety certificate? (keep as is)",
+            "answer": {
+              "kind": "text",
+              "text": "A gas safety certificate London quote usually starts around £80 to £120 for a boiler and one other appliance. Outside London, the typical range is £60 to £90. Each extra appliance, such as a gas hob or fire, adds about £10 to £20. The price depends on the number of appliances, the flues and access. A quote should say whether the record is included, because it is normally part of the engineer's fee. We confirm the price before any visit."
+            }
+          },
+          {
+            "question": "How long does a gas safety certificate last?",
+            "answer": {
+              "kind": "text",
+              "text": "12 months. The next check date is on the record, and the check can be done up to two months early without losing the original date."
+            }
+          },
+          {
+            "question": "How do I get a gas safety certificate?",
+            "answer": {
+              "kind": "text",
+              "text": "Request a quote, confirm the price and date, and a Gas Safe registered engineer carries out the check and issues the record."
+            }
+          },
+          {
+            "question": "Is a gas safety certificate a legal requirement for landlords?",
+            "answer": {
+              "kind": "text",
+              "text": "Yes, in England. Landlords must have every gas appliance, flue and pipe they supply checked each year by a Gas Safe registered engineer, and give tenants a copy."
+            }
+          },
+          {
+            "question": "What happens if a gas safety certificate is late?",
+            "answer": {
+              "kind": "text",
+              "text": "Tenants should ask the landlord in writing and can contact the council's environmental health team. Landlords can be prosecuted for letting without a valid record."
+            }
+          },
+          {
+            "question": "Do tenants need a copy of the record?",
+            "answer": {
+              "kind": "text",
+              "text": "Yes. Landlords must give existing tenants a copy within 28 days of each check, and new tenants a copy before they move in."
+            }
+          },
+          {
+            "question": "What should I do if I smell gas?",
+            "answer": {
+              "kind": "text",
+              "text": "Do not use switches or flames, open windows, turn off the gas at the meter if it is safe, leave and call the National Gas Emergency Service on 0800 111 999."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Other Safety Checks Landlords May Need",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Carbon Monoxide Alarms",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Where carbon monoxide alarms are required, and how they are installed."
+              }
+            ],
+            "href": "/gas-safety/carbon-monoxide-alarms"
+          },
+          {
+            "title": "Residential EICR",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "The electrical safety certificate landlords also need."
+              }
+            ],
+            "href": "/electrical-safety/residential-eicr"
+          },
+          {
+            "title": "Smoke and Heat Alarms",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Alarms for homes and shared houses."
+              }
+            ],
+            "href": "/fire-safety/smoke-heat-alarms"
+          },
+          {
+            "title": "Fire Risk Assessment",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A whole-building review, for HMOs and shared buildings."
+              }
+            ],
+            "href": "/fire-safety/fire-risk-assessment"
+          }
+        ],
+        "id": "other-safety-checks-landlords-may-need"
+      }
+    ],
+    "quote": {
+      "title": "Request a Gas Safety Check",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, property type and the gas appliances you have. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us About Your Property",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  },
+  "carbon-monoxide-alarms": {
+    "title": "Carbon Monoxide Alarm Installation London | Testing",
+    "description": "Carbon monoxide alarm installation and testing in London for landlords, HMOs and homeowners. Installation record. Price confirmed before any visit.",
+    "sections": [
+      {
+        "title": "Why Carbon Monoxide Alarms Matter",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Carbon monoxide forms when gas, oil, coal or wood burn without enough air. A faulty boiler, a blocked flue or a poorly ventilated room can let it build up. Early symptoms such as headaches, dizziness and nausea are easy to mistake for flu, and in a closed room it can be dangerous before anyone notices."
+          },
+          {
+            "kind": "text",
+            "text": "An alarm gives the warning that people cannot get from their senses. It does not replace the annual gas safety check, which looks at the appliance itself. The two work together."
+          }
+        ],
+        "id": "why-carbon-monoxide-alarms-matter"
+      },
+      {
+        "title": "What Installation and Testing Include",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Installing the Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Carbon monoxide detector installation starts with a look at which rooms have fuel-burning appliances and where people sleep. The engineer fits each alarm in the right position, following the manufacturer's instructions, and tests it before handover. CO alarm installation is quick for most homes."
+          },
+          {
+            "kind": "subheading",
+            "text": "Testing Existing Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Carbon monoxide alarm testing by an engineer includes checking the alarm's date, testing the sensor, replacing batteries where needed and recording the result."
+          },
+          {
+            "kind": "subheading",
+            "text": "Replacing Out-of-Date Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The sensor inside a carbon monoxide detector alarm wears out, usually after five to ten years. The engineer checks the end-of-life date and replaces any alarm that is faulty or past its date."
+          }
+        ],
+        "id": "what-installation-and-testing-include"
+      },
+      {
+        "title": "Where Should Carbon Monoxide Alarms Be Installed?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Where should carbon monoxide detectors be installed? The answer depends on the room and the alarm, so always follow the manufacturer's instructions. These are the general rules."
+          },
+          {
+            "kind": "subheading",
+            "text": "In the Room With the Appliance",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Fit an alarm in every room that has a fuel-burning appliance, such as a boiler, a gas fire or a wood burner. Where to install a carbon monoxide alarm in that room is usually about one to three metres from the appliance, either high on the wall or on the ceiling, as the manufacturer says."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Best Position in the Room",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The best place to install a carbon monoxide alarm is in open air where gas can reach it: away from cookers and steam, away from windows, doors and vents, and not in a cupboard or behind furniture."
+          },
+          {
+            "kind": "subheading",
+            "text": "Bedrooms and Sleeping Areas",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Put an alarm in any bedroom that has a fuel-burning appliance, and near sleeping areas where an appliance is next door, so the alarm is loud enough to wake people."
+          },
+          {
+            "kind": "subheading",
+            "text": "Where Not to Put an Alarm",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Avoid bathrooms, damp places and spots right next to an appliance. Do not paint over or cover an alarm."
+          }
+        ],
+        "id": "where-should-carbon-monoxide-alarms-be-installed"
+      },
+      {
+        "title": "How to Test a Carbon Monoxide Alarm",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Using the Test Button",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "How to test a carbon monoxide alarm at home: press and hold the test button until the alarm sounds, once a month. The button checks the electronics and the sounder. It does not prove the sensor still works."
+          },
+          {
+            "kind": "subheading",
+            "text": "How to Check a Carbon Monoxide Alarm Is Working",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "How do I know my carbon monoxide alarm is working? Look at the indicator light, check the end-of-life date on the back, and listen for a chirp that signals low battery or a fault. If it has passed its date, replace it."
+          },
+          {
+            "kind": "subheading",
+            "text": "When a Professional Test Is Needed",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Carbon monoxide testing in a home by an engineer uses a test gas that checks the sensor itself. It is the way to be sure, and it suits landlords who need a record of testing."
+          },
+          {
+            "kind": "subheading",
+            "text": "How Often to Test",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Test the button once a month, and test again at the start of each tenancy. Replace the alarm at the end of its stated life."
+          }
+        ],
+        "id": "how-to-test-a-carbon-monoxide-alarm"
+      },
+      {
+        "title": "What You Receive",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "The Installation and Test Record",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A record lists each alarm, its location, its type, the date and the test result. There is no formal certificate for this work, so ask your provider what it issues."
+          },
+          {
+            "kind": "subheading",
+            "text": "What to Keep for Your Files",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Landlords should keep the record with the tenancy file, along with the date the alarms were tested at the start of each tenancy, and with the gas safety record."
+          }
+        ],
+        "id": "what-you-receive",
+        "kind": "deliverables"
+      },
+      {
+        "title": "Who Needs Carbon Monoxide Alarms?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Landlords and Rented Homes",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "In England, private landlords must fit a carbon monoxide alarm in any room used as living accommodation that has a fixed combustion appliance, such as a gas boiler. They must also test the alarm at the start of each tenancy."
+          },
+          {
+            "kind": "subheading",
+            "text": "Homes With Gas, Oil or Solid Fuel Appliances",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Any home with a boiler, gas fire, wood burner or open fire should have an alarm, whether or not the law requires it."
+          },
+          {
+            "kind": "subheading",
+            "text": "Shared Buildings",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Blocks of flats and HMOs with shared boilers, plant rooms or communal heating need alarms in the right places, as set by the fire risk assessment and the licence."
+          }
+        ],
+        "id": "who-needs-carbon-monoxide-alarms"
+      },
+      {
+        "title": "Which Types of Alarm Are There?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Choose an alarm that meets BS EN 50291 and carries a recognised mark such as the Kitemark."
+          },
+          {
+            "kind": "subheading",
+            "text": "Battery Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Simple to fit and suit most homes. Sealed units with a battery that lasts as long as the alarm removes the need to change batteries."
+          },
+          {
+            "kind": "subheading",
+            "text": "Mains-Powered Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Wired into the electrics with a battery back-up. They suit homes where wiring is easy to reach and can be interlinked."
+          },
+          {
+            "kind": "subheading",
+            "text": "Combined Smoke and Carbon Monoxide Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "One unit does both jobs, which suits small spaces. Check what a combined alarm detects and where it needs to go. For smoke detection, see our smoke and heat alarms service."
+          }
+        ],
+        "id": "which-types-of-alarm-are-there"
+      },
+      {
+        "title": "Carbon Monoxide Alarm Regulations for Landlords in England",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Landlord Carbon Monoxide Alarm Regulations (2022 Amendment)",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The landlord carbon monoxide alarm regulations in England are the Smoke and Carbon Monoxide Alarm Regulations, amended in 2022. They require a carbon monoxide alarm in any room used as living accommodation with a fixed combustion appliance, apart from a gas cooker. Landlords must test the alarm at the start of each tenancy and repair or replace a faulty one once they are told. The local council can fine a landlord who does not comply. Our landlord safety certificates guide sets out the other checks landlords need. Check current government guidance for the details."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Standard for Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "BS EN 50291 is the standard for domestic carbon monoxide alarms. Buy and fit only alarms that meet it."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Law and Official Guidance",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The landlord duties above come from The Smoke and Carbon Monoxide Alarm (England) Regulations 2015, as amended by The Smoke and Carbon Monoxide Alarm (Amendment) Regulations 2022, which came into force on 1 October 2022 and extended the rules to more landlords and more appliances. The government's guidance for landlords and tenants explains them in plain English. Local councils enforce the rules, so contact yours if you are unsure how they apply to your property."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "How Does Carbon Monoxide Alarm Installation Work?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "1. Request a Quote",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, property type, the fuel-burning appliances you have, and whether you need installation, testing or replacement."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. We Confirm the Number of Alarms and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. The Installation or Testing Visit",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The engineer installs or tests the alarms and records the result. Access to the rooms with appliances is needed."
+          },
+          {
+            "kind": "subheading",
+            "text": "4. You Receive the Records",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The record follows the visit. Your provider confirms timings when you book."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Installs Carbon Monoxide Alarms?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Carbon monoxide alarm installers should be competent, carry public liability insurance and fit alarms that meet BS EN 50291. Gas appliances themselves can only be worked on by a Gas Safe registered engineer, who you can check on the Gas Safe Register."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the installer. The installer carries out the work and issues the record. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-does-carbon-monoxide-alarm-installation-work"
+      },
+      {
+        "title": "What If an Alarm Sounds or Fails?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If the alarm sounds continuously, leave the building, get into fresh air and call the National Gas Emergency Service. Do not go back in until it is safe. If you feel unwell, get medical help."
+          },
+          {
+            "kind": "text",
+            "text": "A carbon monoxide alarm beeping at intervals usually means a low battery, a fault or the end of the alarm's life. Check the instructions for the pattern. Replace or repair the alarm, and keep the record. In a rented home, a landlord must repair or replace a faulty alarm once told."
+          }
+        ],
+        "id": "what-if-an-alarm-sounds-or-fails"
+      },
+      {
+        "title": "What Problems Are Commonly Found?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "No alarm in a room with a boiler or fire"
+              },
+              {
+                "kind": "text",
+                "text": "Alarms that are out of date or have never been tested"
+              },
+              {
+                "kind": "text",
+                "text": "Batteries removed after a nuisance beep"
+              },
+              {
+                "kind": "text",
+                "text": "Alarms placed in cupboards, behind curtains or next to cookers"
+              },
+              {
+                "kind": "text",
+                "text": "Alarms that do not meet the standard"
+              },
+              {
+                "kind": "text",
+                "text": "No record of testing at the start of a tenancy"
+              }
+            ]
+          }
+        ],
+        "id": "what-problems-are-commonly-found"
+      },
+      {
+        "title": "Carbon Monoxide Alarm Installation Cost: What Affects the Price in London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The cost of carbon monoxide alarm installation depends on the number of alarms and rooms, the type of alarm, and whether you want testing and a record as well. Battery alarms cost least. Mains-powered alarms cost more because they are wired in. Compare quotes by what they include."
+          }
+        ],
+        "id": "carbon-monoxide-alarm-installation-cost-what-affects-the-price-in-london"
+      },
+      {
+        "title": "Carbon Monoxide Alarms Near Me? Coverage Across London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Looking for carbon monoxide alarm installers near me? We cover all 32 London boroughs and the City, from Westminster and Camden to Croydon and Richmond. Enter your postcode and we confirm availability. See the full list of gas safety services we arrange."
+          },
+          {
+            "kind": "action",
+            "text": "Check my postcode",
+            "href": "#request"
+          }
+        ],
+        "id": "carbon-monoxide-alarms-near-me-coverage-across-london"
+      },
+      {
+        "title": "Carbon Monoxide Alarm Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "Where should carbon monoxide alarms go?",
+            "answer": {
+              "kind": "text",
+              "text": "In the same room as the appliance, about one to three metres from it, away from cookers and steam, and in the bedroom if the appliance is there. Follow the manufacturer's instructions."
+            }
+          },
+          {
+            "question": "How do I test my carbon monoxide alarm?",
+            "answer": {
+              "kind": "text",
+              "text": "Press and hold the test button once a month. For proof that the sensor works, ask an engineer to test it with test gas."
+            }
+          },
+          {
+            "question": "How do I know if my carbon monoxide alarm is working?",
+            "answer": {
+              "kind": "text",
+              "text": "Check the indicator light, the end-of-life date and the test button. A chirp means low battery or a fault, and an alarm past its date should be replaced."
+            }
+          },
+          {
+            "question": "Are carbon monoxide alarms a legal requirement for landlords?",
+            "answer": {
+              "kind": "text",
+              "text": "Yes, in England. Landlords must fit an alarm in any room used as living accommodation with a fixed combustion appliance, apart from a gas cooker, and test it at the start of each tenancy."
+            }
+          },
+          {
+            "question": "What should I do if my carbon monoxide alarm goes off?",
+            "answer": {
+              "kind": "text",
+              "text": "Leave the building, get into fresh air, call the National Gas Emergency Service on 0800 111 999 and get medical help if you feel unwell. Do not go back in until it is declared safe."
+            }
+          },
+          {
+            "question": "What does a carbon monoxide alarm sound like?",
+            "answer": {
+              "kind": "text",
+              "text": "A full alarm is loud and repeated, and the pattern differs by make. A single chirp now and then usually means a low battery or the end of the alarm's life. Check your alarm's manual."
+            }
+          },
+          {
+            "question": "How much does carbon monoxide alarm installation cost in London?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the number of alarms, the type and whether testing is included. We confirm the price before any visit."
+            }
+          },
+          {
+            "question": "Do carbon monoxide alarms replace a gas safety check?",
+            "answer": {
+              "kind": "text",
+              "text": "No. An alarm warns you if carbon monoxide is present. The gas safety check examines the appliance and flue to stop it being produced. A rented home needs both."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Related Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Gas Safety Checks",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "An annual check on gas appliances and flues, with a landlord record."
+              }
+            ],
+            "href": "/gas-safety/gas-safety-checks"
+          },
+          {
+            "title": "Smoke and Heat Alarms",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Alarms for homes and shared houses."
+              }
+            ],
+            "href": "/fire-safety/smoke-heat-alarms"
+          },
+          {
+            "title": "Fire Alarm Installation and Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Systems for shared buildings and commercial premises."
+              }
+            ],
+            "href": "/fire-safety/fire-alarm-installation-testing"
+          },
+          {
+            "title": "Residential EICR",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "The electrical safety certificate landlords also need."
+              }
+            ],
+            "href": "/electrical-safety/residential-eicr"
+          }
+        ],
+        "id": "related-services"
+      }
+    ],
+    "quote": {
+      "title": "Request Carbon Monoxide Alarm Installation",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, property type and the fuel-burning appliances you have. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us About Your Property",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  }
+}

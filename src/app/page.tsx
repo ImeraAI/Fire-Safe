@@ -8,6 +8,7 @@ import { LeadForm } from '@/components/lead-form';
 import { audiences } from '@/content/audiences';
 import { audienceGuidance, certificateCards, enquirySteps, guideCards, homeFaqs, lawCards, reasons, serviceCards } from '@/content/home';
 import { pilot } from '@/content/landing';
+import { BriefLinks } from './resources/brief-links';
 import styles from './home.module.css';
 
 export const metadata: Metadata = {
@@ -48,7 +49,7 @@ function ServiceSections() {
     <>
       <section id="services" className={`container ${styles.section}`} aria-labelledby="home-services-heading">
         <h2 id="home-services-heading">Fire, Electrical, Gas and Property Safety Services in London</h2>
-        <p>Choose the category that matches your property, or <a href="#request">ask about several checks at once</a>.</p>
+        <p>Most London properties need more than one check. Choose the category that matches your property, or <a href="#request">ask about several at once</a>.</p>
         <ul className={styles.serviceGrid}>
           {serviceCards.map(card => (
             <li key={card.href} className={styles.serviceCard}>
@@ -65,7 +66,7 @@ function ServiceSections() {
       <section className={styles.soft} id="certificates" aria-labelledby="home-certificates-heading">
         <div className={`container ${styles.section}`}>
           <h2 id="home-certificates-heading">Safety Certificates and Reports for London Landlords and Owners</h2>
-          <p>The provider who carries out the check issues the certificate, record or report. Open a service to see what it covers and which paperwork you can expect.</p>
+          <p>These checks end in a certificate or a written report, issued by the provider who carries out the work, and together they make up the landlord safety certificates most rented properties need. Each card opens the page with the details.</p>
           <ul className={styles.certificateGrid}>
             {certificateCards.map(card => (
               <li className={styles.infoCard} key={card.href}>
@@ -88,7 +89,7 @@ function AudienceAndProcess() {
         <div className={`container ${styles.section} ${styles.process}`}>
           <div className={styles.processIntro}>
             <h2 id="home-process-heading">How to Arrange Property Safety Checks in London in 4 Steps</h2>
-            <p>Start with your property. We’ll help narrow down the checks you need.</p>
+            <p>Arranging safety checks should not mean chasing several companies. Start with the property, and we narrow the list down.</p>
             <a className={`button button-dark ${styles.processAction}`} href="#request">Start an enquiry <Icon name="arrow" /></a>
           </div>
           <div>
@@ -105,7 +106,7 @@ function AudienceAndProcess() {
             </ol>
             <div className={styles.processNote}>
               <Icon name="document" />
-              <p>The independent provider carries out the work and issues the record or report. A booking is confirmed once you agree to the work and price.</p>
+              <p>An enquiry is not a booking. London Fire Safety Group connects you with providers. The provider carries out the work and issues the certificate or report.</p>
             </div>
           </div>
         </div>
@@ -113,7 +114,7 @@ function AudienceAndProcess() {
       <section className={styles.soft} id="who-we-help" aria-labelledby="home-audiences-heading">
         <div className={`container ${styles.section}`}>
           <h2 id="home-audiences-heading">Safety Checks for Homeowners, Landlords, Agents and Businesses in London</h2>
-          <p>The right checks depend on whether you live in, let, manage or work in the property.</p>
+          <p>A family home, a rented flat, a block of flats and an office carry different duties. Here is how we help each one.</p>
           <ul className={styles.audienceGrid}>{audiences.map(audience => {
             const guidance = audienceGuidance[audience.id];
             return <li className={styles.infoCard} key={audience.id}>
@@ -133,21 +134,22 @@ function GuidanceSections() {
     <>
       <section className={styles.why} id="why-us" aria-labelledby="home-why-heading">
         <div className={`container ${styles.whyGrid}`}>
-          <div><h2 id="home-why-heading">Why Choose London Fire Safety Group for Property Compliance Services</h2><p>Bring checks for the same property together and agree who does the work, what’s included and which records you’ll receive.</p></div>
+          <div><h2 id="home-why-heading">Why Choose London Fire Safety Group for Property Compliance Services</h2><p>Fire, gas and electrical work is often split between separate companies, each with its own paperwork and renewal dates. London Fire Safety Group offers property compliance services built around one enquiry for every check a property needs.</p></div>
           <ul>{reasons.map(([title, body, icon]) => <li key={title}><Icon name={icon} /><div><h3>{title}</h3><p>{body}</p></div></li>)}</ul>
         </div>
       </section>
       <section className={`container ${styles.section}`} id="landlord-duties" aria-labelledby="home-law-heading">
         <h2 id="home-law-heading">Landlord Safety Certificates and the Law in England</h2>
-        <p>Gas, electrical and fire safety duties vary by property. Use these summaries alongside current official guidance and any borough licence conditions.</p>
+        <p>Landlords in England have separate legal duties for gas, electrical and fire safety. These are the main rules. Duties depend on the property, so check current government guidance or take professional advice.</p>
         <ul className={styles.lawGrid}>{lawCards.map(card => (
           <li className={styles.infoCard} key={card.href}>
-            <h3>{card.title}</h3><p>{card.body}</p>
+            <h3>{card.title}</h3>
+            <p><BriefLinks text={card.body} links={{ 'gas safety checks page': '/gas-safety/gas-safety-checks', 'GOV.UK guidance for landlords': card.source }} /></p>
             <Link className={styles.textLink} href={card.href}>{card.label} <Icon name="arrow" /></Link>
             <a className={styles.sourceLink} href={card.source}>{card.sourceLabel}</a>
           </li>
         ))}</ul>
-        <p><Link href="/property-surveys/property-safety-management">Keep certificates and renewal dates together</Link> so you can see when each check is due.</p>
+        <p>Each certificate has its own renewal date, so <Link href="/property-surveys/property-safety-management">keep them together and diarise the expiry dates</Link>.</p>
       </section>
       <section className={styles.soft} id="guides" aria-labelledby="home-guides-heading">
         <div className={`container ${styles.section}`}>
@@ -171,7 +173,7 @@ function HomeFaqAndQuote() {
           {homeFaqs.map(({ question, answer, links }) => (
             <details key={question}>
               <summary><h3>{question}</h3><span className="faq-plus" aria-hidden="true">+</span></summary>
-              <div className={styles.answer}><p>{answer}</p><ul>{links.map(([label, href]) => <li key={href}><a href={href}>{label}</a></li>)}</ul></div>
+              <div className={styles.answer}><p><BriefLinks text={answer} links={{ "Gas Safe Register": "https://www.gassaferegister.co.uk/" }} /></p><ul>{links.map(([label, href]) => <li key={href}><a href={href}>{label}</a></li>)}</ul></div>
             </details>
           ))}
         </div>
@@ -180,8 +182,8 @@ function HomeFaqAndQuote() {
         <div className={`container ${styles.quoteGrid}`}>
           <div>
             <h2 id="home-quote-heading">Get a Quote for Your Property Safety Checks</h2>
-            <p>Tell us your postcode, building type and the checks you need. When the service launches, we’ll help you find suitable fire, gas, electrical and survey providers and agree the scope and price before work is booked.</p>
-            {pilot.phone ? <p>Prefer to talk? <a href={`tel:${pilot.phone}`}>{pilot.phoneLabel}</a></p> : <Link className={styles.textLink} href="/contact">Contact us by email <Icon name="arrow" /></Link>}
+            <p>Tell us your postcode, building type and the checks you need. We help you arrange the right fire, gas and electrical checks with suitable professionals, and we confirm scope and price before any work starts. Prefer to talk? Call {pilot.phone ? <a href={`tel:${pilot.phone}`}>{pilot.phoneLabel}</a> : "[phone number]"}.</p>
+            {!pilot.phone && <Link className={styles.textLink} href="/contact">Contact us by email <Icon name="arrow" /></Link>}
             <PoweredByBackBeam />
           </div>
           <div className={styles.quoteForm} id="request"><LeadForm detailsFor="home" /></div>

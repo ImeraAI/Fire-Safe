@@ -1,0 +1,4243 @@
+{
+  "hub": {
+    "title": "Fire Safety Services London | Fire Protection Services",
+    "description": "Fire safety and fire protection services in London for homes, landlords and businesses. Risk assessments, alarms, doors and extinguishers. Get a quote.",
+    "sections": [
+      {
+        "title": "What Worries Property Owners About Fire Risk?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Most owners ask the same few questions before they book anything."
+          },
+          {
+            "kind": "text",
+            "text": "Am I legally responsible? If you own, manage or occupy a building, you may be the responsible person."
+          },
+          {
+            "kind": "text",
+            "text": "Which checks do I need? It depends on the building, how it is used and who sleeps there."
+          },
+          {
+            "kind": "text",
+            "text": "Will I pass an inspection or an insurer's review? Missing records are the most common gap."
+          },
+          {
+            "kind": "text",
+            "text": "How much will it cost? Price varies with size and layout, so it helps to know what drives it."
+          },
+          {
+            "kind": "text",
+            "text": "Who can I trust to do the work? Look for the right accreditation, not just the lowest quote."
+          }
+        ],
+        "id": "what-worries-property-owners-about-fire-risk"
+      },
+      {
+        "title": "Fire Protection Services: Inspections, Alarms and Equipment",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Seven services cover most London properties. Each card opens a page with the details."
+          }
+        ],
+        "kind": "services",
+        "id": "category-services",
+        "cards": [
+          {
+            "title": "Fire Risk Assessment",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A review of fire hazards, escape routes and existing precautions, written up for the responsible person.",
+                "action": {
+                  "label": "Explore fire risk assessment",
+                  "href": "/fire-safety/fire-risk-assessment"
+                }
+              }
+            ],
+            "href": "/fire-safety/fire-risk-assessment"
+          },
+          {
+            "title": "Fire Door Inspection",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Checks on door leaves, frames, seals and closers, with a door-by-door report.",
+                "action": {
+                  "label": "Explore fire door inspection",
+                  "href": "/fire-safety/fire-door-inspection"
+                }
+              }
+            ],
+            "href": "/fire-safety/fire-door-inspection"
+          },
+          {
+            "title": "Fire Extinguisher Servicing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Annual service of portable extinguishers, with labels and a service record.",
+                "action": {
+                  "label": "Explore extinguisher servicing",
+                  "href": "/fire-safety/fire-extinguisher-servicing"
+                }
+              }
+            ],
+            "href": "/fire-safety/fire-extinguisher-servicing"
+          },
+          {
+            "title": "Fire Alarm Installation and Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "New fire alarm systems and regular testing, with records for your fire log book.",
+                "action": {
+                  "label": "Explore fire alarms",
+                  "href": "/fire-safety/fire-alarm-installation-testing"
+                }
+              }
+            ],
+            "href": "/fire-safety/fire-alarm-installation-testing"
+          },
+          {
+            "title": "Emergency Lighting and Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Testing of the lighting that guides people out when the power fails.",
+                "action": {
+                  "label": "Explore emergency lighting",
+                  "href": "/fire-safety/emergency-lighting"
+                }
+              }
+            ],
+            "href": "/fire-safety/emergency-lighting"
+          },
+          {
+            "title": "Smoke and Heat Alarms",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Installation, testing and replacement for homes and shared houses.",
+                "action": {
+                  "label": "Explore smoke and heat alarms",
+                  "href": "/fire-safety/smoke-heat-alarms"
+                }
+              }
+            ],
+            "href": "/fire-safety/smoke-heat-alarms"
+          },
+          {
+            "title": "Fire Strategy Report",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A written plan for new builds, conversions and major refurbishments.",
+                "action": {
+                  "label": "Explore fire strategy reports",
+                  "href": "/fire-safety/fire-strategy-report"
+                }
+              }
+            ],
+            "href": "/fire-safety/fire-strategy-report"
+          }
+        ]
+      },
+      {
+        "title": "Which Fire Service Does Your Property Need?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Start with your property type. Most properties need more than one service."
+          },
+          {
+            "kind": "table",
+            "headings": [
+              "Property",
+              "Usual starting point",
+              "Often also needed"
+            ],
+            "rows": [
+              [
+                "Your own home or flat",
+                "Smoke and heat alarms",
+                "Extinguisher"
+              ],
+              [
+                "HMO",
+                "Fire risk assessment",
+                "Alarm testing, fire doors, emergency lighting"
+              ],
+              [
+                "Block of flats (shared areas)",
+                "Fire risk assessment",
+                "Fire door inspection, alarm testing, emergency lighting"
+              ],
+              [
+                "Office, shop or workplace",
+                "Fire risk assessment",
+                "Extinguishers, alarm testing, emergency lighting"
+              ],
+              [
+                "New build, conversion or refurbishment",
+                "Fire strategy report",
+                "Fire risk assessment once occupied"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Not sure which applies? Tell us about the property and we will help you work it out."
+          }
+        ],
+        "kind": "chooser",
+        "id": "choose-a-service"
+      },
+      {
+        "title": "What Does Fire Protection Look Like for Different Properties?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Homes and Flats",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Working smoke alarms on every floor give early warning, and a heat alarm suits the kitchen. A small extinguisher or fire blanket near the cooker adds a second layer."
+          },
+          {
+            "kind": "subheading",
+            "text": "Landlords and HMOs",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Rented homes carry extra duties. HMOs usually need a fire risk assessment, tested alarms, fire doors that close properly and clear escape routes. Keep every record in one place."
+          },
+          {
+            "kind": "subheading",
+            "text": "Blocks of Flats and Managed Buildings",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Shared areas are covered by the law, and the responsible person is often the managing agent. Communal fire doors and flat entrance doors also need regular checks."
+          },
+          {
+            "kind": "subheading",
+            "text": "Offices, Shops and Commercial Buildings",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Commercial fire protection services usually mean a fire risk assessment, alarms, extinguishers and emergency lighting, with staff who know the escape routes."
+          }
+        ],
+        "id": "what-does-fire-protection-look-like-for-different-properties"
+      },
+      {
+        "title": "How Often Do Fire Checks Need to Happen?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The law sets no fixed interval for most of these. These are the usual schedules."
+          },
+          {
+            "kind": "table",
+            "headings": [
+              "Check",
+              "Usual frequency"
+            ],
+            "rows": [
+              [
+                "Fire risk assessment",
+                "Reviewed regularly, at least yearly is common advice, and after any change to the building"
+              ],
+              [
+                "Fire alarm",
+                "Weekly test by you, engineer service usually every six months"
+              ],
+              [
+                "Emergency lighting",
+                "Monthly short test, full-duration test once a year"
+              ],
+              [
+                "Fire extinguishers",
+                "Monthly visual check by you, engineer service once a year"
+              ],
+              [
+                "Fire doors",
+                "Six-monthly checks are a common recommendation, with set intervals in taller residential buildings"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Check current guidance or take professional advice for your building."
+          }
+        ],
+        "id": "how-often-do-fire-checks-need-to-happen"
+      },
+      {
+        "title": "What Does Fire Law Require From Property Owners?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In England, three main rules apply. Duties depend on the property, so check current government guidance or take professional advice."
+          },
+          {
+            "kind": "subheading",
+            "text": "Regulatory Reform (Fire Safety) Order 2005",
+            "href": "https://www.gov.uk/workplace-fire-safety-your-responsibilities",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Applies to most non-domestic premises and to the shared areas of multi-occupied residential buildings. The responsible person must complete a fire risk assessment and keep it up to date."
+          },
+          {
+            "kind": "subheading",
+            "text": "Fire Safety Act 2021",
+            "href": "https://www.gov.uk/government/publications/fire-safety-act-2021",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Confirms that the Order covers the structure, external walls and flat entrance doors of multi-occupied residential buildings."
+          },
+          {
+            "kind": "subheading",
+            "text": "Fire Safety (England) Regulations 2022",
+            "href": "https://www.gov.uk/government/publications/fire-safety-england-regulations-2022",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Adds duties for multi-occupied residential buildings, including information for residents and regular fire door checks."
+          },
+          {
+            "kind": "text",
+            "text": "Landlords also have gas and electrical duties. See our gas and electrical pages for the checks involved.",
+            "links": [
+              {
+                "label": "gas",
+                "href": "/gas-safety"
+              },
+              {
+                "label": "electrical",
+                "href": "/electrical-safety"
+              }
+            ]
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "What Problems Do Fire Inspections Commonly Find?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Fire doors that do not close fully, or with gaps, damaged seals or missing closers"
+              },
+              {
+                "kind": "text",
+                "text": "Gaps in fire stopping where pipes or cables pass through walls"
+              },
+              {
+                "kind": "text",
+                "text": "Alarms that are untested, faulty or the wrong type"
+              },
+              {
+                "kind": "text",
+                "text": "Escape routes blocked by storage or locked doors"
+              },
+              {
+                "kind": "text",
+                "text": "Emergency lighting that fails when tested"
+              },
+              {
+                "kind": "text",
+                "text": "Extinguishers that are out of date, missing or in the wrong place"
+              },
+              {
+                "kind": "text",
+                "text": "No written fire risk assessment, or one that is out of date"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Most of these can be put right once the report names them."
+          }
+        ],
+        "id": "what-problems-do-fire-inspections-commonly-find"
+      },
+      {
+        "title": "What Affects the Cost of Fire Risk Assessments and Checks?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A fire risk assessment for a small or medium premises typically costs about £150 to £900 plus VAT. Blocks of flats and large commercial buildings cost more. Other services are priced on their own pages."
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Size and layout of the building"
+              },
+              {
+                "kind": "text",
+                "text": "Number of floors, doors, alarm devices or extinguishers"
+              },
+              {
+                "kind": "text",
+                "text": "How the building is used and how many people use it"
+              },
+              {
+                "kind": "text",
+                "text": "Type of assessment or inspection"
+              },
+              {
+                "kind": "text",
+                "text": "Access and any follow-up visits"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Compare quotes by what they include, and ask for a written report. We agree scope and price before any work is booked.",
+            "action": {
+              "label": "Fire risk assessment cost guide",
+              "href": "/resources/cost-guides#fire-risk-assessment"
+            }
+          }
+        ],
+        "id": "what-affects-the-cost-of-fire-risk-assessments-and-checks"
+      },
+      {
+        "title": "How Do You Arrange Fire Protection in London?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "1. Tell Us About Your Property",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Share the postcode, how the building is used and any earlier reports."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. Identify the Services You Need",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We help you work out which inspections, testing and servicing apply."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. Get Matched with Suitable Professionals",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We connect you with providers who cover your area and property type."
+          },
+          {
+            "kind": "subheading",
+            "text": "4. Agree Scope and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Scope, price and access are agreed before work is booked. Keep your certificates and reports together."
+          },
+          {
+            "kind": "text",
+            "text": "An enquiry is not a booking. The provider carries out the work and issues the certificate or report."
+          }
+        ],
+        "kind": "process",
+        "id": "how-fire-enquiries-work"
+      },
+      {
+        "title": "Fire Safety Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "What fire checks does my property need in London?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the building and how it is used. Most non-domestic and multi-occupied residential buildings need a fire risk assessment, working alarms and safe escape routes. You may also need fire door inspections, extinguisher servicing and emergency lighting tests."
+            }
+          },
+          {
+            "question": "Who is legally responsible?",
+            "answer": {
+              "kind": "text",
+              "text": "In England and Wales, the responsible person. That is the employer in a workplace, or the owner, landlord or managing agent who controls the premises. The law does not cover a private home used by one household."
+            }
+          },
+          {
+            "question": "Does a rented flat need a fire risk assessment?",
+            "answer": {
+              "kind": "text",
+              "text": "A flat let to one household is not usually covered inside the flat, but landlords must still fit working smoke alarms. The shared areas of a block are covered, and HMOs need an assessment. Check current guidance for your building."
+            }
+          },
+          {
+            "question": "Is a fire protection company the same as the London Fire Brigade?",
+            "answer": {
+              "kind": "text",
+              "text": "No. The London Fire Brigade is the public emergency and enforcement service. We are a private company that helps property owners arrange assessments, testing and servicing. In an emergency, always call 999."
+            }
+          },
+          {
+            "question": "How much does a fire safety inspection cost?",
+            "answer": {
+              "kind": "text",
+              "text": "A fire risk assessment for a small or medium premises typically costs about £150 to £900 plus VAT. Blocks of flats and large commercial buildings cost more. The price depends on size, layout and the type of inspection, and we agree before any work is booked."
+            }
+          },
+          {
+            "question": "Who provides fire protection services near me in London?",
+            "answer": {
+              "kind": "text",
+              "text": "We cover all 32 London boroughs and the City. Enter your postcode and we confirm availability for your area."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Other Property Safety Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Electrical Safety",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "EICR reports, PAT testing and consumer unit upgrades.",
+                "action": {
+                  "label": "Explore electrical safety",
+                  "href": "/electrical-safety"
+                }
+              }
+            ],
+            "href": "/electrical-safety"
+          },
+          {
+            "title": "Gas Safety",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Gas safety checks, landlord records and carbon monoxide alarms.",
+                "action": {
+                  "label": "Explore gas safety",
+                  "href": "/gas-safety"
+                }
+              }
+            ],
+            "href": "/gas-safety"
+          },
+          {
+            "title": "Property Surveys",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Asbestos management surveys and safety management.",
+                "action": {
+                  "label": "Explore property surveys",
+                  "href": "/property-surveys"
+                }
+              }
+            ],
+            "href": "/property-surveys"
+          }
+        ],
+        "id": "other-property-safety-services"
+      }
+    ],
+    "quote": {
+      "title": "Request a Fire Protection Quote",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, building type and the checks you need. We confirm scope and price before any work starts. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us What Your Property Needs",
+      "credit": "Last updated 15 December 2026",
+      "button": "Get a Quote"
+    }
+  },
+  "fire-risk-assessment": {
+    "title": "Fire Risk Assessment London | Report and Action Plan",
+    "description": "Fire risk assessments in London for flats, HMOs, blocks and businesses. Written report and action plan from assessors. Price agreed before any visit.",
+    "sections": [
+      {
+        "title": "What You Receive After a Fire Risk Assessment",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The result of the visit is a written report you can keep on file and show to insurers, licensing teams or the fire service."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Fire Risk Assessment Report",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A fire risk assessment report describes the building, the people who use it and the fire hazards found. It lists the precautions already in place and rates each finding by priority, so you know what to fix first."
+          },
+          {
+            "kind": "subheading",
+            "text": "What the Report Records",
+            "level": 3
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "The premises and the scope of the assessment"
+              },
+              {
+                "kind": "text",
+                "text": "Fire hazards and possible ignition sources"
+              },
+              {
+                "kind": "text",
+                "text": "People at risk, including anyone who sleeps in the building or needs help to leave"
+              },
+              {
+                "kind": "text",
+                "text": "Escape routes, alarms, emergency lighting, extinguishers and fire doors"
+              },
+              {
+                "kind": "text",
+                "text": "Findings with priority ratings"
+              },
+              {
+                "kind": "text",
+                "text": "An action plan with recommended timescales"
+              },
+              {
+                "kind": "text",
+                "text": "The assessor's name, the date and the method used"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "Report or FRA Certificate?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "People often search for an FRA certificate. The law does not create an official fire risk assessment certificate. What you hold is the report. Some providers add a summary sheet or a completion certificate, so ask what yours issues before you rely on the word."
+          },
+          {
+            "kind": "subheading",
+            "text": "What the Report Is Used For",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Insurers may ask for it when cover renews. Councils may check it for HMO licensing. Freeholders and lenders often ask for it on blocks of flats. If the fire service inspects the building, it is usually the first document they request."
+          },
+          {
+            "kind": "subheading",
+            "text": "How Long It Stays Valid",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The law sets no expiry date. The assessment has to stay up to date, so it is reviewed regularly and again after any significant change. Many responsible persons review it every year."
+          }
+        ],
+        "id": "what-you-receive",
+        "kind": "deliverables"
+      },
+      {
+        "title": "Who Needs a Fire Risk Assessment in London?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The duty sits with the responsible person. In practice that means:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Employers and business owners, including offices, shops, restaurants, pubs, workshops and warehouses"
+              },
+              {
+                "kind": "text",
+                "text": "Landlords and managing agents of HMOs and the shared areas of blocks of flats"
+              },
+              {
+                "kind": "text",
+                "text": "Freeholders and residents' management companies"
+              },
+              {
+                "kind": "text",
+                "text": "Owners of care homes, schools, nurseries, surgeries, hotels and guest accommodation"
+              },
+              {
+                "kind": "text",
+                "text": "Charities, churches, community halls and sports clubs"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "A single private home lived in by one household is not covered by the Fire Safety Order. The shared areas of a building with several homes are covered. You may also see the document called a fire safety risk assessment, an FRA or a fire and risk assessment. London premises follow the same legal duty under every name."
+          }
+        ],
+        "id": "who-needs-a-fire-risk-assessment-in-london"
+      },
+      {
+        "title": "Fire Door Inspection Law in London: Your Legal Duties",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Who Is the Responsible Person for Fire Doors?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The Regulatory Reform (Fire Safety) Order 2005 applies in England and Wales. It requires the responsible person to carry out a suitable and sufficient fire risk assessment, act on it and keep it under review. The responsible person is usually the employer, or the owner, landlord or managing agent who controls the premises. In London, the London Fire Brigade is the usual enforcing authority."
+          },
+          {
+            "kind": "subheading",
+            "text": "Written Fire Door Inspection Records: When Required",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "You must record the significant findings in writing if you employ five or more people, if the premises are licensed, or if an alterations notice is in force. Many responsible persons keep a written record anyway, because insurers and inspectors expect one."
+          },
+          {
+            "kind": "subheading",
+            "text": "Fire Door Checks in Residential Buildings (2022 Regulations)",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The Fire Safety Act 2021 confirmed that the Order covers the structure, external walls and flat entrance doors of buildings with two or more homes. The Fire Safety (England) Regulations 2022 added duties on information for residents and regular fire door checks. The detail depends on the height and type of building, so check current government guidance or take professional advice. See our guides to the Fire Safety Order, the Act and the Regulations."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "What Does a Fire Risk Assessor Check?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "What Is Checked on Site",
+            "level": 3
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Escape routes and exits: whether they are clear, unlocked and signed"
+              },
+              {
+                "kind": "text",
+                "text": "Fire detection and alarms"
+              },
+              {
+                "kind": "text",
+                "text": "Emergency lighting"
+              },
+              {
+                "kind": "text",
+                "text": "Extinguishers and other firefighting equipment"
+              },
+              {
+                "kind": "text",
+                "text": "Fire doors, compartments and fire stopping where they can be seen"
+              },
+              {
+                "kind": "text",
+                "text": "Electrical and heating hazards, storage of flammable materials and general housekeeping"
+              },
+              {
+                "kind": "text",
+                "text": "How people would be warned and get out, including people who need help"
+              },
+              {
+                "kind": "text",
+                "text": "Fire procedures, training and records"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "The Five Steps of an Assessment",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Identify the fire hazards."
+          },
+          {
+            "kind": "text",
+            "text": "Identify the people at risk."
+          },
+          {
+            "kind": "text",
+            "text": "Evaluate the risk, remove or reduce it, and decide what precautions are needed."
+          },
+          {
+            "kind": "text",
+            "text": "Record the findings, prepare an emergency plan and train staff or residents."
+          },
+          {
+            "kind": "text",
+            "text": "Review and update the assessment."
+          },
+          {
+            "kind": "text",
+            "text": "Many assessors follow PAS 79, a recognised method for fire risk assessment in non-domestic and residential buildings."
+          }
+        ],
+        "id": "what-does-a-fire-risk-assessor-check"
+      },
+      {
+        "title": "Types of Fire Risk Assessment Available",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The depth of the assessment depends on the building. A fire risk assessment London landlords order for a two-storey HMO looks very different from one for a fifteen-storey block."
+          },
+          {
+            "kind": "subheading",
+            "text": "Residential Fire Risk Assessment London",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Covers the shared areas of flats and converted houses, and the precautions that protect residents who sleep in the building. Where agreed, the assessor can also look at flat entrance doors and a sample of flats."
+          },
+          {
+            "kind": "subheading",
+            "text": "Commercial Fire Risk Assessment London",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Covers offices, shops, hospitality venues, workshops and warehouses. The assessor looks at occupancy, storage, escape routes, alarm coverage and how staff would respond."
+          },
+          {
+            "kind": "subheading",
+            "text": "HMOs and Shared Housing",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Assesses escape routes, alarms and fire doors in houses and flats let to several households, and the records a licence may require."
+          },
+          {
+            "kind": "subheading",
+            "text": "Blocks of Flats",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Look at the common parts, compartmentation, fire doors and the evacuation strategy. For taller or clad buildings, a separate appraisal of the external walls may also be needed."
+          }
+        ],
+        "id": "types-of-fire-risk-assessment-available"
+      },
+      {
+        "title": "Choosing a Fire Risk Assessment Company in London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Many firms offer fire risk assessment services, and quality varies. Fire risk assessment companies in London range from one-person consultancies to national firms, and the law does not license the job. You judge competence by qualifications, experience with your type of building and the quality of a sample report."
+          },
+          {
+            "kind": "subheading",
+            "text": "What to Look For in an Assessor",
+            "level": 3
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Membership of a recognised fire risk assessor scheme or professional body"
+              },
+              {
+                "kind": "text",
+                "text": "Experience with your type of building"
+              },
+              {
+                "kind": "text",
+                "text": "Professional indemnity and public liability insurance"
+              },
+              {
+                "kind": "text",
+                "text": "A clear scope and a fixed price"
+              },
+              {
+                "kind": "text",
+                "text": "Willingness to share a sample report and references"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "Questions to Ask Before You Book",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Which qualification and register do you hold?"
+          },
+          {
+            "kind": "text",
+            "text": "Which method do you follow?"
+          },
+          {
+            "kind": "text",
+            "text": "Will you inspect flat entrance doors or a sample of flats?"
+          },
+          {
+            "kind": "text",
+            "text": "When will I receive the report?"
+          },
+          {
+            "kind": "text",
+            "text": "Who answers my questions afterwards?"
+          },
+          {
+            "kind": "subheading",
+            "text": "How We Connect You With Fire Risk Assessors in London",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "You tell us about your property. We confirm the scope and price, then connect you with an assessor who works with your type of building and covers your area. The assessor carries out the visit and issues the report. We stay your point of contact."
+          },
+          {
+            "kind": "text",
+            "text": "Some people look for fire safety consultants in London when they need an assessor. A consultant may advise on design or strategy. An assessor produces the legal risk assessment. If you need a design-stage strategy, see our fire strategy report service."
+          }
+        ],
+        "id": "choosing-a-fire-risk-assessment-company-in-london"
+      },
+      {
+        "title": "How Does a Fire Risk Assessment Work?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Our fire risk assessment services follow four steps."
+          },
+          {
+            "kind": "subheading",
+            "text": "1. Request a Quote",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, building type, number of floors and any earlier reports through the form."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. We Confirm Details and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. The Assessment Visit",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The assessor walks the building, checks the fire precautions, speaks to staff or the managing agent and records the findings. Access to plant rooms, roofs and some flats may be needed."
+          },
+          {
+            "kind": "subheading",
+            "text": "4. You Receive the Report",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The written report and action plan follow the visit. Your provider confirms timings when you book."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the assessor. The assessor carries out the visit and issues the report. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-does-a-fire-risk-assessment-work"
+      },
+      {
+        "title": "What Happens After the Report?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Reading the Action Plan",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Each finding carries a priority. High-priority items affect life safety and need quick action. Lower items can be planned into normal maintenance."
+          },
+          {
+            "kind": "subheading",
+            "text": "Arranging the Fixes",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Common actions include servicing extinguishers, testing alarms and emergency lighting, repairing fire doors and updating signage. We can connect you with providers for fire door inspection, fire alarm testing, emergency lighting testing and fire extinguisher servicing."
+          },
+          {
+            "kind": "subheading",
+            "text": "Managing Fire Risk Over Time",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Fire risk management does not end with the report. Keep a log of tests and servicing, review the assessment after any change, track each action to completion and keep your records together for inspectors and insurers."
+          }
+        ],
+        "id": "what-happens-after-the-report"
+      },
+      {
+        "title": "How Often Should a Fire Risk Assessment Be Reviewed?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The law sets no fixed interval. The assessment must be kept under review and updated when something significant changes: the layout, the use of the building, the number or type of occupants, building work, or after a fire or near miss. Many responsible persons carry out a formal review at least once a year. Higher-risk buildings, such as HMOs, care homes and blocks where people sleep, are often reviewed more closely."
+          }
+        ],
+        "id": "how-often-should-a-fire-risk-assessment-be-reviewed"
+      },
+      {
+        "title": "Can You Do Your Own Fire Risk Assessment?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Yes, if you are the responsible person and competent to do it. The law does not require a professional, and government guidance supports assessing simple, low-risk premises yourself. Competent means you have the training, experience and knowledge to find hazards and judge the risk."
+          },
+          {
+            "kind": "text",
+            "text": "Hire a professional assessor when the building is large or complex, people sleep there, you manage a block or an HMO, or you are not confident. A template can help you structure a self-assessment, but it does not make you competent, and an insurer or inspector will judge the result."
+          }
+        ],
+        "id": "can-you-do-your-own-fire-risk-assessment"
+      },
+      {
+        "title": "Fire Risk Assessment London Cost: What Affects the Price",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The cost of a fire risk assessment in London depends on the building, not on a standard rate. For small and medium premises, prices typically range from about £150 to £900 plus VAT. Blocks of flats and large commercial buildings cost more. A fire risk assessment London landlords commission for a small HMO costs far less than one for a large block."
+          },
+          {
+            "kind": "subheading",
+            "text": "Size and Layout",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "More floors, rooms and floor area mean more time on site and a longer report."
+          },
+          {
+            "kind": "subheading",
+            "text": "Type of Property and Use",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Buildings where people sleep, or where many people gather, need a more detailed assessment."
+          },
+          {
+            "kind": "subheading",
+            "text": "Level of Assessment",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Checking shared areas only costs less than also inspecting flat entrance doors or a sample of flats."
+          },
+          {
+            "kind": "subheading",
+            "text": "Location and Access",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Travel, parking, access to roofs and plant rooms, and how soon you need the visit can all change the quote."
+          },
+          {
+            "kind": "subheading",
+            "text": "What Is Included",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The price normally covers the site visit, the written report and the action plan. It does not cover repair work found by the assessment."
+          },
+          {
+            "kind": "text",
+            "text": "A fire risk assessment price quoted online without a description of your building is only an estimate. Compare quotes by scope, not by price alone. For a fuller breakdown, see the fire risk assessment cost guide."
+          }
+        ],
+        "id": "fire-risk-assessment-london-cost-what-affects-the-price"
+      },
+      {
+        "title": "What Is Commonly Found in Fire Risk Assessments?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Assessors often record the same kinds of issue:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Escape routes that are blocked or locked"
+              },
+              {
+                "kind": "text",
+                "text": "Fire doors wedged open or with damaged seals"
+              },
+              {
+                "kind": "text",
+                "text": "Alarms that were never tested, or that do not cover every area"
+              },
+              {
+                "kind": "text",
+                "text": "Emergency lighting that has not been tested"
+              },
+              {
+                "kind": "text",
+                "text": "Extinguishers that are out of date or missing"
+              },
+              {
+                "kind": "text",
+                "text": "Poor storage of combustible materials"
+              },
+              {
+                "kind": "text",
+                "text": "Gaps where cables or pipes pass through fire-resistant walls"
+              },
+              {
+                "kind": "text",
+                "text": "No records of checks"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Most of these can be fixed with a related service."
+          }
+        ],
+        "id": "what-is-commonly-found-in-fire-risk-assessments"
+      },
+      {
+        "title": "Fire Risk Assessment Near Me? Coverage Across All of London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Searching for a fire risk assessment near me, or fire risk assessment companies near me? We cover all 32 London boroughs and the City, and arrange fire risk assessments London-wide, from Westminster and Hackney to Croydon and Richmond. Looking for a local fire risk assessment in Ealing? Enter your postcode and we confirm availability."
+          },
+          {
+            "kind": "action",
+            "text": "Check my postcode",
+            "href": "#request"
+          }
+        ],
+        "id": "fire-risk-assessment-near-me-coverage-across-all-of-london"
+      },
+      {
+        "title": "Fire Risk Assessment Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "Is a fire risk assessment a legal requirement in London?",
+            "answer": {
+              "kind": "text",
+              "text": "Yes, for most non-domestic premises and the shared areas of multi-occupied residential buildings. The Regulatory Reform (Fire Safety) Order 2005 requires the responsible person to carry out and maintain a suitable and sufficient assessment."
+            }
+          },
+          {
+            "question": "Do I get a certificate after a fire risk assessment?",
+            "answer": {
+              "kind": "text",
+              "text": "You receive a written report and action plan. There is no official fire risk assessment certificate in law, although some providers add a summary sheet or completion certificate. Ask what your issues are."
+            }
+          },
+          {
+            "question": "How much does a fire risk assessment cost in London?",
+            "answer": {
+              "kind": "text",
+              "text": "Typically from about £150 to £900 plus VAT for small and medium premises. Blocks of flats and large buildings cost more. Size, layout, floors and the level of assessment set the price. We confirm it before any visit."
+            }
+          },
+          {
+            "question": "How long does a fire risk assessment take?",
+            "answer": {
+              "kind": "text",
+              "text": "A small office or HMO may take a couple of hours on site. A large block takes longer. The assessor gives timings when you book, and the report follows after the visit."
+            }
+          },
+          {
+            "question": "Can I do my own fire risk assessment?",
+            "answer": {
+              "kind": "text",
+              "text": "Yes, if you are the responsible person, you are competent and the building is simple and low risk. For HMOs, blocks of flats and buildings where people sleep, use a competent assessor."
+            }
+          },
+          {
+            "question": "How often should a fire risk assessment be done?",
+            "answer": {
+              "kind": "text",
+              "text": "There is no fixed legal interval. Review it regularly and after any significant change. Reviewing it at least once a year is common practice."
+            }
+          },
+          {
+            "question": "What is included in the written report?",
+            "answer": {
+              "kind": "text",
+              "text": "The scope, hazards found, people at risk, existing precautions, prioritised findings, an action plan, and the assessor's details and method."
+            }
+          },
+          {
+            "question": "What information do I need to give for a quote?",
+            "answer": {
+              "kind": "text",
+              "text": "Your postcode, building type and use, number of floors, approximate floor area, whether people sleep there, and any previous assessment."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Related Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Fire Door Inspection",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A door-by-door report on condition and defects."
+              }
+            ],
+            "href": "/fire-safety/fire-door-inspection"
+          },
+          {
+            "title": "Fire Alarm Installation and Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Installation, testing and records for your alarm system."
+              }
+            ],
+            "href": "/fire-safety/fire-alarm-installation-testing"
+          },
+          {
+            "title": "Fire Extinguisher Servicing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Annual servicing and labelling of your extinguishers."
+              }
+            ],
+            "href": "/fire-safety/fire-extinguisher-servicing"
+          },
+          {
+            "title": "Emergency Lighting Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Testing and certification of escape route lighting."
+              }
+            ],
+            "href": "/fire-safety/emergency-lighting"
+          },
+          {
+            "title": "Fire Strategy Report",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A design-stage fire strategy for new builds and conversions."
+              }
+            ],
+            "href": "/fire-safety/fire-strategy-report"
+          }
+        ],
+        "id": "related-services"
+      }
+    ],
+    "quote": {
+      "title": "Request a Fire Risk Assessment in London",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, building type and number of floors. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us About Your Property",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a fire risk assessment"
+    }
+  },
+  "fire-door-inspection": {
+    "title": "Fire Door Inspections London | Door-by-Door Report",
+    "description": "Fire door inspection in London for blocks of flats, HMOs and workplaces. Door-by-door report on defects and repairs. Price confirmed before any visit.",
+    "sections": [
+      {
+        "title": "Fire Door Inspection Report and Certificate: What You Receive",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The result of the visit is a written record of every door, which you can keep on file for insurers, the fire service and your residents."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Door-by-Door Report",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Each door has its own entry: where it is, its type or fire rating if that can be identified, its condition, the defects found and the repair recommended. Each door is marked pass or fail, or given a priority. Many inspectors add photos, so you can see the fault without going back to the door."
+          },
+          {
+            "kind": "subheading",
+            "text": "Pass or Fail Certificate",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Some inspectors also issue a pass or fail certificate for each door or flat. Where a provider issues one, the fire door inspection certification record shows the result and the date. Not every provider does this, so ask what your issues are. If you want certified fire door inspections, ask which scheme the inspector is trained under, for example the Fire Door Inspection Scheme (FDIS)."
+          },
+          {
+            "kind": "subheading",
+            "text": "Inspection Report vs Manufacturer Certification",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A fire door also has certification from its maker, such as Certifire, which shows the door was tested as a complete set. The inspection checks that what is on site still matches that set. The two documents are different, and you may need both."
+          }
+        ],
+        "id": "what-you-receive",
+        "kind": "deliverables"
+      },
+      {
+        "title": "Blocks, HMOs and Workplaces: Who Needs Fire Door Checks?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fire door inspections London managers arrange most often cover:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Blocks of flats, including flat entrance doors and doors in shared corridors and stairwells"
+              },
+              {
+                "kind": "text",
+                "text": "HMOs and shared houses"
+              },
+              {
+                "kind": "text",
+                "text": "Offices, shops, restaurants, schools, nurseries and care homes"
+              },
+              {
+                "kind": "text",
+                "text": "Hotels, hostels and student accommodation"
+              },
+              {
+                "kind": "text",
+                "text": "Any building where a fire risk assessment has asked for a door check"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Fire doors in London buildings are often old, repainted, or fitted with later additions such as letterboxes and closers. That is one reason a trained inspector finds faults that a quick look misses."
+          }
+        ],
+        "id": "blocks-hmos-and-workplaces-who-needs-fire-door-checks"
+      },
+      {
+        "title": "Fire Door Inspection Law: How Often Fire Doors Must Be Checked",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "The Fire Safety Order 2005",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The responsible person must keep fire precautions in good working order. Fire doors are one of those precautions, and the fire risk assessment looks at them."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Fire Safety Act 2021",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The Act confirmed that the Order covers flat entrance doors in buildings with two or more homes, as well as the structure and external walls."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Fire Safety (England) Regulations 2022",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "In multi-occupied residential buildings, the responsible person must tell residents about fire doors and how to keep them shut. In buildings over 11 metres, communal fire doors must be checked at least every three months and flat entrance doors at least once a year, where reasonably practicable. The details depend on the building, so check current government guidance or take professional advice."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "Fire Door Survey: What the Inspector Checks on Each Door",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Some providers call this a fire door survey. The inspector looks at each door as a complete set."
+          },
+          {
+            "kind": "subheading",
+            "text": "Door Leaf and Frame",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The door should be intact, undamaged and free of unapproved holes or cut-outs. The frame should be firmly fixed, with no cracks or gaps behind it."
+          },
+          {
+            "kind": "subheading",
+            "text": "Gaps and Seals",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The gap around the door is normally around 3 mm as a general guide. Intumescent strips and smoke seals should be present, continuous and undamaged, because they close the gap in a fire."
+          },
+          {
+            "kind": "subheading",
+            "text": "Closers, Hinges and Hardware",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The door must close fully from any open position. The inspector checks the closer, the hinges, the latch and the other hardware for damage, loose fixings and missing parts."
+          },
+          {
+            "kind": "subheading",
+            "text": "Glazing and Signage",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Any glass must be fire-rated and held in place correctly. Fire door signs should be in place, and doors should never be wedged open."
+          }
+        ],
+        "id": "fire-door-survey-what-the-inspector-checks-on-each-door"
+      },
+      {
+        "title": "Communal, Flat Entrance and New Fire Doors: Which Check Do You Need?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Communal Doors",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Doors in corridors, stairwells and shared areas. Internal fire doors like these protect the escape route, and they are checked most often."
+          },
+          {
+            "kind": "subheading",
+            "text": "Flat Entrance Doors",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The doors between each home and the shared area. Access to each flat is needed, so allow for appointments, keys and tenant contact."
+          },
+          {
+            "kind": "subheading",
+            "text": "Newly Installed Doors",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A check after installation, to confirm the doors and frames match their certification and were fitted correctly. External fire doors, such as those to plant rooms or stores, are covered in the same way."
+          }
+        ],
+        "id": "communal-flat-entrance-and-new-fire-doors-which-check-do-you-need"
+      },
+      {
+        "title": "How a Fire Door Inspection Works in London: 4 Steps",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fire door inspections London-wide follow four steps."
+          },
+          {
+            "kind": "subheading",
+            "text": "1. Request a Quote",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, building type, number of floors and an approximate door count through the form."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. We Confirm Door Numbers and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. The Inspection Visit",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The inspector examines each door, records the condition and takes photos where the report includes them. Access to every door, including flat entrance doors, is needed."
+          },
+          {
+            "kind": "subheading",
+            "text": "4. You Receive the Report",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The written report follows the visit. Your provider confirms timings when you book."
+          },
+          {
+            "kind": "subheading",
+            "text": "Choosing a Fire Door Inspection Company",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Ask which scheme the inspector is trained under, and whether the company carries professional indemnity and public liability insurance. Ask for a sample report and a per-door price with any minimum charge. Some inspectors also sell repairs. That is not wrong, but ask how the report keeps the findings separate from the quote. You can also compare a fire door inspection company by how clearly it explains each defect."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the inspector. The inspector carries out the visit and issues the report. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-a-fire-door-inspection-works-in-london-4-steps"
+      },
+      {
+        "title": "What Happens If a Fire Door Fails Inspection?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "What the Report Recommends",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Each failed door has a recommended action and a priority. Doors that cannot hold back fire or smoke are usually the first to fix."
+          },
+          {
+            "kind": "subheading",
+            "text": "Repair or Replacement",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Minor faults, such as a worn seal or a loose closure, can often be repaired. Some doors cannot be repaired and need replacing. Fire door maintenance in London and fire door installation are carried out by separate providers and are not part of the inspection. Your inspector can advise on what each door needs."
+          },
+          {
+            "kind": "subheading",
+            "text": "Tracking the Actions",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Keep the report, record the date each action is completed and arrange a re-check where it is needed. This is the record an insurer or inspector will ask for."
+          }
+        ],
+        "id": "what-happens-if-a-fire-door-fails-inspection"
+      },
+      {
+        "title": "How Often Should Fire Doors Be Inspected?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In residential buildings over 11 metres, the 2022 Regulations set the minimum: communal fire doors every three months and flat entrance doors every year, where reasonably practicable. For other buildings the law sets no fixed interval, and your fire risk assessment decides it. Many managers inspect every six to twelve months, and again after any damage, repair or building work. A fire door service between inspections, such as adjusting closers, keeps small faults from growing."
+          }
+        ],
+        "id": "how-often-should-fire-doors-be-inspected"
+      },
+      {
+        "title": "What Problems Are Commonly Found?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Gaps around the door that are too large"
+              },
+              {
+                "kind": "text",
+                "text": "Damaged or missing intumescent strips and smoke seals"
+              },
+              {
+                "kind": "text",
+                "text": "Closers that are faulty, missing or too weak to shut the door"
+              },
+              {
+                "kind": "text",
+                "text": "Doors wedged or tied open"
+              },
+              {
+                "kind": "text",
+                "text": "Damaged leaves, or holes cut for cables and letterboxes"
+              },
+              {
+                "kind": "text",
+                "text": "Hinges and latches that are loose or missing parts"
+              },
+              {
+                "kind": "text",
+                "text": "Glazing that is cracked or not fire-rated"
+              },
+              {
+                "kind": "text",
+                "text": "Missing signs"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Most of these can be corrected once the report names them."
+          }
+        ],
+        "id": "what-problems-are-commonly-found"
+      },
+      {
+        "title": "Fire Door Inspection Cost: What Affects the Price in London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fire door inspection cost depends on the building, not on a standard rate. Quotes for fire door inspection cost UK-wide are usually based on the number of doors, with a minimum charge per visit. Ask for both."
+          },
+          {
+            "kind": "subheading",
+            "text": "Number of Doors",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "More doors mean more time on site and a longer report."
+          },
+          {
+            "kind": "subheading",
+            "text": "Type of Building and Access",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Blocks with many flats need access arrangements for each door, which can add time."
+          },
+          {
+            "kind": "subheading",
+            "text": "Flat Entrance Doors",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Inspecting flat entrance doors as well as communal doors costs more than communal doors alone."
+          },
+          {
+            "kind": "subheading",
+            "text": "Report Detail",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Photos and a full schedule take more time than a short summary."
+          },
+          {
+            "kind": "subheading",
+            "text": "Location and Timing",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Travel, parking, out-of-hours visits and how soon you need the inspection can all change the quote."
+          },
+          {
+            "kind": "text",
+            "text": "Compare quotes by scope, not by price alone. Repair costs are separate."
+          }
+        ],
+        "id": "fire-door-inspection-cost-what-affects-the-price-in-london"
+      },
+      {
+        "title": "Fire Door Inspection Near Me? Coverage Across London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Searching for a fire door inspection near me? We arrange fire door inspections London-wide, across all 32 boroughs and the City, from Westminster and Camden to Croydon and Richmond. Enter your postcode and we confirm availability."
+          },
+          {
+            "kind": "action",
+            "text": "Check my postcode",
+            "href": "#request"
+          }
+        ],
+        "id": "fire-door-inspection-near-me-coverage-across-london"
+      },
+      {
+        "title": "Fire Door Inspection Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "Do I get a fire door inspection certificate?",
+            "answer": {
+              "kind": "text",
+              "text": "You receive a door-by-door report. Some inspectors also issue a pass or fail certificate for each door or flat. Ask your provider what it issues before you rely on the word certificate."
+            }
+          },
+          {
+            "question": "How often do fire doors need to be inspected?",
+            "answer": {
+              "kind": "text",
+              "text": "In residential buildings over 11 metres, communal fire doors need checking at least every three months and flat entrance doors at least once a year. For other buildings, your fire risk assessment sets the interval."
+            }
+          },
+          {
+            "question": "Who is responsible for fire doors in a block of flats?",
+            "answer": {
+              "kind": "text",
+              "text": "The responsible person, usually the owner, landlord or managing agent who controls the shared areas. Since the Fire Safety Act 2021, this includes flat entrance doors."
+            }
+          },
+          {
+            "question": "How much does a fire door inspection cost in London?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the number of doors, access, whether flat entrance doors are included and how detailed the report is. Quotes are often per door with a minimum charge. We confirm the price before any visit."
+            }
+          },
+          {
+            "question": "What happens if a fire door fails?",
+            "answer": {
+              "kind": "text",
+              "text": "The report lists the defect and the repair or replacement needed. Repairs and new doors are carried out by separate providers. Keep a record of each fix and re-check where it is needed."
+            }
+          },
+          {
+            "question": "Can I inspect my own fire doors?",
+            "answer": {
+              "kind": "text",
+              "text": "Residents and staff can spot obvious problems, such as a door that will not close or a damaged seal. A formal inspection needs a trained person who knows the door's rating and what to check."
+            }
+          },
+          {
+            "question": "How long does an inspection take?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the number of doors and access. The inspector gives timings when you book, and the report follows afterwards."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Related Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Fire Risk Assessment",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A whole-building review that includes your fire doors."
+              }
+            ],
+            "href": "/fire-safety/fire-risk-assessment"
+          },
+          {
+            "title": "Fire Alarm Installation and Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Installation, testing and records for your alarm system."
+              }
+            ],
+            "href": "/fire-safety/fire-alarm-installation-testing"
+          },
+          {
+            "title": "Emergency Lighting Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Testing and certification of escape route lighting."
+              }
+            ],
+            "href": "/fire-safety/emergency-lighting"
+          },
+          {
+            "title": "Fire Strategy Report",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A design-stage strategy for new builds and conversions."
+              }
+            ],
+            "href": "/fire-safety/fire-strategy-report"
+          },
+          {
+            "title": "Fire Extinguisher Servicing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Annual servicing and labelling of your extinguishers."
+              }
+            ],
+            "href": "/fire-safety/fire-extinguisher-servicing"
+          }
+        ],
+        "id": "related-services"
+      }
+    ],
+    "quote": {
+      "title": "Request a Fire Door Inspection",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, building type and roughly how many doors you have. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us About Your Doors",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  },
+  "fire-extinguisher-servicing": {
+    "title": "Fire Extinguisher Servicing London | Service and Records",
+    "description": "Fire extinguisher service in London for flats, HMOs, offices and shops. Each unit checked and labelled, with records for your files. Get a quote.",
+    "sections": [
+      {
+        "title": "Why Fire Extinguisher Servicing Matters",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "An extinguisher is the first tool people reach for when a small fire starts. A unit that has not been checked can lose pressure, jam or fail to discharge, and nobody finds out until it is needed."
+          },
+          {
+            "kind": "text",
+            "text": "The Fire Safety Order requires firefighting equipment to be kept in efficient working order. Insurers and inspectors usually ask for proof that it has been. Regular extinguisher services keep the equipment ready, and give you the records to show it. Fire extinguisher servicing London landlords and employers arrange each year is the simplest way to keep that proof up to date."
+          }
+        ],
+        "id": "why-fire-extinguisher-servicing-matters"
+      },
+      {
+        "title": "What a Fire Extinguisher Service Includes",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A fire extinguisher service follows a set routine, so every unit is checked the same way."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Basic Annual Service",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Fire extinguisher maintenance London engineers carry out each year covers a visual check of the body, hose, horn and pin, a check of the pressure gauge where there is one, a check of the weight or level, a check that the unit is mounted and signed correctly, and a new tamper seal and service label."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Extended Service",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Water, foam and powder extinguishers also need an extended service about every five years, which is a deeper check. The fire extinguisher inspection London engineers carry out at this stage includes discharging and refilling the unit. CO2 extinguishers have a separate pressure test, usually every ten years."
+          },
+          {
+            "kind": "subheading",
+            "text": "Repairs and Replacement",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "If a unit fails, the engineer records why. Minor faults can be repaired. Units that are damaged, out of date or past their service life are replaced. Your provider confirms what is included before the visit."
+          }
+        ],
+        "id": "what-a-fire-extinguisher-service-includes"
+      },
+      {
+        "title": "Fire Extinguisher Service Certificate and Records in London",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Service Labels",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Each unit gets a label showing the service date and the engineer who carried it out, so anyone can see at a glance when it was last checked."
+          },
+          {
+            "kind": "subheading",
+            "text": "Fire Extinguisher Service Certificate (BAFE Certified)",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "You usually receive a service certificate or record listing each unit, its location, its type and the result. Some providers describe this as fire extinguisher certification. Ask what your issues are. If you want certified fire extinguisher servicing, ask which scheme the engineer is certified under, for example the BAFE scheme for portable extinguishers."
+          },
+          {
+            "kind": "subheading",
+            "text": "Keeping Your Fire Log Book Up to Date",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "File the record in your fire log book, alongside the monthly visual checks your own staff carry out. This is the evidence an insurer or inspector asks for."
+          }
+        ],
+        "id": "what-you-receive",
+        "kind": "deliverables"
+      },
+      {
+        "title": "Who Needs Fire Extinguisher Services?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Anyone responsible for a building where extinguishers are provided, which usually means:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Employers and business owners, including offices, shops, workshops and warehouses"
+              },
+              {
+                "kind": "text",
+                "text": "Restaurants and takeaways, where wet chemical units cover cooking fires"
+              },
+              {
+                "kind": "text",
+                "text": "Landlords and managing agents of HMOs and blocks of flats with extinguishers in shared areas"
+              },
+              {
+                "kind": "text",
+                "text": "Schools, nurseries, care homes, surgeries and community buildings"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Your fire risk assessment decides whether you need extinguishers, which types and how many. Fire extinguisher services then keep them ready."
+          }
+        ],
+        "id": "who-needs-fire-extinguisher-services"
+      },
+      {
+        "title": "Which Types of Fire Extinguisher Are There?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Different fires need different extinguishers. Using the wrong type can make a fire worse."
+          },
+          {
+            "kind": "subheading",
+            "text": "Water Fire Extinguishers",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Water fire extinguishers London offices, shops and communal areas use are for ordinary combustibles such as paper, wood and fabric. They are not for electrical equipment, cooking oil or flammable liquids."
+          },
+          {
+            "kind": "subheading",
+            "text": "Foam Fire Extinguishers",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Foam fire extinguishers London workplaces keep are suitable for ordinary combustibles and flammable liquids such as petrol and paint. They are not for cooking oil or live electrical equipment."
+          },
+          {
+            "kind": "subheading",
+            "text": "Dry Powder",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Powder units deal with a wide range of fires, including flammable gases. They give off a cloud that reduces visibility, so they are less suited to small enclosed spaces."
+          },
+          {
+            "kind": "subheading",
+            "text": "CO2",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "CO2 extinguishers suit electrical equipment and flammable liquids, and leave no residue."
+          },
+          {
+            "kind": "subheading",
+            "text": "Wet Chemical",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Designed for cooking oil and fat fires, so they are the usual choice in kitchens."
+          }
+        ],
+        "id": "which-types-of-fire-extinguisher-are-there"
+      },
+      {
+        "title": "How Often Should Extinguishers Be Serviced?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A basic extinguisher service is needed once a year. Your own staff should also check units visually every month: the unit is in place, undamaged, unobstructed, with the pin and seal intact. Water, foam and powder units need an extended service about every five years, and CO2 units a pressure test about every ten years. Replace any unit that has been discharged, damaged or has passed its service life."
+          }
+        ],
+        "id": "how-often-should-extinguishers-be-serviced"
+      },
+      {
+        "title": "Fire Extinguisher Law in the UK: Fire Safety Order and BS 5306-3",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "The Fire Safety Order 2005",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The responsible person must provide appropriate firefighting equipment and keep it in efficient working order. This applies to most non-domestic premises and the shared areas of multi-occupied residential buildings."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Servicing Standard",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The recognised code of practice for servicing portable extinguishers is BS 5306-3. Many providers also work to the BAFE scheme for extinguisher maintenance. These are not laws in themselves, but they are what insurers and inspectors expect to see followed."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "How Does Fire Extinguisher Servicing Work?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fire extinguisher services London-wide follow four steps."
+          },
+          {
+            "kind": "subheading",
+            "text": "1. Request a Quote",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, building type, and the number and type of extinguishers if you know them."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. We Confirm the Number of Units and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. The Service Visit",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The engineer checks and services each unit, replaces seals, fits the service label and notes any fault."
+          },
+          {
+            "kind": "subheading",
+            "text": "4. You Receive the Records",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The service record follows the visit. Your provider confirms timings when you book."
+          },
+          {
+            "kind": "subheading",
+            "text": "Choosing a Fire Extinguisher Contractor",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A fire extinguisher contractor should be certified under a recognised scheme, carry professional indemnity and public liability insurance, and give a clear price per unit and any call-out charge. Ask what the record looks like, and whether the engineer will tell you if units are the wrong type or in the wrong place."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the engineer. The engineer carries out the service and issues the records. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-does-fire-extinguisher-servicing-work"
+      },
+      {
+        "title": "What Happens If Extinguishers Fails the Service?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The engineer records the reason on the service record. Typical outcomes are a repair, a refill, a replacement unit, or a note that the type or position is wrong for the risk. Keep the record, track each action to completion and ask your provider for a re-check where it is needed. A fire risk assessment can confirm whether you have the right units in the right places."
+          }
+        ],
+        "id": "what-happens-if-extinguishers-fails-the-service"
+      },
+      {
+        "title": "What Problems Are Commonly Found?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Service dates that are out of date"
+              },
+              {
+                "kind": "text",
+                "text": "Units blocked, moved or missing from their position"
+              },
+              {
+                "kind": "text",
+                "text": "The wrong type for the risk, such as water in a kitchen"
+              },
+              {
+                "kind": "text",
+                "text": "Damaged or missing tamper seals and pins"
+              },
+              {
+                "kind": "text",
+                "text": "Low pressure or discharged units"
+              },
+              {
+                "kind": "text",
+                "text": "Missing signs or wall brackets"
+              },
+              {
+                "kind": "text",
+                "text": "No record of past services"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Most of these are fixed at the next visit."
+          }
+        ],
+        "id": "what-problems-are-commonly-found"
+      },
+      {
+        "title": "Fire Extinguisher Servicing Cost: What Affects the Price in London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The cost of fire extinguisher servicing London providers quote depends on the number and type of units, not on a standard rate. Quotes are usually priced per unit, with a call-out charge. Ask for both."
+          },
+          {
+            "kind": "text",
+            "text": "The main factors are the number and type of extinguishers, whether an extended service is due, access and the number of floors, how often you want visits, and location and timing. Compare quotes by what they include, not by the price alone. Replacement units are separate."
+          }
+        ],
+        "id": "fire-extinguisher-servicing-cost-what-affects-the-price-in-london"
+      },
+      {
+        "title": "Fire Extinguisher Service Near Me? Coverage Across London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Looking for a fire extinguisher service near me? We cover all 32 London boroughs and the City, from Westminster and Hackney to Croydon and Richmond. Whether you need a fire extinguisher service in east London or anywhere else, enter your postcode and we confirm availability. A fire extinguisher London provider can often cover several sites in one visit."
+          },
+          {
+            "kind": "action",
+            "text": "Check my postcode",
+            "href": "#request"
+          }
+        ],
+        "id": "fire-extinguisher-service-near-me-coverage-across-london"
+      },
+      {
+        "title": "Fire Extinguisher Servicing Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "Do I get a certificate after servicing?",
+            "answer": {
+              "kind": "text",
+              "text": "You usually receive a service certificate or record listing each unit and the result, and each unit gets a service label. Ask your provider what it issues."
+            }
+          },
+          {
+            "question": "How often should fire extinguishers be serviced?",
+            "answer": {
+              "kind": "text",
+              "text": "Once a year for the basic service. Water, foam and powder units also need an extended service about every five years, and CO2 units a pressure test about every ten years. Check them visually every month."
+            }
+          },
+          {
+            "question": "Is extinguisher servicing a legal requirement?",
+            "answer": {
+              "kind": "text",
+              "text": "The Fire Safety Order requires firefighting equipment to be kept in efficient working order. Annual servicing to the recognised standard is how most responsible persons show they have done that."
+            }
+          },
+          {
+            "question": "Who can service fire extinguishers?",
+            "answer": {
+              "kind": "text",
+              "text": "A competent engineer, ideally certified under a recognised scheme. Ask for their certification and insurance before you book."
+            }
+          },
+          {
+            "question": "How much does fire extinguisher servicing cost in London?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the number and type of units, access and whether an extended service is due. Quotes are usually per unit plus a call-out charge. We confirm the price before any visit. Fire extinguisher servicing London quotes should always list both."
+            }
+          },
+          {
+            "question": "How do I know which type of extinguisher I need?",
+            "answer": {
+              "kind": "text",
+              "text": "Your fire risk assessment sets the type and number for each area. As a guide, water suits ordinary materials, wet chemical suits kitchens and CO2 suits electrical equipment."
+            }
+          },
+          {
+            "question": "What happens if an extinguisher fails the service?",
+            "answer": {
+              "kind": "text",
+              "text": "The engineer records why. The unit is repaired, refilled or replaced, and you keep the record. Ask for a re-check if you need one."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Related Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Fire Risk Assessment",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A whole-building review that decides which extinguishers you need."
+              }
+            ],
+            "href": "/fire-safety/fire-risk-assessment"
+          },
+          {
+            "title": "Fire Alarm Installation and Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Installation, testing and records for your alarm system."
+              }
+            ],
+            "href": "/fire-safety/fire-alarm-installation-testing"
+          },
+          {
+            "title": "Emergency Lighting Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Testing and certification of escape route lighting."
+              }
+            ],
+            "href": "/fire-safety/emergency-lighting"
+          },
+          {
+            "title": "Fire Door Inspection",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A door-by-door report on condition and defects."
+              }
+            ],
+            "href": "/fire-safety/fire-door-inspection"
+          }
+        ],
+        "id": "related-services"
+      }
+    ],
+    "quote": {
+      "title": "Request Fire Extinguisher Servicing",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, building type and roughly how many extinguishers you have. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us About Your Property",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  },
+  "fire-alarm-installation-testing": {
+    "title": "Fire Alarm Installation London | Installers and Testing",
+    "description": "Fire alarm installation in London for flats, HMOs, offices and shops. Installers, testing and records for your system. Price confirmed before any visit.",
+    "sections": [
+      {
+        "title": "Why Fire Alarm Systems Need Installing and Testing",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A fire alarm gives people the warning they need to get out. If it is missing, badly placed or never tested, that warning may not come."
+          },
+          {
+            "kind": "text",
+            "text": "Your fire risk assessment decides what kind of system a building needs. The Fire Safety Order then requires the responsible person to provide it and keep it working. Fire alarm installation in London buildings ranges from a few linked detectors in a shared house to an addressable system across a large office or block. Whether it is a fire alarm in London flats or in a workplace, installation is only the start. Testing and servicing keep it dependable."
+          }
+        ],
+        "id": "why-fire-alarm-systems-need-installing-and-testing"
+      },
+      {
+        "title": "What Installation and Testing Include",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "New Installation",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Fire alarm system installation covers the design, the control panel, detectors, call points and sounders, the cabling, programming and a commissioning test. Fire alarm installations London projects vary a great deal in size, so the engineer sets the scope after seeing the building."
+          },
+          {
+            "kind": "subheading",
+            "text": "Testing and Servicing",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Fire alarm testing London engineers carry out on each visit checks the panel, a sample of detectors and call points, the sounders and the batteries, then records the result. Each device is covered over the course of a year."
+          },
+          {
+            "kind": "subheading",
+            "text": "Faults and Upgrades",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Engineers also deal with repeated false alarms, faults on the panel, obsolete equipment, and extra detection needed after building work or a change of use."
+          }
+        ],
+        "id": "what-installation-and-testing-include"
+      },
+      {
+        "title": "What Documents You Get After Fire Alarm Installation",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "The Test Record",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "After each test you receive a record showing what was tested, the result, any faults and the date."
+          },
+          {
+            "kind": "subheading",
+            "text": "Installation or Commissioning Certificate",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A new system is normally handed over with certificates. Depending on the project, these can include design, installation and commissioning certificates. Ask your provider which it issues before you rely on the word certificate."
+          },
+          {
+            "kind": "subheading",
+            "text": "Keeping Your Fire Log Book Up to Date",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "File every test record, fault and false alarm in the fire log book. It is the first document an inspector or insurer asks for."
+          }
+        ],
+        "id": "what-you-receive",
+        "kind": "deliverables"
+      },
+      {
+        "title": "Who Needs a Fire Alarm System?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Employers and business owners, including offices, shops, pubs, restaurants and warehouses"
+              },
+              {
+                "kind": "text",
+                "text": "Landlords and managing agents of HMOs and blocks of flats, for the shared areas"
+              },
+              {
+                "kind": "text",
+                "text": "Schools, nurseries, care homes, hotels and guest accommodation"
+              },
+              {
+                "kind": "text",
+                "text": "Owners of buildings converted into several homes"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Commercial fire alarm installers UK-wide work to BS 5839-1 for non-domestic buildings. Homes use a simpler standard, covered below."
+          }
+        ],
+        "id": "who-needs-a-fire-alarm-system"
+      },
+      {
+        "title": "Which Types of Fire Alarm System Are There?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fire alarm systems London buildings use fall into three main types."
+          },
+          {
+            "kind": "subheading",
+            "text": "Conventional Systems",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The building is divided into zones. The panel shows which zone has the alarm, but not which device. They suit smaller buildings."
+          },
+          {
+            "kind": "subheading",
+            "text": "Addressable Systems",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Every device has its own address, so the panel shows exactly where the alarm started. They suit larger or more complex buildings and are easier to maintain."
+          },
+          {
+            "kind": "subheading",
+            "text": "Wireless Systems",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Devices communicate by radio, so there is less cabling. They suit listed buildings, retrofits and places where cable runs would be disruptive."
+          }
+        ],
+        "id": "which-types-of-fire-alarm-system-are-there"
+      },
+      {
+        "title": "How Often Should Fire Alarms Be Tested and Serviced?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "On site, someone should test a different manual call point every week and note it in the log book. The standard BS 5839-1 recommends a service by an engineer at intervals of no more than six months. A fire alarm inspection London sites commission is usually part of that service. In homes, smoke alarms should be tested regularly, often monthly. Test the system again after building work, repairs or a change of use."
+          }
+        ],
+        "id": "how-often-should-fire-alarms-be-tested-and-serviced"
+      },
+      {
+        "title": "Law and Standards",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "The Fire Safety Order 2005",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The responsible person must provide a suitable means of detecting fire and giving warning, and keep it in working order. Your fire risk assessment records what is needed."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Fire Alarm Standards",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "BS 5839-1 is the code of practice for fire detection and alarm systems in non-domestic buildings, and BS 5839-6 covers homes. They are not laws, but insurers and inspectors expect them to be followed."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "How Does Fire Alarm Installation and Testing Work?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "1. Request a Quote",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, building type, number of floors and any existing system details through the form."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. We Confirm the System and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. Installation or Testing Visit",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The engineer installs or tests the system and records the result. Access to the panel and every area may be needed."
+          },
+          {
+            "kind": "subheading",
+            "text": "4. You Receive the Records",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The records follow the visit. Your provider confirms timings when you book."
+          },
+          {
+            "kind": "subheading",
+            "text": "Choosing a Fire Alarm Installer",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Fire alarm installers should be certified under a recognised third-party scheme, carry insurance and work to BS 5839. A fire alarm systems installer should be able to show previous work on buildings like yours. When you compare a fire alarm installation company, ask for a written scope, who will carry out the commissioning and what records you receive."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the installer. The installer carries out the work and issues the records. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-does-fire-alarm-installation-and-testing-work"
+      },
+      {
+        "title": "What If the System Fails a Test?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The engineer records the fault and recommends a repair. Minor faults, such as a flat battery or a dirty detector, are often fixed on the day. Larger faults, such as a failing panel, may need parts or an upgrade. Keep the record, track each fix and ask for a re-test. Until it is fixed, the responsible person should use interim fire precautions as advised by the engineer or the fire risk assessor."
+          }
+        ],
+        "id": "what-if-the-system-fails-a-test"
+      },
+      {
+        "title": "What Problems Are Commonly Found?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Systems that were never tested, or have no log book"
+              },
+              {
+                "kind": "text",
+                "text": "Faults showing on the panel that nobody has acted on"
+              },
+              {
+                "kind": "text",
+                "text": "Repeated false alarms from dust, steam or poorly placed detectors"
+              },
+              {
+                "kind": "text",
+                "text": "Detectors covered, damaged or painted over"
+              },
+              {
+                "kind": "text",
+                "text": "Gaps in coverage after building work"
+              },
+              {
+                "kind": "text",
+                "text": "Batteries that are flat or end of life"
+              },
+              {
+                "kind": "text",
+                "text": "Panels that are obsolete and hard to repair"
+              }
+            ]
+          }
+        ],
+        "id": "what-problems-are-commonly-found"
+      },
+      {
+        "title": "Fire Alarm Installation Cost: What Affects the Price in London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fire alarm installation cost depends on the building, not on a standard rate. A fire alarm installation London landlords order for a small HMO costs far less than a system for a large office. Cost drivers are the size and layout, the number of devices, the type of system, how easy it is to run cables, the age of any existing system and the level of testing you want afterwards. Get a written scope and compare quotes by what they include. Maintenance contracts are priced separately."
+          }
+        ],
+        "id": "fire-alarm-installation-cost-what-affects-the-price-in-london"
+      },
+      {
+        "title": "Fire Alarm Installation Near Me? Coverage Across London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Looking for fire alarm installation companies near me? We cover all 32 London boroughs and the City, including commercial fire alarm installation London projects in the City and Canary Wharf, and homes and shared buildings in north London and central London. Enter your postcode and we confirm availability."
+          },
+          {
+            "kind": "action",
+            "text": "Check my postcode",
+            "href": "#request"
+          }
+        ],
+        "id": "fire-alarm-installation-near-me-coverage-across-london"
+      },
+      {
+        "title": "Fire Alarm Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "Do I get a certificate after installing a fire alarm?",
+            "answer": {
+              "kind": "text",
+              "text": "A new system is normally handed over with certificates, which can include design, installation and commissioning. Testing visits produce a test record. Ask your provider what it issues."
+            }
+          },
+          {
+            "question": "How often should a fire alarm be tested?",
+            "answer": {
+              "kind": "text",
+              "text": "Test a manual call point each week, using a different one each time. Have the system serviced by an engineer at least every six months. Test again after building work or repairs."
+            }
+          },
+          {
+            "question": "Who is responsible for the fire alarm in a rented property?",
+            "answer": {
+              "kind": "text",
+              "text": "In a shared building, the responsible person, usually the landlord or managing agent, must provide and maintain the alarm in the shared areas. Landlords also have duties on smoke alarms inside rented homes."
+            }
+          },
+          {
+            "question": "How much does fire alarm installation cost in London?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the size of the building, the number of devices and the type of system. Fire alarm installation London quotes should state what is included, including programming, commissioning and certificates. We confirm the price before any visit."
+            }
+          },
+          {
+            "question": "What type of fire alarm does my building need?",
+            "answer": {
+              "kind": "text",
+              "text": "Your fire risk assessment sets the standard. Small buildings often use conventional systems, larger ones addressable systems, and buildings where cabling is a problem may use wireless."
+            }
+          },
+          {
+            "question": "What happens if the alarm keeps giving false alarms?",
+            "answer": {
+              "kind": "text",
+              "text": "An engineer finds the cause, which may be a dirty or badly placed detector, steam, dust or a panel fault, and corrects it. Repeated false alarms should be recorded in the log book."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Related Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Fire Risk Assessment",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A whole-building review that decides what alarm system you need."
+              }
+            ],
+            "href": "/fire-safety/fire-risk-assessment"
+          },
+          {
+            "title": "Emergency Lighting Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Testing and certification of escape route lighting."
+              }
+            ],
+            "href": "/fire-safety/emergency-lighting"
+          },
+          {
+            "title": "Smoke and Heat Alarms",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Alarms for homes and shared houses."
+              }
+            ],
+            "href": "/fire-safety/smoke-heat-alarms"
+          },
+          {
+            "title": "Fire Extinguisher Servicing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Annual servicing and labelling of your extinguishers."
+              }
+            ],
+            "href": "/fire-safety/fire-extinguisher-servicing"
+          }
+        ],
+        "id": "related-services"
+      }
+    ],
+    "quote": {
+      "title": "Request Fire Alarm Installation or Testing",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, building type and whether you need a new system or testing. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us About Your Property",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  },
+  "emergency-lighting": {
+    "title": "Emergency Lighting Installation London | Testing and Records",
+    "description": "Emergency lighting installation and testing in London for flats, HMOs, offices and shops. Test certificates and records. Price confirmed before any visit.",
+    "sections": [
+      {
+        "title": "What You Receive After Emergency Lighting Testing",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The result of each visit is a written record that shows your escape lighting works."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Test Certificate or Record",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "After testing, you receive a certificate or record listing each light, its location, the result and the date. A new installation is normally handed over with a completion certificate. Ask your provider which documents it issues."
+          },
+          {
+            "kind": "subheading",
+            "text": "What It Records",
+            "level": 3
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Each light and its location"
+              },
+              {
+                "kind": "text",
+                "text": "The test carried out, monthly function or annual full-duration"
+              },
+              {
+                "kind": "text",
+                "text": "Pass or fail for each unit, and any fault"
+              },
+              {
+                "kind": "text",
+                "text": "Repairs recommended"
+              },
+              {
+                "kind": "text",
+                "text": "The engineer's name and the date"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "What It Is Used For",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Insurers, fire risk assessors and inspectors ask for it as evidence of emergency lighting compliance. File it in your fire log book with the monthly test entries."
+          }
+        ],
+        "id": "what-you-receive",
+        "kind": "deliverables"
+      },
+      {
+        "title": "Who Needs Emergency Lighting?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Emergency lighting is installed to illuminate escape routes, exits and key points when the normal lighting fails, so people can leave safely. Most buildings that other people use need it:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Offices, shops, restaurants, pubs, workshops and warehouses"
+              },
+              {
+                "kind": "text",
+                "text": "Stairwells, corridors and shared areas in blocks of flats and HMOs"
+              },
+              {
+                "kind": "text",
+                "text": "Schools, nurseries, care homes, hotels and guest accommodation"
+              },
+              {
+                "kind": "text",
+                "text": "Car parks, community halls, churches and sports venues"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Your fire risk assessment decides where lights are needed and how long they must last."
+          }
+        ],
+        "id": "who-needs-emergency-lighting"
+      },
+      {
+        "title": "Emergency Lighting Law and Standards (BS 5266-1)",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Emergency Lighting UK Regulations",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Under the Fire Safety Order 2005, emergency routes and exits must have emergency lighting where it is needed. New and altered buildings must also meet the Building Regulations, which cover fire safety in design."
+          },
+          {
+            "kind": "subheading",
+            "text": "Is Emergency Lighting a Legal Requirement in the UK?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Yes, where the fire risk assessment or the Building Regulations call for it. In practice, most commercial buildings and the shared areas of multi-occupied residential buildings need it. A single private home does not."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Emergency Lighting Standards",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "BS 5266-1 is the code of practice for emergency lighting. BS EN 1838 covers lighting levels, and BS EN 50172 covers inspection, testing and the log book. They are not laws in themselves, but insurers and inspectors expect them to be followed."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "Emergency Lighting Tests: Monthly, Annual and Fitting Checks",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The engineers who carry out emergency lights installation London projects also test the systems afterwards, so the same people know how the system was designed."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Monthly Function Test",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A short test of every fitting, to check each light comes on when the mains supply is simulated to fail. Someone on site can do this and record it."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Annual Full-Duration Test",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Once a year, an engineer tests the lights for their full rated duration, commonly three hours, to prove the batteries last that long. The building should not be occupied during the test unless a risk assessment allows it."
+          },
+          {
+            "kind": "subheading",
+            "text": "Fittings, Batteries and Signage",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The engineer checks lamps and LEDs, batteries and charge indicators, exit signs, and whether anything blocks or hides a light."
+          }
+        ],
+        "id": "emergency-lighting-tests-monthly-annual-and-fitting-checks"
+      },
+      {
+        "title": "Maintained, Non-Maintained and Central Battery Systems",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Maintained and Non-Maintained Lighting",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Emergency exit light installation depends on the building. Maintained lights stay on all the time and switch to battery when the mains fails, which suits exit signs in public spaces. Non-maintained lights come on only when the mains fails, which suits corridors and offices."
+          },
+          {
+            "kind": "subheading",
+            "text": "Self-Contained and Central Battery Systems",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Self-contained fittings each have their own battery. They are simple to install and test, and suit most small and medium buildings. Central battery systems power many lights from one source, which suits larger buildings."
+          }
+        ],
+        "id": "maintained-non-maintained-and-central-battery-systems"
+      },
+      {
+        "title": "How Does Emergency Lighting Installation and Testing Work?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "1. Request a Quote",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, building type, number of floors and whether you need installation, testing or both."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. We Confirm the Number of Fittings and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. The Installation or Testing Visit",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The engineer installs or tests the system and records the result. Access to every area with a light may be needed."
+          },
+          {
+            "kind": "subheading",
+            "text": "4. You Receive the Certificate",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The certificate or record follows the visit. Your provider confirms timings when you book."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Installs and Tests Emergency Lighting?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Emergency lighting installers should be competent in BS 5266-1, ideally certified under a recognised scheme, and carry professional indemnity and public liability insurance. Ask for a written scope and an example certificate."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the engineer. The engineer carries out the work and issues the certificate. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-does-emergency-lighting-installation-and-testing-work"
+      },
+      {
+        "title": "What Happens If Emergency Lights Fail the Test?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Repairs and Replacement",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The certificate records each failed light. Minor faults, such as a flat battery or a dead lamp, are often fixed quickly. Fittings that are old or beyond repair are replaced."
+          },
+          {
+            "kind": "subheading",
+            "text": "Re-Testing",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "After repairs, ask for a re-test of the affected lights and file the new record. Until they pass, the responsible person should put interim measures in place, as advised by the engineer or the fire risk assessor."
+          }
+        ],
+        "id": "what-happens-if-emergency-lights-fail-the-test"
+      },
+      {
+        "title": "How Often Does Emergency Lighting Need Testing?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A short function test every month, and a full-duration test once a year. Test again after any installation, alteration or repair. Keep every result in the log book. Missing months are one of the first things an inspector notices."
+          }
+        ],
+        "id": "how-often-does-emergency-lighting-need-testing"
+      },
+      {
+        "title": "What Problems Are Commonly Found?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Monthly tests missing from the log book"
+              },
+              {
+                "kind": "text",
+                "text": "Batteries that no longer last their rated time"
+              },
+              {
+                "kind": "text",
+                "text": "Lights hidden, blocked or removed during refits"
+              },
+              {
+                "kind": "text",
+                "text": "Exit signs that are dim or unlit"
+              },
+              {
+                "kind": "text",
+                "text": "Gaps in coverage after changes to the layout"
+              },
+              {
+                "kind": "text",
+                "text": "Lights that were never tested after installation"
+              },
+              {
+                "kind": "text",
+                "text": "Mixed ages of fittings with no record"
+              }
+            ]
+          }
+        ],
+        "id": "what-problems-are-commonly-found"
+      },
+      {
+        "title": "Emergency Lighting Installation Cost: What Affects the Price in London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Emergency lighting installation cost depends on the building, not on a standard rate. Emergency lighting installation London projects vary with the number of fittings, the type of system, how easy it is to run cables, the number of floors and the age of any existing system. Testing is usually priced by the number of lights. Get a written scope, ask whether the certificate is included and compare quotes by what they cover."
+          }
+        ],
+        "id": "emergency-lighting-installation-cost-what-affects-the-price-in-london"
+      },
+      {
+        "title": "Emergency Lighting Installation Near Me? Coverage Across London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Looking for an emergency lighting installation near me? We cover all 32 London boroughs and the City, from Westminster and Camden to Croydon and Richmond. Enter your postcode and we confirm availability for emergency lighting in London."
+          },
+          {
+            "kind": "action",
+            "text": "Check my postcode",
+            "href": "#request"
+          }
+        ],
+        "id": "emergency-lighting-installation-near-me-coverage-across-london"
+      },
+      {
+        "title": "Emergency Lighting Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "Do I get a certificate after emergency lighting testing?",
+            "answer": {
+              "kind": "text",
+              "text": "You receive a test certificate or record listing each light and the result. A new installation is normally handed over with a completion certificate. Ask your provider what it issues."
+            }
+          },
+          {
+            "question": "How often must emergency lighting be tested?",
+            "answer": {
+              "kind": "text",
+              "text": "A short function test every month and a full-duration test once a year, with every result recorded in the log book."
+            }
+          },
+          {
+            "question": "What is a full-duration test?",
+            "answer": {
+              "kind": "text",
+              "text": "The lights are run on battery for their full rated time, commonly three hours, to prove the batteries can last that long. It is done once a year by an engineer."
+            }
+          },
+          {
+            "question": "Who is responsible for emergency lighting?",
+            "answer": {
+              "kind": "text",
+              "text": "The responsible person: the employer, or the owner, landlord or managing agent who controls the building. In a block of flats, that includes the shared areas."
+            }
+          },
+          {
+            "question": "How much does emergency lighting installation cost in London?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the number of fittings, the type of system and access. Emergency lighting installation London quotes should state what is included, including testing and certificates. We confirm the price before any visit."
+            }
+          },
+          {
+            "question": "Does emergency lighting need installing as well as testing?",
+            "answer": {
+              "kind": "text",
+              "text": "Both. A new or altered building needs the lights installed to the standard and handed over with a certificate. Existing lights then need regular testing to keep working."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Related Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Fire Risk Assessment",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A whole-building review that decides where emergency lighting is needed."
+              }
+            ],
+            "href": "/fire-safety/fire-risk-assessment"
+          },
+          {
+            "title": "Fire Alarm Installation and Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Installation, testing and records for your alarm system."
+              }
+            ],
+            "href": "/fire-safety/fire-alarm-installation-testing"
+          },
+          {
+            "title": "Fire Door Inspection",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A door-by-door report on condition and defects."
+              }
+            ],
+            "href": "/fire-safety/fire-door-inspection"
+          },
+          {
+            "title": "Fire Extinguisher Servicing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Annual servicing and labelling of your extinguishers."
+              }
+            ],
+            "href": "/fire-safety/fire-extinguisher-servicing"
+          }
+        ],
+        "id": "related-services"
+      }
+    ],
+    "quote": {
+      "title": "Request Emergency Lighting Installation or Testing",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, building type and whether you need installation, testing or both. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us About Your Building",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  },
+  "smoke-heat-alarms": {
+    "title": "Smoke and Heat Alarms London | Installation and Testing",
+    "description": "Smoke alarm and heat alarms in London for landlords, HMOs and homeowners. Installation, testing and records. Price confirmed before any visit. Get a quote.",
+    "sections": [
+      {
+        "title": "Why Smoke and Heat Alarms Matter",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A working alarm gives people time to get out. Smoke alarms pick up smoke early, which matters most where people sleep. Heat alarms respond to a rise in temperature instead, so they suit kitchens and other places where steam or cooking fumes would set a smoke alarm off by mistake."
+          },
+          {
+            "kind": "text",
+            "text": "Smoke alarms and heat alarms work best together, each in the rooms it suits. For landlords there is a legal duty as well, covered below. Whoever owns the property, an alarm that has not been tested may fail when it is needed."
+          }
+        ],
+        "id": "why-smoke-and-heat-alarms-matter"
+      },
+      {
+        "title": "Smoke and Heat Alarm Installation, Testing and Replacement in London",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Smoke and Heat Alarm Installation",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Smoke alarm installation London engineers carry out starts with a look at the layout: how many floors, where people sleep, and where the escape routes run. The engineer then does the smoke alarm fitting, chooses the right positions, connects mains-wired or wireless interlinked alarms, and tests every unit and the link between them before handover."
+          },
+          {
+            "kind": "subheading",
+            "text": "Testing Existing Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The engineer tests each alarm and the interlink, checks batteries, cleans sensors where needed and records the result."
+          },
+          {
+            "kind": "subheading",
+            "text": "Replacing Faulty or Out-of-Date Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Most alarms have a life of about ten years. The engineer checks the date on each unit and replaces any that are faulty, past their date or no longer suit the property."
+          }
+        ],
+        "id": "smoke-and-heat-alarm-installation-testing-and-replacement-in-london"
+      },
+      {
+        "title": "Smoke and Heat Alarm Test Records and Documents in London",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "The Installation and Test Record",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A record lists each alarm, its location, its type, the date and the result of the test. After a new installation, the record shows the system was tested before handover. There is no formal certificate for this work, so ask your provider what it issues."
+          },
+          {
+            "kind": "subheading",
+            "text": "What to Keep for Your Files",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Landlords should keep the record with the tenancy file, with the date the alarms were tested at the start of each tenancy. Insurers and local councils may ask to see it."
+          }
+        ],
+        "id": "what-you-receive",
+        "kind": "deliverables"
+      },
+      {
+        "title": "Who Needs Smoke and Heat Alarms?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Landlords and Rented Homes",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Private landlords in England must provide working smoke alarms and, in some rooms, carbon monoxide alarms. They must test them at the start of each tenancy."
+          },
+          {
+            "kind": "subheading",
+            "text": "HMOs and Shared Housing",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Houses and flats let to several households usually need more than basic alarms. A licence from the council can require an interlinked system, so check your licence conditions."
+          },
+          {
+            "kind": "subheading",
+            "text": "Homeowners and Residents",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Every home should have working smoke alarms. Homeowners, tenants and anyone who has just moved in can also arrange installation or testing."
+          }
+        ],
+        "id": "who-needs-smoke-and-heat-alarms"
+      },
+      {
+        "title": "Which Types of Alarm Are There?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A heat alarm senses a rise in temperature instead of smoke. Each type of alarm has a job."
+          },
+          {
+            "kind": "subheading",
+            "text": "Smoke Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A smoke alarm detects smoke. Optical alarms are good at spotting slow, smouldering fires, which are common in living rooms and bedrooms. Multi-sensor alarms combine detection methods. Smoke alarms go in hallways, landings and living areas, but not in kitchens or bathrooms."
+          },
+          {
+            "kind": "subheading",
+            "text": "Heat Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Heat alarms respond to a fixed temperature or a fast rise in temperature. They suit places where smoke alarms would sound by mistake, such as kitchens, garages and boiler rooms. A heat and smoke detector can also be a single unit that does both jobs."
+          },
+          {
+            "kind": "subheading",
+            "text": "Heat Alarms for Kitchens",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A heat alarm kitchen installation uses a ceiling-mounted alarm away from the cooker, where steam and cooking fumes will not set it off. A heat alarm for a kitchen warns of a real fire without the false alarms a smoke alarm would give."
+          },
+          {
+            "kind": "subheading",
+            "text": "Interlinked Smoke and Heat Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "With interlinked smoke and heat alarms, when one sounds, they all sound, so everyone hears the warning wherever the fire starts. Wireless interlinked smoke and heat alarms use radio signals, so no new cabling is needed, which suits flats and retrofits. A system of interlinked smoke and heat alarm units can combine mains-wired and wireless devices."
+          },
+          {
+            "kind": "subheading",
+            "text": "Mains-Wired and Battery Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Mains smoke alarm installation connects alarms to the property's electrical supply with a battery as back-up. A wired smoke alarm is reliable and is the standard for new homes and for interlinked systems. Battery alarms, including sealed ten-year units, are simpler and cheaper, and suit smaller homes where wiring is not practical."
+          },
+          {
+            "kind": "subheading",
+            "text": "Combined Smoke and Carbon Monoxide Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A smoke and CO alarm combines both functions in one unit, but check what it detects before you rely on it. Carbon monoxide needs its own detection. See our carbon monoxide alarms service for where those are required."
+          }
+        ],
+        "id": "which-types-of-alarm-are-there"
+      },
+      {
+        "title": "How Often Should Alarms Be Tested?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Test every alarm once a month by pressing the test button, and test again after a power cut. Landlords must check alarms work at the start of each new tenancy. Wipe or vacuum alarms once or twice a year, and replace any alarm that is faulty or past its date, usually around ten years. Smoke and heat alarms in HMOs and shared buildings are tested more often, as set by the fire risk assessment or the licence."
+          }
+        ],
+        "id": "how-often-should-alarms-be-tested"
+      },
+      {
+        "title": "Smoke Alarm Law for Landlords (UK Regulations)",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Rules for Landlords",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "In England, the Smoke and Carbon Monoxide Alarm Regulations, as amended in 2022, require landlords to fit at least one smoke alarm on every storey used as living accommodation, and a carbon monoxide alarm in rooms with a fixed combustion appliance. Landlords must check the alarms work at the start of each tenancy and repair or replace a faulty one once they are told. The local council can fine a landlord who does not comply. Check current government guidance for the details."
+          },
+          {
+            "kind": "subheading",
+            "text": "Requirements in Shared Buildings",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "In the shared areas of blocks of flats and HMOs, the fire risk assessment decides what detection is needed, and the Fire Safety Order requires the responsible person to provide it. The standard for domestic alarm systems is BS 5839-6, and new homes must have mains-powered, interlinked alarms under the Building Regulations."
+          },
+          {
+            "kind": "subheading",
+            "text": "Where to Put Smoke and Heat Alarms in a Home",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "As a general guide, fit a smoke alarm in every hallway and landing, and in the living room, with a heat alarm in the kitchen. Mount alarms on the ceiling, away from walls and light fittings, and keep them out of bathrooms. Where to put smoke alarms in a house in the UK depends on the layout, so ask the engineer to advise."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "How Does Installation and Testing Work?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "1. Request a Quote",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, property type, number of floors and rooms, and whether you need installation, testing or replacement."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. We Confirm the Number of Alarms and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. The Installation or Testing Visit",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The engineer installs or tests the alarms and the interlink, and records the result. Access to every floor is needed."
+          },
+          {
+            "kind": "subheading",
+            "text": "4. You Receive the Records",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The record follows the visit. Your provider confirms timings when you book."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Installs Smoke and Heat Alarms?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Smoke alarm installers in London should be competent in BS 5839-6, carry public liability insurance, and be able to wire mains alarms safely or work under a qualified electrician. Ask for a written scope and the type of alarm they propose."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the installer. The installer carries out the work and issues the record. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-does-installation-and-testing-work"
+      },
+      {
+        "title": "What If an Alarm Fails?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The engineer replaces a failed alarm or repairs the interlink, then retests it. Keep the record. In a rented property, a landlord must repair or replace a faulty alarm once told. If an alarm goes off with no fire, the cause is often dust, steam or a flat battery, and the engineer can find it."
+          }
+        ],
+        "id": "what-if-an-alarm-fails"
+      },
+      {
+        "title": "What Problems Are Commonly Found?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Alarms that are out of date or never tested"
+              },
+              {
+                "kind": "text",
+                "text": "Batteries removed or flat"
+              },
+              {
+                "kind": "text",
+                "text": "Smoke alarms in kitchens that give constant false alarms"
+              },
+              {
+                "kind": "text",
+                "text": "No alarm on one storey"
+              },
+              {
+                "kind": "text",
+                "text": "Alarms that are not interlinked in a shared house"
+              },
+              {
+                "kind": "text",
+                "text": "Alarms covered with paint or tape"
+              },
+              {
+                "kind": "text",
+                "text": "No record of testing at the start of a tenancy"
+              }
+            ]
+          }
+        ],
+        "id": "what-problems-are-commonly-found"
+      },
+      {
+        "title": "Smoke and Heat Alarm Installation Cost: What Affects the Price in London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The cost of smoke and heat alarm installation depends on the property, not on a standard rate. The main factors are the number of alarms and floors, the type of alarm (battery, mains-wired or wireless interlinked), whether new cabling is needed, access, and whether you want testing and a record as well. Battery alarms cost least. Mains-wired interlinked systems cost more because of the cabling. Compare quotes by what they include."
+          }
+        ],
+        "id": "smoke-and-heat-alarm-installation-cost-what-affects-the-price-in-london"
+      },
+      {
+        "title": "Smoke and Heat Alarm Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "Where should smoke and heat alarms go?",
+            "answer": {
+              "kind": "text",
+              "text": "Fit a smoke alarm in every hallway and landing and in the living room, and a heat alarm in the kitchen. Mount them on the ceiling, away from walls and lights, and keep smoke alarms out of kitchens and bathrooms."
+            }
+          },
+          {
+            "question": "Do I need a heat alarm and a smoke alarm?",
+            "answer": {
+              "kind": "text",
+              "text": "In most homes, yes. Smoke alarms protect hallways, landings and living areas. A heat alarm covers the kitchen, where cooking fumes would set a smoke alarm off. A heat alarm does not replace smoke alarms in other rooms."
+            }
+          },
+          {
+            "question": "What is a heat alarm, and how is it different from a smoke alarm?",
+            "answer": {
+              "kind": "text",
+              "text": "A heat alarm senses a rise in temperature. A smoke alarm senses smoke. Heat alarms suit kitchens and garages, where smoke alarms would give false alarms. Smoke alarms suit hallways and bedrooms, where early warning matters most."
+            }
+          },
+          {
+            "question": "Where should a heat alarm go in a kitchen?",
+            "answer": {
+              "kind": "text",
+              "text": "On the ceiling, near the cooker but not directly above it, and away from steam from kettles and extractors. Follow the manufacturer's spacing, or ask the engineer."
+            }
+          },
+          {
+            "question": "Are smoke alarms a legal requirement for landlords?",
+            "answer": {
+              "kind": "text",
+              "text": "Yes, in England. Private landlords must fit at least one smoke alarm on every storey used as living accommodation, fit carbon monoxide alarms in some rooms, and check the alarms work at the start of each tenancy. Councils can fine landlords who do not comply."
+            }
+          },
+          {
+            "question": "How much does it cost to install a smoke alarm in the UK?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the number of alarms, the type (battery, mains-wired or wireless interlinked) and whether cabling is needed. Battery alarms cost least, and mains-wired interlinked systems cost more. We confirm the price before any visit."
+            }
+          },
+          {
+            "question": "Is it illegal to sell a house in England with no smoke alarms?",
+            "answer": {
+              "kind": "text",
+              "text": "As far as I know, no law stops a seller selling without alarms, but buyers and surveyors often ask about them, and fitting them before viewings is simple. Check with your conveyancer. Landlords letting a property do have a legal duty."
+            }
+          },
+          {
+            "question": "Do the fire brigade fit smoke alarms for free?",
+            "answer": {
+              "kind": "text",
+              "text": "Some fire services fit alarms free for residents they judge to be at higher risk, such as older or disabled people. The London Fire Brigade offers free home fire safety visits, and its website sets out who is eligible. Landlords are responsible for alarms in their own rented properties."
+            }
+          },
+          {
+            "question": "What is the difference between a wired and a battery smoke alarm?",
+            "answer": {
+              "kind": "text",
+              "text": "A wired alarm runs on mains power with a battery back-up and can be interlinked. A battery alarm runs on its own battery, is simpler to fit and suits smaller homes. New homes must have mains-powered alarms."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Related Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Carbon Monoxide Alarms",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Where carbon monoxide alarms are required, and how they are installed."
+              }
+            ],
+            "href": "/gas-safety/carbon-monoxide-alarms"
+          },
+          {
+            "title": "Fire Alarm Installation and Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Systems for shared buildings and commercial premises."
+              }
+            ],
+            "href": "/fire-safety/fire-alarm-installation-testing"
+          },
+          {
+            "title": "Fire Risk Assessment",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A whole-building review that decides what detection you need."
+              }
+            ],
+            "href": "/fire-safety/fire-risk-assessment"
+          },
+          {
+            "title": "Gas Safety Checks",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "An annual check on gas appliances and flues."
+              }
+            ],
+            "href": "/gas-safety/gas-safety-checks"
+          }
+        ],
+        "id": "related-services"
+      }
+    ],
+    "quote": {
+      "title": "Request Smoke and Heat Alarm Installation",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, property type, number of floors and whether you need installation, testing or replacement. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us About Your Property",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  },
+  "fire-strategy-report": {
+    "title": "Fire Strategy Report London | Fire Strategy Plans",
+    "description": "Fire strategy report in London for new builds, conversions and refurbishments. Written plan for building control and design teams. Get a quote.",
+    "sections": [
+      {
+        "title": "What You Receive in a Fire Strategy Report",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You receive a written document, usually with marked-up plans, that records the fire safety design of the building. Fire strategy reports vary in length, from a few pages for a small conversion to a long document for a large building."
+          }
+        ],
+        "id": "what-you-receive",
+        "kind": "deliverables"
+      },
+      {
+        "title": "What the Report Contains",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "The building, its use and the people who will occupy it"
+              },
+              {
+                "kind": "text",
+                "text": "Means of escape, including routes, exits and travel distances"
+              },
+              {
+                "kind": "text",
+                "text": "Fire detection and alarm design"
+              },
+              {
+                "kind": "text",
+                "text": "Emergency lighting and signage"
+              },
+              {
+                "kind": "text",
+                "text": "Compartmentation and fire resistance of the structure"
+              },
+              {
+                "kind": "text",
+                "text": "Smoke control, where needed"
+              },
+              {
+                "kind": "text",
+                "text": "Access and facilities for the fire service"
+              },
+              {
+                "kind": "text",
+                "text": "Assumptions about how the building will be managed"
+              },
+              {
+                "kind": "text",
+                "text": "The author's name, qualifications and the date"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Uses the Report",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Building control uses it to check the design. Planning officers may ask for it. Architects and engineers use it to design too. Insurers and the fire service may ask to see it, and the building's responsible person uses it as a starting point for the fire risk assessment."
+          },
+          {
+            "kind": "subheading",
+            "text": "When It Needs Updating",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The strategy is a living document. Update it when the design changes during construction, when the use of the building changes, and again at handover so it matches the building as built."
+          }
+        ],
+        "id": "what-the-report-contains"
+      },
+      {
+        "title": "Who Needs a Fire Strategy Report for a Building Project?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "New Builds",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "New buildings need fire safety designed in from the start. A strategy at an early stage avoids costly changes later."
+          },
+          {
+            "kind": "subheading",
+            "text": "Conversions and Change of Use",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Turning offices into flats, or a house into an HMO, changes how people use the building and how they escape. A strategy shows how the new use will be made safe."
+          },
+          {
+            "kind": "subheading",
+            "text": "Major Refurbishments",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Building work can weaken fire protection, for example by removing walls or adding floors. A strategy covers what must be kept, added or upgraded."
+          }
+        ],
+        "id": "who-needs-a-fire-strategy-report-for-a-building-project"
+      },
+      {
+        "title": "Fire Strategy Report Requirements Under UK Building Regulations",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fire safety in new and altered buildings is controlled by the Building Regulations, mainly Approved Document B. A fire strategy plan for building regulations approval shows building control how the design meets those rules."
+          },
+          {
+            "kind": "text",
+            "text": "In London, many major developments must also include a fire statement with the planning application under London Plan Policy D12, and in some cases it must come from an independent, suitably qualified assessor. For higher-risk buildings, the Building Safety Regulator's gateway process adds further fire safety submissions. Requirements depend on the project, so check current guidance or take professional advice."
+          },
+          {
+            "kind": "subheading",
+            "text": "Is a Fire Strategy a Legal Requirement in the UK?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Not always by that name. The Building Regulations require fire safety to be designed into the building, and a fire strategy is the usual way to show that. Building control and planning often ask for one, and for some London developments and higher-risk buildings it is effectively required."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "What Does a Fire Strategy Cover?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The fire strategy plan sets out how the building protects people at each stage of a fire."
+          },
+          {
+            "kind": "subheading",
+            "text": "Means of Escape",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "How people leave, the routes and exits, travel distances, stair widths and how people who need help are assisted."
+          },
+          {
+            "kind": "subheading",
+            "text": "Fire Detection and Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The type of alarm system, where detectors go, and how people are warned."
+          },
+          {
+            "kind": "subheading",
+            "text": "Fire Spread and Compartmentation",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "How the structure, walls, floors and doors hold back fire and smoke, and how openings are protected."
+          },
+          {
+            "kind": "subheading",
+            "text": "Access for Fire Services",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "How fire engines reach the building, where firefighters enter, and what water supplies and equipment they need."
+          }
+        ],
+        "id": "what-does-a-fire-strategy-cover"
+      },
+      {
+        "title": "Which Type of Fire Strategy Do You Need?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Early Concept Strategy",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A short document at design stage, setting the main fire safety principles before drawings are fixed."
+          },
+          {
+            "kind": "subheading",
+            "text": "Full Strategy for Building Control",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A detailed report that shows how the design meets the Building Regulations, used to gain approval."
+          },
+          {
+            "kind": "subheading",
+            "text": "Fire Engineered Strategy",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Where the building cannot follow the standard guidance, engineers use calculations and modelling to show an equivalent level of safety."
+          },
+          {
+            "kind": "subheading",
+            "text": "Planning Fire Statement",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A shorter document for the planning application, where the project needs one. Ask your consultant whether yours does."
+          }
+        ],
+        "id": "which-type-of-fire-strategy-do-you-need"
+      },
+      {
+        "title": "Choosing a Fire Strategy Company in London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Many firms write fire strategies, from small consultancies to large engineering practices. A fire strategy company should be able to show relevant experience and stand behind its sign-off."
+          },
+          {
+            "kind": "subheading",
+            "text": "What to Look For",
+            "level": 3
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "A chartered fire engineer, or membership of the Institution of Fire Engineers"
+              },
+              {
+                "kind": "text",
+                "text": "Experience with your building type, and with building control and planning in London"
+              },
+              {
+                "kind": "text",
+                "text": "Professional indemnity insurance"
+              },
+              {
+                "kind": "text",
+                "text": "A sample report"
+              },
+              {
+                "kind": "text",
+                "text": "A clear scope, stages and number of revisions included"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "Fire Engineering Consultants Near Me",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Searching for fire engineering consultants near me? We cover all London boroughs and the City, and connect you with London fire consultants who work on projects in your area. Enter your postcode and we confirm availability."
+          },
+          {
+            "kind": "subheading",
+            "text": "Fire Strategy Consultant or Fire Risk Assessor?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A fire strategy is written at design stage, for a building that is being built or altered. A fire risk assessment is carried out on a building in use. They are different documents, and many projects need both. See our fire risk assessment service for existing buildings."
+          }
+        ],
+        "id": "choosing-a-fire-strategy-company-in-london"
+      },
+      {
+        "title": "How Does the Fire Strategy Process Work?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Request a Quote",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send the address, the stage of the project, the intended use and any drawings you have through the form."
+          },
+          {
+            "kind": "subheading",
+            "text": "We Confirm the Scope and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, the stages and the number of reviews, and confirm the price before work starts."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Review and Drafting",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The consultant reviews the drawings, visits the site where needed and drafts the strategy."
+          },
+          {
+            "kind": "subheading",
+            "text": "You Receive the Report",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The written strategy and marked-up plans follow. Your provider confirms timings when you book."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the consultant. The consultant writes and signs off the strategy. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-does-the-fire-strategy-process-work"
+      },
+      {
+        "title": "Submitting a Fire Strategy: Working With Building Control and Your Design Team",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Working With Building Control",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Submit the strategy with your application, and your consultant can answer building control's questions. Expect comments, and allow time for revisions."
+          },
+          {
+            "kind": "subheading",
+            "text": "Working With Your Design Team",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Share the strategy with the architect, services engineers and contractor, so the drawings and specifications match it. Changes during construction should go back to the consultant."
+          }
+        ],
+        "id": "submitting-a-fire-strategy-working-with-building-control-and-your-design-team"
+      },
+      {
+        "title": "When to Review a Fire Strategy: Design Changes, Handover and Building Use",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Review it whenever the design changes, the use of the building changes, building work alters escape routes or compartmentation, and at handover so it records the building as built. Keep the final version with the building's records, because the responsible person uses it as the starting point for the fire risk assessment."
+          }
+        ],
+        "id": "when-to-review-a-fire-strategy-design-changes-handover-and-building-use"
+      },
+      {
+        "title": "Common Fire Strategy Gaps: Escape Routes, Compartmentation and Late Starts",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "The strategy is started late, after drawings are fixed"
+              },
+              {
+                "kind": "text",
+                "text": "Escape routes or travel distances that do not meet the guidance"
+              },
+              {
+                "kind": "text",
+                "text": "Gaps in compartmentation where services pass through walls and floors"
+              },
+              {
+                "kind": "text",
+                "text": "Unclear access for fire engines"
+              },
+              {
+                "kind": "text",
+                "text": "Alarm design that does not match the strategy"
+              },
+              {
+                "kind": "text",
+                "text": "Changes during construction that were never recorded"
+              },
+              {
+                "kind": "text",
+                "text": "Management assumptions that the building's operator was never told about"
+              }
+            ]
+          }
+        ],
+        "id": "common-fire-strategy-gaps-escape-routes-compartmentation-and-late-starts"
+      },
+      {
+        "title": "Fire Strategy Report Cost: What Affects the Price",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Cost depends on the project, not on a standard rate. The main factors are the size of the building and the number of storeys, its use, the stage of the project, how complex the design is, whether a fire engineered approach is needed, the number of revisions, and whether a planning fire statement is included. Ask for the scope, the stages and the number of reviews in writing, and compare quotes by what they cover."
+          }
+        ],
+        "id": "fire-strategy-report-cost-what-affects-the-price"
+      },
+      {
+        "title": "Fire Strategy Report Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "What is a fire strategy report?",
+            "answer": {
+              "kind": "text",
+              "text": "A written document that explains how a building keeps people safe in a fire: how they escape, how fire is detected, how it is held back and how the fire service gets in. It is used by designers, building control and, later, the building's responsible person."
+            }
+          },
+          {
+            "question": "Do I need a fire strategy for a conversion?",
+            "answer": {
+              "kind": "text",
+              "text": "Usually, yes. A change of use alters how people escape and how fire spreads, and building control normally expects a strategy to show how the new use is made safe."
+            }
+          },
+          {
+            "question": "Is a fire strategy a legal requirement in the UK?",
+            "answer": {
+              "kind": "text",
+              "text": "Not always by that name, but the Building Regulations require fire safety to be designed in, and a fire strategy is the usual way to show it. For some London developments and higher-risk buildings it is effectively required."
+            }
+          },
+          {
+            "question": "Who writes a fire strategy?",
+            "answer": {
+              "kind": "text",
+              "text": "A fire engineer or fire safety consultant, ideally chartered or a member of the Institution of Fire Engineers, with experience of your type of building."
+            }
+          },
+          {
+            "question": "How much does a fire strategy report cost?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the size and complexity of the building, the stage of the project and the number of revisions. We confirm the price before work starts."
+            }
+          },
+          {
+            "question": "How long does it take?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the size of the project and how complete the drawings are. Your provider gives timings when you book."
+            }
+          },
+          {
+            "question": "Is a fire strategy the same as a fire risk assessment?",
+            "answer": {
+              "kind": "text",
+              "text": "No. A fire strategy is written at the design stage for a building being built or altered. A fire risk assessment is carried out on a building in use, under the Fire Safety Order."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Related Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Fire Risk Assessment",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A review of a building in use, once it is occupied."
+              }
+            ],
+            "href": "/fire-safety/fire-risk-assessment"
+          },
+          {
+            "title": "Fire Alarm Installation and Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Installation, testing and records for your alarm system."
+              }
+            ],
+            "href": "/fire-safety/fire-alarm-installation-testing"
+          },
+          {
+            "title": "Emergency Lighting Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Testing and certification of escape route lighting."
+              }
+            ],
+            "href": "/fire-safety/emergency-lighting"
+          },
+          {
+            "title": "Fire Door Inspection",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A door-by-door report on condition and defects."
+              }
+            ],
+            "href": "/fire-safety/fire-door-inspection"
+          }
+        ],
+        "id": "related-services"
+      }
+    ],
+    "quote": {
+      "title": "Request a Fire Strategy Report",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us the address, the stage of your project and the intended use. We confirm scope and price before work starts. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us About Your Project",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  }
+}

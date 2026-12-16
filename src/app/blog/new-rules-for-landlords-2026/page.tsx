@@ -144,7 +144,7 @@ export default function LandlordRulesArticle() {
             </section>
 
             <aside className={styles.midCallout} aria-labelledby="article-credits">
-              <h2 id="article-credits">Author and reviewer</h2>
+              <h2 id="article-credits">Article update</h2>
               <p>{articleByline}</p>
             </aside>
           </article>

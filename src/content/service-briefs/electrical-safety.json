@@ -1,0 +1,2455 @@
+{
+  "hub": {
+    "title": "Electrical Safety Inspection London | EICR and PAT Testing",
+    "description": "Electrical safety inspection in London for homes, landlords and businesses. EICR, PAT testing, consumer units. Price confirmed before any visit.",
+    "sections": [
+      {
+        "title": "What Worries Property Owners About Electrical Safety?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Most owners are not electricians, so the same questions come up:"
+          },
+          {
+            "kind": "text",
+            "text": "Is the wiring in my property safe, and how would I know?"
+          },
+          {
+            "kind": "text",
+            "text": "Which electrical check do I need, and which document proves it?"
+          },
+          {
+            "kind": "text",
+            "text": "Do I have a legal duty to have an electrical inspection?"
+          },
+          {
+            "kind": "text",
+            "text": "What happens if the report finds faults?"
+          },
+          {
+            "kind": "text",
+            "text": "How much will an electrical inspection cost?"
+          },
+          {
+            "kind": "text",
+            "text": "The sections below answer each one and link to the service that covers it."
+          }
+        ],
+        "id": "what-worries-property-owners-about-electrical-safety"
+      },
+      {
+        "title": "Electrical Safety Inspections and Upgrades",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Our electrical safety inspection services cover four things. Choose the one that matches your property."
+          }
+        ],
+        "kind": "services",
+        "id": "category-services",
+        "cards": [
+          {
+            "title": "Residential EICR",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "An Electrical Installation Condition Report for houses, flats and rented homes, showing whether the fixed wiring is safe.",
+                "action": {
+                  "label": "Explore residential EICR",
+                  "href": "/electrical-safety/residential-eicr"
+                }
+              }
+            ],
+            "tag": "Report",
+            "href": "/electrical-safety/residential-eicr"
+          },
+          {
+            "title": "Commercial EICR",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Fixed electrical testing for offices, shops, restaurants and other business premises.",
+                "action": {
+                  "label": "Explore commercial EICR",
+                  "href": "/electrical-safety/commercial-eicr"
+                }
+              }
+            ],
+            "tag": "Report",
+            "href": "/electrical-safety/commercial-eicr"
+          },
+          {
+            "title": "PAT Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Inspection and testing of portable electrical appliances, with a certificate and an appliance register.",
+                "action": {
+                  "label": "Explore PAT testing",
+                  "href": "/electrical-safety/pat-testing"
+                }
+              }
+            ],
+            "tag": "Certificate",
+            "href": "/electrical-safety/pat-testing"
+          },
+          {
+            "title": "Consumer Unit Replacement",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A new consumer unit, fitted and tested, with an installation certificate once the work is done.",
+                "action": {
+                  "label": "Explore consumer unit replacement",
+                  "href": "/electrical-safety/consumer-unit-replacement"
+                }
+              }
+            ],
+            "href": "/electrical-safety/consumer-unit-replacement"
+          }
+        ]
+      },
+      {
+        "title": "Which Electrical Service Does Your Property Need?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "An electrical safety check can mean different things. Use this to find the right one."
+          },
+          {
+            "kind": "table",
+            "headings": [
+              "If this sounds like you...",
+              "You usually need..."
+            ],
+            "rows": [
+              [
+                "I rent out a house or flat",
+                "Residential EICR"
+              ],
+              [
+                "I am buying or selling and want to know the state of the wiring",
+                "Residential EICR"
+              ],
+              [
+                "I run an office, shop or restaurant",
+                "Commercial EICR"
+              ],
+              [
+                "My business uses portable equipment, such as kettles, tools and computers",
+                "PAT testing"
+              ],
+              [
+                "My fuse box is old, or a report says it needs replacing",
+                "Consumer unit replacement"
+              ],
+              [
+                "I want a general electric safety check on a home",
+                "Residential EICR"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "If you are not sure, tell us about the property and we will help you choose."
+          }
+        ],
+        "kind": "chooser",
+        "id": "choose-a-service"
+      },
+      {
+        "title": "What Does Electrical Safety Look Like for Different Properties?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "A Rented Home",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A landlord needs the installation inspected and tested at least every five years. In practice, the electrical safety certificate landlords ask for is an EICR. Any faults it finds must be fixed. See the residential EICR page for the details."
+          },
+          {
+            "kind": "subheading",
+            "text": "An Office or Shop",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The employer must keep the electrical system safe. A commercial EICR tests the fixed wiring and distribution boards, and PAT testing covers appliances plugged into them."
+          },
+          {
+            "kind": "subheading",
+            "text": "A Workplace With Portable Equipment",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Portable appliances, leads and extension cables wear out and get damaged. PAT testing checks them, and records which ones passed and which need replacing."
+          }
+        ],
+        "id": "what-does-electrical-safety-look-like-for-different-properties"
+      },
+      {
+        "title": "How Often Do Electrical Checks Need to Happen?",
+        "blocks": [
+          {
+            "kind": "table",
+            "headings": [
+              "Check",
+              "Typical interval"
+            ],
+            "rows": [
+              [
+                "Residential EICR (rented homes)",
+                "At least every five years, or sooner if the report says so"
+              ],
+              [
+                "Commercial EICR",
+                "Set by the type of premises, commonly between one and five years"
+              ],
+              [
+                "PAT testing",
+                "Based on risk: the kind of equipment and how it is used"
+              ],
+              [
+                "Consumer unit",
+                "Replaced when it is unsafe, out of date or a report recommends it"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "An electricity safety inspection is also sensible before you buy or sell a property, after major building work and after a flood or fire. Some intervals are legal duties and some are recommendations, and the exact rule depends on the property."
+          }
+        ],
+        "id": "how-often-do-electrical-checks-need-to-happen"
+      },
+      {
+        "title": "What Does the Law Say About Electrical Safety?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Rules for Private Landlords",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "In England, the Electrical Safety Standards in the Private Rented Sector Regulations 2020 require landlords to have the electrical installation inspected and tested by a qualified person at least every five years. Landlords must give tenants a copy of the report, give it to the council on request, and complete any required remedial work within the time set. Check current government guidance for the details."
+          },
+          {
+            "kind": "subheading",
+            "text": "Duties for Employers and Businesses",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The Electricity at Work Regulations 1989 require employers to keep electrical systems in a safe condition. Regular inspection and testing against the wiring standard BS 7671 is the usual way to show that. PAT testing is not a legal requirement in itself, but it is a common way to show portable equipment is maintained."
+          }
+        ],
+        "id": "what-does-the-law-say-about-electrical-safety"
+      },
+      {
+        "title": "What Electrical Problems Are Commonly Found?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Old consumer units with no modern protection"
+              },
+              {
+                "kind": "text",
+                "text": "Missing or faulty RCD protection"
+              },
+              {
+                "kind": "text",
+                "text": "Damaged or overloaded sockets and extension leads"
+              },
+              {
+                "kind": "text",
+                "text": "Poor earthing and bonding"
+              },
+              {
+                "kind": "text",
+                "text": "Cables and joints that are not properly enclosed"
+              },
+              {
+                "kind": "text",
+                "text": "Overloaded circuits"
+              },
+              {
+                "kind": "text",
+                "text": "DIY work that was never inspected"
+              }
+            ]
+          }
+        ],
+        "id": "what-electrical-problems-are-commonly-found"
+      },
+      {
+        "title": "What Affects the Cost of Electrical Testing?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The cost of an electrical inspection depends on the property, not on a standard rate. The main factors are the size of the property and the number of circuits, the number of bedrooms for homes, the type of premises, access, how much of the installation needs testing, and how soon you need it. PAT testing is usually priced by the number of items. Compare quotes by what they include, and check whether the report is included. Repair work found by the inspection is separate."
+          }
+        ],
+        "id": "what-affects-the-cost-of-electrical-testing"
+      },
+      {
+        "title": "How to Arrange an EICR, PAT Test or Consumer Unit Upgrade",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "1. Tell Us About Your Property",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, property type and the checks you think you need."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. We Confirm the Service and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. The Work Is Carried Out",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The electrician inspects, tests or installs, and you receive the report or certificate afterwards."
+          },
+          {
+            "kind": "subheading",
+            "text": "Choosing an Electrical Safety Company",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Electrical safety companies should be registered with a recognised scheme such as NICEIC or NAPIT, carry insurance, and use inspectors qualified in periodic inspection and testing. Ask for a sample report and what happens if faults are found."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the electrician. The electrician carries out the work and issues the report or certificate. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-electrical-enquiries-work"
+      },
+      {
+        "title": "Electrical Safety Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "How much does an electrical safety check or inspection cost in the UK?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the size of the property, the number of circuits and the type of premises. A small flat costs less than a large house or a commercial building. Quotes should say whether the report is included. We confirm the price before any visit."
+            }
+          },
+          {
+            "question": "Does an EICR check every socket?",
+            "answer": {
+              "kind": "text",
+              "text": "Usually not. The inspector tests every circuit at the consumer unit and a sample of sockets, switches and lights, and tests more if faults appear."
+            }
+          },
+          {
+            "question": "What are the main electrical safety rules?",
+            "answer": {
+              "kind": "text",
+              "text": "Do not overload sockets or extension leads. Check cables for damage. Keep electrics away from water. Make sure circuits have RCD protection. Never attempt wiring work beyond your competence. Have the installation inspected regularly."
+            }
+          },
+          {
+            "question": "Which electrical safety certificate do I need?",
+            "answer": {
+              "kind": "text",
+              "text": "Landlords usually need an EICR, often called an electrical safety certificate. Homes being sold may use one too. Businesses use an EICR for the fixed wiring and PAT testing for appliances. After new work, such as a consumer unit replacement, you receive an installation certificate."
+            }
+          },
+          {
+            "question": "Is an EICR a legal requirement for landlords?",
+            "answer": {
+              "kind": "text",
+              "text": "Yes, in England. Private landlords must have the electrical installation inspected and tested at least every five years and act on any faults found."
+            }
+          },
+          {
+            "question": "What is the difference between an EICR and PAT testing?",
+            "answer": {
+              "kind": "text",
+              "text": "An EICR tests the fixed wiring of the building. PAT testing checks portable appliances plugged into it. Many businesses need both."
+            }
+          },
+          {
+            "question": "What happens if my EICR is unsatisfactory?",
+            "answer": {
+              "kind": "text",
+              "text": "The report lists the faults by seriousness. Dangerous ones need urgent repair. Landlords must complete required remedial work within the time set and keep the evidence."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Other Property Safety Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Fire Safety",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Risk assessments, fire doors, alarms, extinguishers and emergency lighting."
+              }
+            ],
+            "href": "/fire-safety"
+          },
+          {
+            "title": "Gas Safety",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Gas safety checks and carbon monoxide alarms."
+              }
+            ],
+            "href": "/gas-safety"
+          },
+          {
+            "title": "Property Surveys",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Asbestos surveys and property safety management."
+              }
+            ],
+            "href": "/property-surveys"
+          }
+        ],
+        "id": "other-property-safety-services"
+      }
+    ],
+    "quote": {
+      "title": "Request an Electrical Safety Quote",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, property type and the checks you need. We confirm scope and price before any electrical safety inspection is arranged. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us What Your Property Needs",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  },
+  "residential-eicr": {
+    "title": "EICR Certificate London | Landlord Electrical Safety Report",
+    "description": "EICR certificate in London for landlords and homeowners. Condition report for flats, houses and HMOs. Price confirmed before any visit.",
+    "sections": [
+      {
+        "title": "What You Receive After a Residential EICR",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "After the inspection you receive a written report you can show to tenants, councils, lenders or buyers."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Electrical Installation Condition Report",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "An EICR is technically a report, not a certificate. Most people still call it an EICR certificate, an electrical safety certificate or an electric safety certificate. They all mean the same document. An electrical safety certificate London landlords hold is the EICR for that property."
+          },
+          {
+            "kind": "subheading",
+            "text": "What the Report Records",
+            "level": 3
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "The property, the date and the person who carried out the inspection"
+              },
+              {
+                "kind": "text",
+                "text": "The extent of the installation that was inspected and tested"
+              },
+              {
+                "kind": "text",
+                "text": "Test results for the consumer unit and each circuit"
+              },
+              {
+                "kind": "text",
+                "text": "Observations, each with a code for how serious it is"
+              },
+              {
+                "kind": "text",
+                "text": "An overall result, satisfactory or unsatisfactory"
+              },
+              {
+                "kind": "text",
+                "text": "The date the next inspection is due"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "What the Report Is Used For",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A landlord gives it to tenants and, if asked, to the council. Letting agents ask for it before a tenancy starts. Buyers and mortgage lenders sometimes ask for it. You may also hear it called an electrical test certificate, which is the same report."
+          },
+          {
+            "kind": "subheading",
+            "text": "How Long It Stays Valid",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "For a rented home, the report is normally valid for up to five years, or for a shorter period if the electrician recommends one. The date of the next inspection is written on the report."
+          }
+        ],
+        "id": "what-you-receive",
+        "kind": "deliverables"
+      },
+      {
+        "title": "Who Needs a Residential EICR?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Private landlords of houses, flats and rooms"
+              },
+              {
+                "kind": "text",
+                "text": "Letting agents, who ask for it before a tenancy starts"
+              },
+              {
+                "kind": "text",
+                "text": "Owners of HMOs and shared houses"
+              },
+              {
+                "kind": "text",
+                "text": "Homeowners who are buying or selling, or who have not had the wiring checked for many years"
+              },
+              {
+                "kind": "text",
+                "text": "Anyone who has had building work or a new consumer unit and wants the wiring checked"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Electric certificates for landlords are not optional in England. A landlord who lets a home must hold a valid report for it."
+          }
+        ],
+        "id": "who-needs-a-residential-eicr"
+      },
+      {
+        "title": "Electrical Safety Law for Landlords and Homeowners in England",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Rules for Private Landlords",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "In England, the Electrical Safety Standards in the Private Rented Sector Regulations 2020 require landlords to have the electrical installation inspected and tested by a qualified person at least every five years. A landlord electrical safety certificate London councils can ask for must be in date."
+          },
+          {
+            "kind": "text",
+            "text": "The landlord must give tenants a copy of the report, give a copy to the council if asked, and complete any remedial work the report requires within the time it sets, usually 28 days. A landlord electrical safety certificate is not a one-off. It must be renewed. Check current government guidance for the details."
+          },
+          {
+            "kind": "subheading",
+            "text": "Rules for Homeowners",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "There is no legal duty on an owner who lives in their own home. An inspection is still sensible when you buy or sell, after major building work, and about every ten years."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "What an EICR Inspection Covers: Tests, Checks and Fault Codes",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "EICR testing London electricians carry out the wiring standard BS 7671. An EICR check is both a visual inspection and a set of electrical tests."
+          },
+          {
+            "kind": "subheading",
+            "text": "What an EICR Test Covers on Site",
+            "level": 3
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "The consumer unit, including protective devices and RCDs"
+              },
+              {
+                "kind": "text",
+                "text": "Earthing and bonding"
+              },
+              {
+                "kind": "text",
+                "text": "The condition of the wiring, as far as it can be seen"
+              },
+              {
+                "kind": "text",
+                "text": "A sample of sockets, switches and lights"
+              },
+              {
+                "kind": "text",
+                "text": "Insulation, continuity and earth fault loop tests on each circuit"
+              },
+              {
+                "kind": "text",
+                "text": "Signs of damage, overheating, or unsafe DIY work"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "The electrician does not test every socket. The sample is increased if problems appear. An EICR test needs the power turned off to each circuit for short periods."
+          },
+          {
+            "kind": "subheading",
+            "text": "EICR Fault Codes: C1, C2, C3 and FI",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Each observation has a code. C1 means danger is present and needs immediate action. C2 means potentially dangerous. C3 means an improvement is recommended. FI means further investigation is needed. A report with any C1, C2 or FI is unsatisfactory."
+          }
+        ],
+        "id": "what-an-eicr-inspection-covers-tests-checks-and-fault-codes"
+      },
+      {
+        "title": "EICR Inspections for Flats, Houses and HMOs",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "An EICR inspection varies with the property."
+          },
+          {
+            "kind": "subheading",
+            "text": "How an EICR Differs for a Flat, a House and an HMO:",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Domestic electrical testing in a flat is quicker, with fewer circuits. Access to the consumer unit and every room is needed."
+          },
+          {
+            "kind": "subheading",
+            "text": "Which EICR Do You Need? Flat, House or HMO:",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A home electrical inspection in a larger house takes longer, because there are more circuits, bedrooms and outbuildings or garages to cover."
+          },
+          {
+            "kind": "subheading",
+            "text": "Residential EICR Inspections by Property Type:",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Houses let to several households have more circuits, shared areas and often extra fire safety duties. The inspection covers every room and the communal areas."
+          }
+        ],
+        "id": "eicr-inspections-for-flats-houses-and-hmos"
+      },
+      {
+        "title": "How Does a Residential EICR Work?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Request a Quote",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, property type, number of bedrooms and any previous report through the form."
+          },
+          {
+            "kind": "subheading",
+            "text": "We Confirm Details and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Inspection Visit",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The electrician inspects and tests the installation. Expect the power to be off to parts of the property for short periods. Allow several hours for an average home. Access to every room and the consumer unit is needed."
+          },
+          {
+            "kind": "subheading",
+            "text": "You Receive the Report",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The written report follows the visit. Your provider confirms timings when you book."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the electrician. The electrician carries out the inspection and issues the report. Ask whether they are qualified in periodic inspection and testing, and registered with a recognised scheme such as NICEIC or NAPIT. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-does-a-residential-eicr-work"
+      },
+      {
+        "title": "What to Do After an EICR: Satisfactory and Unsatisfactory Reports",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "If the Report Is Satisfactory",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Keep the report, give a copy to the tenant and note the date of the next inspection."
+          },
+          {
+            "kind": "subheading",
+            "text": "If the Report Is Unsatisfactory",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The report lists what must be put right. Dangerous items need urgent repair. A landlord must complete the required remedial work within the time set, then get written confirmation that it is done and send it to the tenant and, if asked, the council."
+          },
+          {
+            "kind": "subheading",
+            "text": "Remedial Work and Consumer Units",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Repairs range from a loose connection to a new consumer unit. If your report points to an old or unsafe fuse box, see our consumer unit replacement service."
+          }
+        ],
+        "id": "what-to-do-after-an-eicr-satisfactory-and-unsatisfactory-reports"
+      },
+      {
+        "title": "How Often Do You Need an EICR? (Landlords and Homeowners)",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "At least every five years for a rented home, or sooner if the previous report says so, and at the start of a new tenancy if the report is out of date. For an owner-occupied home, about every ten years is the usual guide, and again when you buy or sell, after major work or after damage such as a flood."
+          }
+        ],
+        "id": "how-often-do-you-need-an-eicr-landlords-and-homeowners"
+      },
+      {
+        "title": "EICR Certificate Cost: What Affects the Price in London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The cost of an EICR certificate depends on the property, not on a standard rate. An EICR certificate London landlords order for a small flat costs far less than one for a large house or an HMO. The main factors are the size of the property, the number of bedrooms and circuits, the type of consumer unit, access, and whether a second visit is needed for repairs. Compare quotes by what they include, and ask whether the report is included in the EICR cost. Your price is confirmed before any visit."
+          },
+          {
+            "kind": "subheading",
+            "text": "Landlord Electrical Safety Certificate Cost",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The landlord's electrical safety certificate cost in London usually runs from £120 to £200 for a flat, £200 to £300 for a three-bed house, and £250 to £400 or more for a large house or HMO. Prices include VAT where stated, and the number of circuits is the biggest factor. Landlords with several properties can often arrange them together, which may bring the price per property down. Repairs found by the inspection are separate and quoted on their own."
+          }
+        ],
+        "id": "eicr-certificate-cost-what-affects-the-price-in-london"
+      },
+      {
+        "title": "Common EICR Faults and Observation Codes (C1, C2, C3)",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "An EICR records each fault as an observation, coded by how serious it is. These are the issues electricians find most often:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Old consumer units with no RCD protection"
+              },
+              {
+                "kind": "text",
+                "text": "Missing or poor earthing and bonding"
+              },
+              {
+                "kind": "text",
+                "text": "Damaged or overloaded sockets and extension leads"
+              },
+              {
+                "kind": "text",
+                "text": "Loose connections and signs of overheating"
+              },
+              {
+                "kind": "text",
+                "text": "Poor DIY work"
+              },
+              {
+                "kind": "text",
+                "text": "Cables not properly enclosed"
+              },
+              {
+                "kind": "text",
+                "text": "No labelling on the consumer unit"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "What the EICR Codes Mean",
+            "level": 3
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "C1: danger is present, and immediate action is needed."
+              },
+              {
+                "kind": "text",
+                "text": "C2: potentially dangerous, and urgent action is needed."
+              },
+              {
+                "kind": "text",
+                "text": "C3: an improvement is recommended, but it is not a fault."
+              },
+              {
+                "kind": "text",
+                "text": "FI: further investigation is needed."
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "A report with a C1, C2 or FI is classed as unsatisfactory, so a landlord must have the work done. A C3 alone does not fail the report."
+          },
+          {
+            "kind": "text",
+            "text": "Most of these can be put right once the report names them. Your electrician can quote the repairs separately."
+          }
+        ],
+        "id": "common-eicr-faults-and-observation-codes-c1-c2-c3"
+      },
+      {
+        "title": "EICR Certificate Near Me? Coverage Across London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Searching for an EICR certificate near me? We arrange EICR certificate London visits across all 32 boroughs and the City, including an electrical safety certificate in east London, from Hackney and Newham to Croydon and Richmond. Enter your postcode and we confirm availability."
+          },
+          {
+            "kind": "action",
+            "text": "Check my postcode",
+            "href": "#request"
+          }
+        ],
+        "id": "eicr-certificate-near-me-coverage-across-london"
+      },
+      {
+        "title": "Residential EICR Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "Does an EICR check every socket?",
+            "answer": {
+              "kind": "text",
+              "text": "Usually not. The electrician tests every circuit at the consumer unit and a sample of sockets, switches and lights, and tests more if faults appear."
+            }
+          },
+          {
+            "question": "What is an EICR test?",
+            "answer": {
+              "kind": "text",
+              "text": "An inspection and set of electrical tests on a property's fixed wiring, which produces a report showing whether it is safe to use."
+            }
+          },
+          {
+            "question": "Do I get an electrical safety certificate after an EICR?",
+            "answer": {
+              "kind": "text",
+              "text": "You receive an Electrical Installation Condition Report. People often call it an electrical safety certificate or an EICR certificate. It is the same document."
+            }
+          },
+          {
+            "question": "How much does an EICR certificate cost in London?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the size of the property, the number of circuits and the consumer unit. A flat costs less than a large house or an HMO. EICR certificate London quotes should say whether the report is included. We confirm the price before any visit."
+            }
+          },
+          {
+            "question": "Is an EICR a legal requirement for landlords?",
+            "answer": {
+              "kind": "text",
+              "text": "Yes, in England. Private landlords must have the electrical installation inspected and tested at least every five years, and give the report to tenants."
+            }
+          },
+          {
+            "question": "How long does an EICR certificate last?",
+            "answer": {
+              "kind": "text",
+              "text": "For a rented home, up to five years, or a shorter period if the electrician recommends one. The next inspection date is on the report."
+            }
+          },
+          {
+            "question": "What happens if my EICR is unsatisfactory?",
+            "answer": {
+              "kind": "text",
+              "text": "The report lists the faults by seriousness. Dangerous ones need urgent repair. Landlords must complete required remedial work within the time set and keep written proof that it is done."
+            }
+          },
+          {
+            "question": "Who can carry out an EICR?",
+            "answer": {
+              "kind": "text",
+              "text": "A qualified electrician with training in periodic inspection and testing, ideally registered with a recognised scheme such as NICEIC or NAPIT. Ask for their qualification and insurance before you book."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Other Related Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Commercial EICR",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Fixed electrical testing for offices, shops and other business premises."
+              }
+            ],
+            "href": "/electrical-safety/commercial-eicr"
+          },
+          {
+            "title": "PAT Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Inspection and testing of portable electrical appliances."
+              }
+            ],
+            "href": "/electrical-safety/pat-testing"
+          },
+          {
+            "title": "Consumer Unit Replacement",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A new consumer unit, fitted and tested."
+              }
+            ],
+            "href": "/electrical-safety/consumer-unit-replacement"
+          },
+          {
+            "title": "Gas Safety Checks",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "An annual check on gas appliances and flues."
+              }
+            ],
+            "href": "/gas-safety/gas-safety-checks"
+          }
+        ],
+        "id": "other-related-services"
+      }
+    ],
+    "quote": {
+      "title": "Request a Residential EICR",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, property type and number of bedrooms. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us About Your Property",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  },
+  "commercial-eicr": {
+    "title": "Commercial EICR London | Electrical Testing for Businesses",
+    "description": "Commercial EICR in London for offices, shops and businesses. Electrical testing and report, with out-of-hours visits. Price confirmed before any visit.",
+    "sections": [
+      {
+        "title": "What You Receive After a Commercial EICR",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "After the inspection you receive a written report that you can show to insurers, landlords, lenders and licensing authorities."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Commercial EICR Certificate or Report",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "An EICR is technically a report, not a certificate, although many businesses ask for a commercial EICR certificate. Both words mean the same document. Fixed wire testing is another name for the same inspection."
+          },
+          {
+            "kind": "subheading",
+            "text": "What the Report Records",
+            "level": 3
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "The premises, the date and the person who carried out the inspection"
+              },
+              {
+                "kind": "text",
+                "text": "The extent of the installation that was tested, and any limitations"
+              },
+              {
+                "kind": "text",
+                "text": "Test results for each distribution board and circuit"
+              },
+              {
+                "kind": "text",
+                "text": "Observations, each with a code for how serious it is"
+              },
+              {
+                "kind": "text",
+                "text": "An overall result, satisfactory or unsatisfactory"
+              },
+              {
+                "kind": "text",
+                "text": "The date the next inspection is due"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "What the Report Is Used For",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Insurers ask for it when cover renews. Landlords and managing agents ask for it from tenants, and tenants ask for it from landlords. Lenders and buyers ask for it during a sale. Licensing authorities and fire risk assessors may also ask to see it."
+          }
+        ],
+        "id": "what-you-receive",
+        "kind": "deliverables"
+      },
+      {
+        "title": "Who Needs a Commercial EICR?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Any business that occupies or manages premises with a fixed electrical installation. That covers an EICR for a commercial property of almost any kind."
+          },
+          {
+            "kind": "subheading",
+            "text": "Offices and Retail",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Offices, shops and showrooms have many circuits for lighting, power and IT. The report shows the condition of the wiring behind the walls and in the distribution boards."
+          },
+          {
+            "kind": "subheading",
+            "text": "Hospitality and Kitchens",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Restaurants, pubs and cafes have heavy loads, wet areas and high-use sockets, so wear and faults show up quickly."
+          },
+          {
+            "kind": "subheading",
+            "text": "Industrial Units",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Workshops, warehouses and factories have more demanding installations, with machinery, three-phase supplies and long cable runs."
+          }
+        ],
+        "id": "who-needs-a-commercial-eicr"
+      },
+      {
+        "title": "Commercial EICR Law: Electricity at Work Regulations and BS 7671",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "The Electricity at Work Regulations",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The Electricity at Work Regulations 1989 require employers and others in control of premises to keep electrical systems in a safe condition. There is no fixed legal interval for a commercial EICR, but regular inspection and testing is the standard way to show you are meeting the duty. The Health and Safety Executive explains the duties in its guidance on the Regulations (HSR25) and its electrical safety at work pages."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Wiring Regulations",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Electrical testing for commercial installations follows BS 7671, the wiring standard published by the IET, with industry guidance setting suggested intervals. HSE guidance notes that BS 7671 is widely recognised, and that following it is likely to meet the relevant parts of the Electricity at Work Regulations. Insurers and licensing authorities often name BS 7671 in their conditions."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "Who Is Responsible for a Commercial EICR?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The duty to keep the electrical system safe sits with whoever controls it: the employer or business occupier for their own premises, and the landlord for shared parts and the supply. Who is responsible for an EICR on a commercial property often depends on the lease, so check it."
+          },
+          {
+            "kind": "subheading",
+            "text": "Landlord or Tenant: Who Arranges the EICR?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Many commercial leases make the tenant responsible for the installation inside their unit and the landlord responsible for shared areas. Some leases say who must arrange and pay for the EICR. If the lease is silent, the person in control of the installation is usually responsible."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Pays for a Commercial EICR?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Who pays for an EICR on a commercial property is decided by the lease. Tenants commonly pay for their own unit, and landlords commonly pay for shared areas. Check your lease or take professional advice."
+          }
+        ],
+        "id": "who-is-responsible-for-a-commercial-eicr"
+      },
+      {
+        "title": "What a Commercial EICR Inspection Covers",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Commercial EICR testing follows the same method as a home inspection, on a larger scale."
+          },
+          {
+            "kind": "subheading",
+            "text": "What Is Checked on Site",
+            "level": 3
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Distribution boards, including protective devices and RCDs"
+              },
+              {
+                "kind": "text",
+                "text": "Earthing and bonding"
+              },
+              {
+                "kind": "text",
+                "text": "The condition of wiring, containment and accessories, as far as they can be seen"
+              },
+              {
+                "kind": "text",
+                "text": "A sample of sockets, switches and lights"
+              },
+              {
+                "kind": "text",
+                "text": "Insulation, continuity and earth fault loop tests on each circuit"
+              },
+              {
+                "kind": "text",
+                "text": "Signs of damage, overheating, overloading or unsafe additions"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "The extent and sampling are agreed before the visit and recorded on the report."
+          },
+          {
+            "kind": "subheading",
+            "text": "EICR Fault Codes: C1, C2, C3 and FI",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "C1 means danger is present and needs immediate action. C2 means potentially dangerous. C3 means an improvement is recommended. FI means further investigation is needed. A report with any C1, C2 or FI is unsatisfactory."
+          }
+        ],
+        "id": "what-a-commercial-eicr-inspection-covers"
+      },
+      {
+        "title": "How Do We Work Around Your Business?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Testing needs circuits switched off for short periods. Good planning keeps disruption low."
+          },
+          {
+            "kind": "subheading",
+            "text": "Out-of-Hours Testing",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Ask about evenings, weekends and early mornings, so testing happens when the premises are closed."
+          },
+          {
+            "kind": "subheading",
+            "text": "Planned Power Isolations",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The electrician agrees which circuits go off, when and for how long, and plans around servers, tills, refrigeration and safety systems such as the fire alarm and emergency lighting."
+          }
+        ],
+        "id": "how-do-we-work-around-your-business"
+      },
+      {
+        "title": "How Does a Commercial EICR Work?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Request a Quote",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, the type of premises, the floor area and the number of distribution boards if you know it, plus any previous report."
+          },
+          {
+            "kind": "subheading",
+            "text": "We Confirm Details and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Inspection Visit",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The electrician inspects and tests the installation, with power isolations planned with you. Access to every distribution board and area is needed."
+          },
+          {
+            "kind": "subheading",
+            "text": "You Receive the Report",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The written report follows the visit. Your provider confirms timings when you book."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the electrician. The electrician carries out the inspection and issues the report. Ask whether they are qualified in periodic inspection and testing, registered with a recognised scheme such as NICEIC or NAPIT, and experienced in commercial premises. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-does-a-commercial-eicr-work"
+      },
+      {
+        "title": "What to Do After a Commercial EICR: Satisfactory and Unsatisfactory Reports",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Satisfactory Report: What to Keep and Share",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Keep the report, share a copy with your insurer or landlord if asked, and diarise the next inspection date."
+          },
+          {
+            "kind": "subheading",
+            "text": "If the Report Is Unsatisfactory",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The report lists what must be put right. Dangerous items need urgent attention. Keep a record of each repair and ask for written confirmation when the work is complete."
+          },
+          {
+            "kind": "subheading",
+            "text": "Unsatisfactory Report: Urgent Items and Records",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Repairs range from a loose connection to a new distribution board. Keep quotes for remedial work separate from the inspection quote, so you can compare them."
+          }
+        ],
+        "id": "what-to-do-after-a-commercial-eicr-satisfactory-and-unsatisfactory-reports"
+      },
+      {
+        "title": "How Often Do Commercial Premises Need an EICR?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The law sets no fixed interval, so intervals come from industry guidance and from your insurer or lease. As a general guide, offices and shops are commonly inspected about every five years, and industrial premises more often, about every three. Some premises, such as swimming pools, are inspected annually. Inspect again after major alterations, a change of use or damage, and sooner if the last report recommended it."
+          }
+        ],
+        "id": "how-often-do-commercial-premises-need-an-eicr"
+      },
+      {
+        "title": "Commercial EICR Cost: What Affects the Price in London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Commercial EICR cost depends on the premises, not on a standard rate. A commercial EICR London office needed for one floor costs far less than one for a large warehouse. The main factors are the floor area, the number of distribution boards and circuits, the type of premises, access, the hours you need testing done, and any previous reports. Compare quotes by what they include, and ask whether the report and any re-visit are included. Repairs found by the inspection are separate."
+          },
+          {
+            "kind": "subheading",
+            "text": "Commercial EICR Price per Circuit",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Many providers price commercial EICRs per circuit or per distribution board, with a minimum charge. Ask for the rate, the minimum and what the extent of the testing will be."
+          }
+        ],
+        "id": "commercial-eicr-cost-what-affects-the-price-in-london"
+      },
+      {
+        "title": "What Is Commonly Found in Commercial EICRs?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Distribution boards with missing or faulty protection"
+              },
+              {
+                "kind": "text",
+                "text": "Poor earthing and bonding"
+              },
+              {
+                "kind": "text",
+                "text": "Damaged or overloaded sockets and extension leads"
+              },
+              {
+                "kind": "text",
+                "text": "Loose connections and signs of overheating"
+              },
+              {
+                "kind": "text",
+                "text": "Unlabelled circuits and incomplete records"
+              },
+              {
+                "kind": "text",
+                "text": "Unauthorised alterations by previous occupiers"
+              },
+              {
+                "kind": "text",
+                "text": "Cables not properly enclosed"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Most of these can be put right once the report names them."
+          }
+        ],
+        "id": "what-is-commonly-found-in-commercial-eicrs"
+      },
+      {
+        "title": "Commercial EICR Coverage Across London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We arrange commercial EICR services across all 32 London boroughs and the City, from the City and Canary Wharf to Croydon and Richmond. Looking for an EICR certificate in Ilford or anywhere else in London? Enter your postcode and we confirm availability."
+          },
+          {
+            "kind": "action",
+            "text": "Check my postcode",
+            "href": "#request"
+          }
+        ],
+        "id": "commercial-eicr-coverage-across-london"
+      },
+      {
+        "title": "Commercial EICR Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "How much does a commercial EICR cost?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the floor area, the number of distribution boards and circuits, and the type of premises. Many providers charge per circuit with a minimum. We confirm the price before any visit."
+            }
+          },
+          {
+            "question": "Do I need an EICR for a commercial property?",
+            "answer": {
+              "kind": "text",
+              "text": "Not by that name in law, but the Electricity at Work Regulations require the installation to be kept safe, and an EICR is the standard way to show it. Insurers, landlords, lenders and licensing authorities often ask for one."
+            }
+          },
+          {
+            "question": "Who pays for an EICR on a commercial property?",
+            "answer": {
+              "kind": "text",
+              "text": "The lease usually decides. Tenants commonly pay for their own unit and landlords for shared areas. Check your lease or take professional advice."
+            }
+          },
+          {
+            "question": "How often is a commercial EICR needed?",
+            "answer": {
+              "kind": "text",
+              "text": "There is no fixed legal interval. As a guide, offices and shops about every five years and industrial premises about every three, or as your insurer or lease requires."
+            }
+          },
+          {
+            "question": "Who is responsible for an EICR on a commercial property?",
+            "answer": {
+              "kind": "text",
+              "text": "Whoever controls the electrical installation: the occupier for their own premises, and the landlord for shared parts and the supply. The lease often sets this out."
+            }
+          },
+          {
+            "question": "Do I get a certificate after a commercial EICR?",
+            "answer": {
+              "kind": "text",
+              "text": "You receive an Electrical Installation Condition Report. Many businesses call it an EICR certificate. It is the same document."
+            }
+          },
+          {
+            "question": "Will the power need to be switched off?",
+            "answer": {
+              "kind": "text",
+              "text": "Yes, to each circuit for short periods during testing. The electrician plans the timing with you, and out-of-hours visits can keep disruption low."
+            }
+          },
+          {
+            "question": "What happens if the report is unsatisfactory?",
+            "answer": {
+              "kind": "text",
+              "text": "The report lists the faults by seriousness. Dangerous ones need urgent repair. Keep a record of each repair and ask for written confirmation when the work is done."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Related Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Residential EICR",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "An EICR for homes and rented properties."
+              }
+            ],
+            "href": "/electrical-safety/residential-eicr"
+          },
+          {
+            "title": "PAT Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Inspection and testing of portable electrical appliances."
+              }
+            ],
+            "href": "/electrical-safety/pat-testing"
+          },
+          {
+            "title": "Emergency Lighting Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Testing and certification of escape route lighting."
+              }
+            ],
+            "href": "/fire-safety/emergency-lighting"
+          },
+          {
+            "title": "Fire Risk Assessment",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A whole-building review of fire safety."
+              }
+            ],
+            "href": "/fire-safety/fire-risk-assessment"
+          }
+        ],
+        "id": "related-services"
+      }
+    ],
+    "quote": {
+      "title": "Request a Commercial EICR",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, the type of premises and its approximate size. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us About Your Premises",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  },
+  "pat-testing": {
+    "title": "PAT Testing London | Certificate and Appliance Register",
+    "description": "PAT testing in London for offices, shops, landlords and schools. Test certificate and appliance register. Price confirmed before any visit. Get a quote.",
+    "sections": [
+      {
+        "title": "What You Receive After PAT Testing",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Portable appliance testing UK-wide ends with the same set of documents: a certificate, a register and labels on the items."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Test Certificate or Report",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "You receive a portable appliance testing certificate, sometimes called a PAT test report. It confirms that the items were inspected and tested, the date, who tested them and when the next test is due."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Appliance Register",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A register lists every item tested: what it is, where it is, its result and any fault. It is the record that an insurer, inspector or landlord will ask to see."
+          },
+          {
+            "kind": "subheading",
+            "text": "Pass and Fail Labels",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Each item gets a label. A pass label shows the date and the next test date. A fail label tells people not to use the item."
+          }
+        ],
+        "id": "what-you-receive",
+        "kind": "deliverables"
+      },
+      {
+        "title": "Who Needs PAT Testing?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Offices, shops, restaurants and workshops"
+              },
+              {
+                "kind": "text",
+                "text": "Schools, nurseries, care homes and community buildings"
+              },
+              {
+                "kind": "text",
+                "text": "Landlords who provide appliances in rented homes"
+              },
+              {
+                "kind": "text",
+                "text": "Hotels, guest houses and holiday lets"
+              },
+              {
+                "kind": "text",
+                "text": "Any workplace with kettles, tools, computers or extension leads in use"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "Portable Appliance Testing in Rented Properties",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "If you let a property with appliances you supply, such as a kettle, toaster, washing machine or microwave, you must make sure they are safe. PAT testing is the usual way to show you have checked. HMO licences and some insurers also ask for it. Appliances that belong to the tenant are the tenant's responsibility."
+          }
+        ],
+        "id": "who-needs-pat-testing"
+      },
+      {
+        "title": "What Does the Law Say?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "The Electricity at Work Regulations",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "There are no specific portable appliance testing regulations that name the test. PAT testing regulations UK-wide come down to the Electricity at Work Regulations 1989, which require employers to keep electrical equipment in a safe condition. PAT testing is one way to show that you have done so."
+          },
+          {
+            "kind": "subheading",
+            "text": "Guidance for Landlords and Employers",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The Health and Safety Executive says the law does not require annual testing and that how often you test depends on the equipment and how it is used. The industry code of practice is the IET Code of Practice for In-service Inspection and Testing of Electrical Equipment. Insurers and licensing conditions may set their own requirements, so check yours."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "What Is Tested?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "PAT testing meaning: the inspection and testing of portable electrical appliances to check they are safe to use. It has two parts."
+          },
+          {
+            "kind": "subheading",
+            "text": "Visual Inspection",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The tester checks the plug, the lead and the casing for damage, scorch marks, loose parts, wrong fuses and signs of misuse. Many faults are found at this stage."
+          },
+          {
+            "kind": "subheading",
+            "text": "Electrical Tests",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The tester then uses a PAT tester to check earth continuity and insulation, and in some cases a leakage test. The tests depend on the type of appliance."
+          }
+        ],
+        "id": "what-is-tested"
+      },
+      {
+        "title": "Which Equipment Is Covered?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Portable Appliances",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Items that plug into a socket and can be moved, such as kettles, toasters, lamps, heaters, fans, computers, monitors and hand tools."
+          },
+          {
+            "kind": "subheading",
+            "text": "Fixed and Stationary Equipment",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Large items connected by a plug, such as photocopiers, vending machines and refrigerators. Equipment that is wired permanently into the building is part of the fixed installation and is covered by an EICR, not by PAT testing."
+          },
+          {
+            "kind": "subheading",
+            "text": "Leads and Extension Cables",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Leads and extension cables take a lot of wear, are easy to damage and are often found to fail. They are tested with the equipment they supply."
+          }
+        ],
+        "id": "which-equipment-is-covered"
+      },
+      {
+        "title": "How Does PAT Testing Work?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "1. Request a Quote",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, the type of premises and roughly how many items you have."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. We Confirm the Number of Items and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. The Testing Visit",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The tester inspects and tests each item, labels it and records the result. Items in use may need to be unplugged for a short time, so the tester plans around your day."
+          },
+          {
+            "kind": "subheading",
+            "text": "4. You Receive the Certificate",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The certificate and appliance register follow the visit. Your provider confirms timings when you book."
+          },
+          {
+            "kind": "subheading",
+            "text": "Choosing a PAT Testing Company",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A PAT testing company should use calibrated test equipment, employ competent testers, carry public liability insurance and give a clear price per item. Ask what the certificate and register look like, and whether the price includes labels and a re-test of repaired items."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the tester. The tester carries out the work and issues the certificate and register. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-does-pat-testing-work"
+      },
+      {
+        "title": "What If an Appliance Fails?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A failed item is labelled and taken out of use. Simple faults, such as a damaged plug or a wrong fuse, can often be repaired and the item re-tested. Items that cannot be made safe should be replaced. The register records the result, so you can show what was done."
+          }
+        ],
+        "id": "what-if-an-appliance-fails"
+      },
+      {
+        "title": "How Often Should PAT Testing Be Done?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The law sets no fixed interval, so how often you test depends on the risk. Hand tools, items used outdoors and items that are moved often need testing more frequently. Stationary office equipment can be tested less often. In rented homes with supplied appliances, a check at the start of each tenancy or once a year is common. Always test again after a repair or if an item has been damaged. The tester can suggest an interval after the first visit, and your insurer may set its own."
+          }
+        ],
+        "id": "how-often-should-pat-testing-be-done"
+      },
+      {
+        "title": "PAT Testing London Prices: What Affects the Cost",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "PAT testing London prices depend on the number of items and the type of premises. Testers usually charge per item, with a minimum charge per visit, and many reduce the per-item price for larger numbers. Other factors are how easy the items are to reach, whether you need out-of-hours testing, how many floors or sites are involved, and whether repairs are included. Compare quotes by what they include."
+          }
+        ],
+        "id": "pat-testing-london-prices-what-affects-the-cost"
+      },
+      {
+        "title": "What Is Commonly Found?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Damaged plugs, leads and extension cables"
+              },
+              {
+                "kind": "text",
+                "text": "Wrong or missing fuses"
+              },
+              {
+                "kind": "text",
+                "text": "Overloaded multi-way adapters and daisy-chained extension leads"
+              },
+              {
+                "kind": "text",
+                "text": "Heaters and fans with damaged guards or casings"
+              },
+              {
+                "kind": "text",
+                "text": "Items brought from home with no record of testing"
+              },
+              {
+                "kind": "text",
+                "text": "Appliances with no label or an out-of-date label"
+              },
+              {
+                "kind": "text",
+                "text": "Tools that have been repaired without being re-tested"
+              }
+            ]
+          }
+        ],
+        "id": "what-is-commonly-found"
+      },
+      {
+        "title": "PAT Testing Near Me? Coverage Across London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Looking for PAT testing near me? We cover all 32 London boroughs and the City, from PAT testing in central London to Croydon and Richmond. Need fast PAT testing London businesses can book? Tell us your deadline and your provider confirms what is possible. Enter your postcode and we confirm availability."
+          },
+          {
+            "kind": "action",
+            "text": "Check my postcode",
+            "href": "#request"
+          }
+        ],
+        "id": "pat-testing-near-me-coverage-across-london"
+      },
+      {
+        "title": "PAT Testing Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "How much does a portable appliance test cost?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the number of items and the type of premises. Most testers charge per item with a minimum charge per visit, and reduce the price for larger numbers. We confirm the price before any visit."
+            }
+          },
+          {
+            "question": "Who can do portable appliance testing?",
+            "answer": {
+              "kind": "text",
+              "text": "A competent person with the right training, knowledge and calibrated test equipment. The law does not require a specific qualification, but many testers hold an in-service inspection and testing qualification. Ask for evidence and insurance before you book."
+            }
+          },
+          {
+            "question": "Is portable appliance testing mandatory?",
+            "answer": {
+              "kind": "text",
+              "text": "No law names PAT testing, but the Electricity at Work Regulations require electrical equipment to be kept safe. PAT testing is a common way to show you have done that, and insurers and licences may require it."
+            }
+          },
+          {
+            "question": "What does PAT testing mean?",
+            "answer": {
+              "kind": "text",
+              "text": "PAT stands for portable appliance testing: a visual inspection and a set of electrical tests on appliances that plug into a socket, to check they are safe to use."
+            }
+          },
+          {
+            "question": "Do landlords need PAT testing?",
+            "answer": {
+              "kind": "text",
+              "text": "Landlords who supply appliances must make sure they are safe. PAT testing is the usual way to show it. HMO licences and some insurers also ask for it."
+            }
+          },
+          {
+            "question": "How often should PAT testing be done?",
+            "answer": {
+              "kind": "text",
+              "text": "There is no fixed legal interval. It depends on the type of equipment and how it is used. Hand tools need testing more often than stationary office equipment."
+            }
+          },
+          {
+            "question": "What happens if an appliance fails?",
+            "answer": {
+              "kind": "text",
+              "text": "It is labelled and taken out of use. Simple faults are repaired and the item is re-tested. Items that cannot be made safe should be replaced."
+            }
+          },
+          {
+            "question": "Does new equipment need testing?",
+            "answer": {
+              "kind": "text",
+              "text": "New equipment should be visually checked before first use, but does not usually need a full test straight away. Many testers add it to the register and test it at the next visit."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Related Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Commercial EICR",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Fixed electrical testing for offices, shops and other business premises."
+              }
+            ],
+            "href": "/electrical-safety/commercial-eicr"
+          },
+          {
+            "title": "Residential EICR",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "An EICR for homes and rented properties."
+              }
+            ],
+            "href": "/electrical-safety/residential-eicr"
+          },
+          {
+            "title": "Consumer Unit Replacement",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A new consumer unit, fitted and tested."
+              }
+            ],
+            "href": "/electrical-safety/consumer-unit-replacement"
+          },
+          {
+            "title": "Fire Risk Assessment",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A whole-building review of fire safety."
+              }
+            ],
+            "href": "/fire-safety/fire-risk-assessment"
+          }
+        ],
+        "id": "related-services"
+      }
+    ],
+    "quote": {
+      "title": "Request PAT Testing",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, the type of premises and roughly how many items need testing. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us What Needs Testing",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  },
+  "consumer-unit-replacement": {
+    "title": "Consumer Unit Replacement London | Installation and Certificate",
+    "description": "Consumer unit replacement in London for homes, landlords and businesses. Fitted, tested and certified. Price confirmed before any visit. Get a quote.",
+    "sections": [
+      {
+        "title": "Why Consumer Units Need Replacing",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The consumer unit, or fuse box, is where electricity enters a property and is split into circuits. It holds the devices that switch the supply off when something goes wrong."
+          },
+          {
+            "kind": "text",
+            "text": "An old unit may have rewirable fuses, no RCD protection or a plastic case that can burn. That can leave a property without proper protection against electric shock and fire. A new unit brings the protection up to current standards, and gives the electrician a clean starting point for any later work."
+          }
+        ],
+        "id": "why-consumer-units-need-replacing"
+      },
+      {
+        "title": "What Does a New Consumer Unit Involve?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Assessment Before the Work",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The electrician checks the existing wiring, earthing and bonding, and the number and type of circuits, before choosing the new unit. If the wiring is in poor condition, they will tell you before work starts."
+          },
+          {
+            "kind": "subheading",
+            "text": "Fitting the New Consumer Unit",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Consumer unit installation means isolating the supply, removing the old unit, fitting the new one, reconnecting every circuit and labelling each one. The supply is off while this is done."
+          },
+          {
+            "kind": "subheading",
+            "text": "Testing and Certification",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The electrician tests every circuit before the power goes back on, and records the results on a certificate."
+          }
+        ],
+        "id": "what-does-a-new-consumer-unit-involve"
+      },
+      {
+        "title": "What You Receive After the Work",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "The Electrical Installation Certificate",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "You receive an Electrical Installation Certificate that records the work and the test results. Ask for consumer unit replacement certification in writing, and keep it. A buyer, a lender or an insurer may ask to see it."
+          },
+          {
+            "kind": "subheading",
+            "text": "Building Regulations Notification",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Replacing a consumer unit is notifiable work in England. A registered electrician notifies building control through their scheme, and you receive a Building Regulations compliance certificate afterwards. Keep it with your property records."
+          }
+        ],
+        "id": "what-you-receive",
+        "kind": "deliverables"
+      },
+      {
+        "title": "Who Needs a Consumer Unit Replacement?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Homeowners with an old fuse box, or a unit with no RCD protection"
+              },
+              {
+                "kind": "text",
+                "text": "Landlords whose EICR recommends a new unit"
+              },
+              {
+                "kind": "text",
+                "text": "Owners planning an extension, a loft conversion or new circuits"
+              },
+              {
+                "kind": "text",
+                "text": "Small businesses with an ageing distribution board"
+              },
+              {
+                "kind": "text",
+                "text": "Anyone whose electrician has said the unit is unsafe or cannot take more circuits"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "If you want to replace a consumer unit before selling, a certificate shows the buyer the work was done and tested."
+          }
+        ],
+        "id": "who-needs-a-consumer-unit-replacement"
+      },
+      {
+        "title": "Which Types of Consumer Units Are There?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Metal Consumer Units",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The current wiring regulations call for consumer units in homes to be made of a non-combustible material, such as metal. A metal case contains a fault better than a plastic one."
+          },
+          {
+            "kind": "subheading",
+            "text": "RCD and RCBO Protection",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "An RCD switches off the supply quickly if it detects a leak of current, which protects against electric shock. An RCBO does this for each circuit separately, so a fault trips one circuit and not the whole house."
+          },
+          {
+            "kind": "subheading",
+            "text": "Surge Protection",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A surge protection device guards the installation against voltage spikes. The wiring regulations now expect it to be considered or fitted in many cases, so ask your electrician."
+          }
+        ],
+        "id": "which-types-of-consumer-units-are-there"
+      },
+      {
+        "title": "When Should a Consumer Unit Be Replaced?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Consider replacement if:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "The unit has rewirable fuses or no RCD protection"
+              },
+              {
+                "kind": "text",
+                "text": "The case is plastic and old, cracked or discoloured"
+              },
+              {
+                "kind": "text",
+                "text": "Circuits trip often, or there is a burning smell"
+              },
+              {
+                "kind": "text",
+                "text": "An EICR recommends it"
+              },
+              {
+                "kind": "text",
+                "text": "You are adding circuits, an extension or a new kitchen"
+              },
+              {
+                "kind": "text",
+                "text": "The unit is full and cannot take another circuit"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Units fitted before the early 2000s are more likely to lack modern protection. An electrician can tell you if yours does."
+          }
+        ],
+        "id": "when-should-a-consumer-unit-be-replaced"
+      },
+      {
+        "title": "Law and Standards",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "The Wiring Regulations",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "BS 7671 sets the standard for consumer units, including RCD protection, enclosure material and surge protection. Work must meet the version in force when it is carried out."
+          },
+          {
+            "kind": "subheading",
+            "text": "Building Regulations",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "In England, replacing a consumer unit is notifiable under Part P of the Building Regulations. The work must be done by a registered electrician, or notified to building control and inspected. Check current government guidance for the details."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "How Does a Consumer Unit Replacement Work?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Consumer unit replacement in London usually takes about a day, depending on the property and the number of circuits."
+          },
+          {
+            "kind": "subheading",
+            "text": "1. Request a Quote",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, property type, the age and type of your current unit, and any recent EICR through the form."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. We Confirm the Work and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. The Replacement Visit",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The electrician fits and tests the new unit. The power is off for several hours, so plan for that, especially if you work from home or run a business from the premises."
+          },
+          {
+            "kind": "subheading",
+            "text": "4. You Receive the Certificate",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The Electrical Installation Certificate follows the visit. Your provider confirms timings when you book."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the electrician. The electrician carries out the work and issues the certificate. Ask whether they are registered with a recognised scheme such as NICEIC or NAPIT, which lets them notify building control for you. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-does-a-consumer-unit-replacement-work"
+      },
+      {
+        "title": "What If Further Faults Are Found?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Testing can show problems that were not visible before, such as poor earthing, damaged cables or circuits that cannot be reconnected safely. The electrician explains what is needed and gives a separate price. Do not accept a new unit on top of wiring that is unsafe. Keep the test results, because they show the condition of the installation on the day."
+          }
+        ],
+        "id": "what-if-further-faults-are-found"
+      },
+      {
+        "title": "What Problems Are Commonly Found?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Old units with rewirable fuses"
+              },
+              {
+                "kind": "text",
+                "text": "No RCD protection, or protection on some circuits only"
+              },
+              {
+                "kind": "text",
+                "text": "Plastic enclosures that are old, cracked or discoloured"
+              },
+              {
+                "kind": "text",
+                "text": "Poor earthing and bonding"
+              },
+              {
+                "kind": "text",
+                "text": "Circuits that are overloaded or mixed together"
+              },
+              {
+                "kind": "text",
+                "text": "Unlabelled circuits"
+              },
+              {
+                "kind": "text",
+                "text": "DIY alterations behind the unit"
+              }
+            ]
+          }
+        ],
+        "id": "what-problems-are-commonly-found"
+      },
+      {
+        "title": "Consumer Unit Replacement Cost: What Affects the Price in London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The cost of replacing a consumer unit depends on the property, not on a standard rate. The main factors are the type of unit, the number of circuits, whether you choose RCBOs for each circuit, whether surge protection is included, how easy the unit is to reach, and whether the earthing and bonding need upgrading."
+          },
+          {
+            "kind": "text",
+            "text": "Quotes for the cost to replace a consumer unit should say what is included: the unit, labour, testing, the certificate and the notification. Consumer unit replacement cost UK prices vary widely, so compare quotes by scope. A consumer unit change cost is also affected by repairs the electrician finds necessary."
+          }
+        ],
+        "id": "consumer-unit-replacement-cost-what-affects-the-price-in-london"
+      },
+      {
+        "title": "Consumer Unit Replacement Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "How much does it cost to replace a consumer unit in the UK?",
+            "answer": {
+              "kind": "text",
+              "text": "Most homes pay between £450 and £850 for a new consumer unit, fitted and tested. A standard 10-circuit unit for a medium home usually sits at the lower end. In London, expect higher prices, often £600 to £1,200. The price depends on the type of unit, the number of circuits, whether RCBOs and surge protection are included, access and any repairs needed. Quotes should state what is included. We confirm the price after a short survey or visit, before any work starts."
+            }
+          },
+          {
+            "question": "Can I replace my consumer unit myself?",
+            "answer": {
+              "kind": "text",
+              "text": "In England, replacing a consumer unit is notifiable work. You can only do it legally if you notify building control and have it inspected and tested, which in practice means using a registered electrician. It is also dangerous work for anyone who is not trained."
+            }
+          },
+          {
+            "question": "How long does it take an electrician to change a consumer unit?",
+            "answer": {
+              "kind": "text",
+              "text": "Usually about a day for a typical home, with the power off for several hours. A larger property or one needing extra work takes longer. Your electrician gives timings in advance."
+            }
+          },
+          {
+            "question": "Can you fit a new consumer unit to old wiring?",
+            "answer": {
+              "kind": "text",
+              "text": "Only if the wiring is in good condition. The electrician inspects and tests it first. If it is damaged or unsafe, it needs repair or rewiring before a new unit goes on."
+            }
+          },
+          {
+            "question": "Do I get a certificate after a consumer unit replacement?",
+            "answer": {
+              "kind": "text",
+              "text": "Yes. You receive an Electrical Installation Certificate, and a Building Regulations compliance certificate once the work is notified."
+            }
+          },
+          {
+            "question": "How do I know if I need a new consumer unit?",
+            "answer": {
+              "kind": "text",
+              "text": "Signs include rewirable fuses, no RCD protection, a plastic case that is old or cracked, frequent tripping or an EICR that recommends it. An electrician can confirm."
+            }
+          },
+          {
+            "question": "Is replacing a consumer unit a legal requirement?",
+            "answer": {
+              "kind": "text",
+              "text": "Not on its own, but electrical installations must be safe. A landlord's EICR may require a new unit, and any work must be done to current standards and notified."
+            }
+          },
+          {
+            "question": "Do I need a new EICR after the replacement?",
+            "answer": {
+              "kind": "text",
+              "text": "Not usually, because the certificate for the new work records the tests. A landlord still needs an in-date EICR for the whole installation."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Related Electrical and Fire Safety Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Residential EICR",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "An EICR for homes and rented properties."
+              }
+            ],
+            "href": "/electrical-safety/residential-eicr"
+          },
+          {
+            "title": "Commercial EICR",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Fixed electrical testing for offices, shops and other business premises."
+              }
+            ],
+            "href": "/electrical-safety/commercial-eicr"
+          },
+          {
+            "title": "PAT Testing",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Inspection and testing of portable electrical appliances."
+              }
+            ],
+            "href": "/electrical-safety/pat-testing"
+          },
+          {
+            "title": "Smoke and Heat Alarms",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Alarms for homes and shared houses."
+              }
+            ],
+            "href": "/fire-safety/smoke-heat-alarms"
+          }
+        ],
+        "id": "related-electrical-and-fire-safety-services"
+      }
+    ],
+    "quote": {
+      "title": "Request a Consumer Unit Replacement",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, property type and what your current unit looks like. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us About Your Property",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  }
+}

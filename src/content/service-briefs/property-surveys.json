@@ -1,0 +1,1427 @@
+{
+  "hub": {
+    "title": "Property Surveys London | Asbestos and Safety Management",
+    "description": "Asbestos management surveys and property safety management in London for landlords, agents and businesses. Price confirmed before any visit.",
+    "sections": [
+      {
+        "title": "What Worries Property Owners About Surveys and Safety Management?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Owners and managers of older or larger properties often ask the same questions:"
+          },
+          {
+            "kind": "text",
+            "text": "Does my building contain asbestos, and do I have to find out?"
+          },
+          {
+            "kind": "text",
+            "text": "Who is legally responsible, and what must I record?"
+          },
+          {
+            "kind": "text",
+            "text": "Which checks does each property need, and when do they expire?"
+          },
+          {
+            "kind": "text",
+            "text": "How do I keep certificates and reports for every property in order?"
+          },
+          {
+            "kind": "text",
+            "text": "How much will it cost, and who can I trust to do it?"
+          },
+          {
+            "kind": "text",
+            "text": "The sections below answer each one and link to the service that covers it."
+          }
+        ],
+        "id": "what-worries-property-owners-about-surveys-and-safety-management"
+      },
+      {
+        "title": "Asbestos Management Surveys and Property Safety Management",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Our property survey services cover two things. Choose the one that matches your property."
+          }
+        ],
+        "kind": "services",
+        "id": "category-services",
+        "cards": [
+          {
+            "title": "Asbestos Management Survey",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A survey to find and record asbestos materials in a building, with an asbestos register for your files.",
+                "action": {
+                  "label": "Explore asbestos management surveys",
+                  "href": "/property-surveys/asbestos-management-survey"
+                }
+              }
+            ],
+            "tag": "Report",
+            "href": "/property-surveys/asbestos-management-survey"
+          },
+          {
+            "title": "Property Safety Management",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Help managing fire, electrical, gas and survey checks across one building or a portfolio, with certificates and renewal dates in one place.",
+                "action": {
+                  "label": "Explore property safety management",
+                  "href": "/property-surveys/property-safety-management"
+                }
+              }
+            ],
+            "href": "/property-surveys/property-safety-management"
+          }
+        ]
+      },
+      {
+        "title": "Which Service Does Your Property Need?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Property surveys London owners ask for vary with the age and use of the building. Use this to find the right one."
+          },
+          {
+            "kind": "table",
+            "headings": [
+              "If this sounds like you...",
+              "You usually need..."
+            ],
+            "rows": [
+              [
+                "I own or manage a commercial building built before 2000",
+                "Asbestos management survey"
+              ],
+              [
+                "I manage the shared areas of a block of flats",
+                "Asbestos management survey"
+              ],
+              [
+                "I am about to start building work in an older property",
+                "Asbestos survey before the work"
+              ],
+              [
+                "I look after several rented properties and lose track of renewals",
+                "Property safety management"
+              ],
+              [
+                "I manage a block and need all its safety checks arranged",
+                "Property safety management"
+              ]
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "An Older Commercial Building",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "An owner of an older commercial building usually starts with an asbestos management survey and register, then keeps it under review. See the asbestos page for the details."
+          },
+          {
+            "kind": "subheading",
+            "text": "A Managing Agent With Several Properties",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "An agent with a portfolio needs a clear picture of which checks each property needs and when they fall due. Property safety management puts them in one schedule."
+          }
+        ],
+        "kind": "chooser",
+        "id": "choose-a-service"
+      },
+      {
+        "title": "How Often Do Surveys and Safety Reviews Need to Happen?",
+        "blocks": [
+          {
+            "kind": "table",
+            "headings": [
+              "Check",
+              "Typical interval"
+            ],
+            "rows": [
+              [
+                "Asbestos management survey",
+                "Once, then the register is reviewed regularly, often every year"
+              ],
+              [
+                "Asbestos survey before building work",
+                "Before any refurbishment or demolition work starts"
+              ],
+              [
+                "Safety checks managed across a portfolio",
+                "Each check on its own cycle, tracked in one schedule"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Some intervals are legal duties and some are recommendations, and the exact rule depends on the property."
+          }
+        ],
+        "id": "how-often-do-surveys-and-safety-reviews-need-to-happen"
+      },
+      {
+        "title": "What Does the Law Say About Asbestos and Property Safety?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "The Duty to Manage Asbestos",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The Control of Asbestos Regulations 2012 require the person responsible for a non-domestic building, and for the shared areas of residential blocks, to find out whether asbestos is present, keep a record, assess the risk and manage it. Check current guidance for the details.",
+            "links": [
+              {
+                "label": "current guidance",
+                "href": "/resources/safety-guides#surveys"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Is the Responsible Person?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The duty holder is usually the owner, landlord or managing agent who controls repairs and maintenance. Several safety laws, including those on fire, gas and electrics, name a responsible person, and the same person often holds several duties."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "What Problems Are Commonly Found?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "No asbestos survey or register for an older building"
+              },
+              {
+                "kind": "text",
+                "text": "A register that is out of date, or that contractors have never seen"
+              },
+              {
+                "kind": "text",
+                "text": "Safety checks that have expired without anyone noticing"
+              },
+              {
+                "kind": "text",
+                "text": "Certificates stored in different places"
+              },
+              {
+                "kind": "text",
+                "text": "No clear owner of each duty"
+              },
+              {
+                "kind": "text",
+                "text": "Building work started before the building was surveyed"
+              }
+            ]
+          }
+        ],
+        "id": "what-problems-are-commonly-found"
+      },
+      {
+        "title": "What Affects the Cost of a Survey?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The cost of a survey depends on the building, not on a standard rate. The main factors are the size and age of the building, the number of rooms, how many samples are needed, laboratory fees, access, and how soon you need it. Safety management is priced by the number of properties and checks. Compare quotes by what they include.",
+            "links": [
+              {
+                "label": "",
+                "href": "/property-surveys/asbestos-management-survey"
+              }
+            ]
+          }
+        ],
+        "id": "what-affects-the-cost-of-a-survey"
+      },
+      {
+        "title": "How an Asbestos Survey or Safety Management Plan Works",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "1. Tell Us About Your Property",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, the age and type of building and what you need."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. We Confirm the Service and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. The Work Is Carried Out",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The surveyor or coordinator carries out the work, and you receive the report or schedule afterwards."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the provider. The provider carries out the work and issues the report. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-survey-enquiries-work"
+      },
+      {
+        "title": "Asbestos Survey and Safety Management Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "What property survey does my building need?",
+            "answer": {
+              "kind": "text",
+              "text": "For most older non-domestic buildings and the shared areas of blocks of flats, an asbestos management survey. If you plan building work, a refurbishment survey may be needed.",
+              "links": [
+                {
+                  "label": "asbestos management survey",
+                  "href": "/property-surveys/asbestos-management-survey"
+                }
+              ]
+            }
+          },
+          {
+            "question": "Is an asbestos survey a legal requirement?",
+            "answer": {
+              "kind": "text",
+              "text": "The law requires the person responsible for a non-domestic building, or the shared areas of a block, to manage asbestos, which starts with finding out whether it is there. A survey is the usual way to do that."
+            }
+          },
+          {
+            "question": "What does property safety management involve?",
+            "answer": {
+              "kind": "text",
+              "text": "Arranging and tracking the safety checks a property needs, such as fire, electrical and gas, and keeping the certificates and renewal dates in one place.",
+              "links": [
+                {
+                  "label": "",
+                  "href": "/property-surveys/property-safety-management"
+                }
+              ]
+            }
+          },
+          {
+            "question": "Is property safety management the same as property management?",
+            "answer": {
+              "kind": "text",
+              "text": "No. Property management services handle rent, tenants and repairs. Property safety management arranges the safety checks and records. We do not manage lettings."
+            }
+          },
+          {
+            "question": "How often should a survey be reviewed?",
+            "answer": {
+              "kind": "text",
+              "text": "An asbestos management survey is done once, but the register must be reviewed regularly, often every year, and updated after any work."
+            }
+          },
+          {
+            "question": "How much does an asbestos survey cost in London?",
+            "answer": {
+              "kind": "text",
+              "text": "Prices start at around £250 for smaller residential properties or communal areas, and can run from £250 to £2,500 or more for larger or older buildings. The cost depends on the size and age of the building, the number of samples taken for laboratory analysis, and how easy it is to reach each area. Larger commercial buildings and blocks sit at the top of the range. We confirm the price before any visit."
+            }
+          },
+          {
+            "question": "Who is responsible for asbestos in a building?",
+            "answer": {
+              "kind": "text",
+              "text": "The duty holder, usually the owner, landlord or managing agent who controls repairs and maintenance. In a block of flats, this covers the shared areas."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Other Property Safety Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Fire Safety",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Risk assessments, fire doors, alarms, extinguishers and emergency lighting."
+              }
+            ],
+            "href": "/fire-safety"
+          },
+          {
+            "title": "Electrical Safety",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "EICR, PAT testing and consumer unit replacement."
+              }
+            ],
+            "href": "/electrical-safety"
+          },
+          {
+            "title": "Gas Safety",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Gas safety checks and carbon monoxide alarms."
+              }
+            ],
+            "href": "/gas-safety"
+          }
+        ],
+        "id": "other-property-safety-services"
+      }
+    ],
+    "quote": {
+      "title": "Request a Survey Quote",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, the age and type of building and what you need. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us What Your Property Needs",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  },
+  "asbestos-management-survey": {
+    "title": "Asbestos Survey London | Management Survey and Register",
+    "description": "Asbestos management survey in London for commercial buildings, landlords and shared areas. Survey report and asbestos register. Price confirmed first.",
+    "sections": [
+      {
+        "title": "What You Receive After an Asbestos Management Survey",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "After the survey you receive a written record you can give to contractors, insurers and anyone who works in the building."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Survey Report",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The report lists every area surveyed, the materials found or presumed to contain asbestos, the results of any samples, photos and marked-up plans. Asbestos surveys London duty holders commission end with this document."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Asbestos Register",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The asbestos register is the list of every asbestos-containing material in the building: where it is, what it is, its condition and a risk rating. The register is the starting point for managing asbestos, and your asbestos register UK-wide should be kept up to date and kept where contractors can see it."
+          },
+          {
+            "kind": "subheading",
+            "text": "What the Report Is Used For",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The duty holder uses it to manage asbestos in place. Contractors read it before they drill, strip or repair. Insurers, lenders and buyers may ask to see it. It also shows the Health and Safety Executive that you have met your duty to manage."
+          }
+        ],
+        "id": "what-you-receive",
+        "kind": "deliverables"
+      },
+      {
+        "title": "Who Needs an Asbestos Management Survey?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Commercial Premises",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Offices, shops, factories, schools, surgeries and warehouses built or refurbished before 2000 should have one. An asbestos survey for a commercial property is the usual way to meet the legal duty. The related commercial EICR and fire risk assessment often fall due at the same time."
+          },
+          {
+            "kind": "subheading",
+            "text": "Shared Areas of Residential Blocks",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "An asbestos survey for landlords and managing agents covers the shared parts of blocks of flats and HMOs, such as stairwells, plant rooms and service ducts. Individual homes are not covered by the duty, but the shared areas are."
+          },
+          {
+            "kind": "subheading",
+            "text": "Older Buildings",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Asbestos was widely used until it was fully banned in 1999. Any building from that period, whatever its use, may contain it."
+          }
+        ],
+        "id": "who-needs-an-asbestos-management-survey"
+      },
+      {
+        "title": "Asbestos Duty to Manage: What the Control of Asbestos Regulations Require",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "The Duty to Manage Asbestos",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The Control of Asbestos Regulations 2012 require the duty holder of a non-domestic building, or the shared parts of a residential building, to find out whether asbestos is present, record where it is, assess the risk, make a plan to manage it, act on that plan, review it and tell anyone who might disturb it. A survey is the usual way to find out. Our asbestos duty to manage guides explains each step."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Is the Duty Holder?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The owner, or the person or company responsible for maintaining or repairing the building through a contract or lease. In a block of flats that is usually the freeholder or the managing agent. Where there is more than one duty holder, the lease usually sets out who does what. See also our property safety management service."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "What an Asbestos Management Survey Involves: Sampling, Risk Rating and Records",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Asbestos Survey Inspection and Sampling",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The surveyor inspects every accessible area and takes small samples of materials that might contain asbestos. A management survey is carried out while the building is in normal use, so the surveyor takes care to disturb as little as possible."
+          },
+          {
+            "kind": "subheading",
+            "text": "Asbestos Condition and Risk Rating",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Each material is rated for its type, condition and the chance that someone could disturb it, so the register shows which ones need action first."
+          },
+          {
+            "kind": "subheading",
+            "text": "Asbestos Register and Location Records",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The surveyor records where each material is, with photos and marked-up plans, so contractors can find it without guessing."
+          }
+        ],
+        "id": "what-an-asbestos-management-survey-involves-sampling-risk-rating-and-records"
+      },
+      {
+        "title": "Asbestos Testing and Sampling: How Samples Are Analysed",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Asbestos testing in London starts with the surveyor taking samples. The samples are then analysed in a laboratory."
+          },
+          {
+            "kind": "subheading",
+            "text": "How Asbestos Samples Are Tested in a Laboratory",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A laboratory examines each sample under a microscope to identify any asbestos fibres and the type of asbestos. Choose a surveyor that uses a laboratory accredited by UKAS. Asbestos testing in London and the UK is done using the same method, so results are comparable."
+          },
+          {
+            "kind": "subheading",
+            "text": "Asbestos Test vs Asbestos Survey: What Meets the Legal Duty?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "An asbestos test in London on one suspect material, for example a ceiling tile, tells you what that material is. A survey covers the whole building, produces an asbestos register and is what meets the legal duty. An asbestos test alone does not."
+          },
+          {
+            "kind": "subheading",
+            "text": "How to Choose an Asbestos Testing Company (UKAS, HSG264)",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "An asbestos testing company should be accredited to survey, use an accredited laboratory, carry insurance and follow the HSE survey guidance (HSG264). Ask for a sample report. An asbestos testing service that gives you only a lab result, with no register, may not meet the duty."
+          }
+        ],
+        "id": "asbestos-testing-and-sampling-how-samples-are-analysed"
+      },
+      {
+        "title": "Which Type of Survey Do You Need?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Management Survey",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The standard survey for a building in normal use. It locates asbestos that could be disturbed during everyday use and maintenance. It is not intrusive, and it feeds the asbestos register."
+          },
+          {
+            "kind": "subheading",
+            "text": "Refurbishment or Demolition Survey",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Required before building work. It is intrusive and covers the whole area that will be disturbed. A home asbestos survey is usually this type, because a householder normally needs one before a refurbishment, not for routine management. Work on a larger project may also involve a fire strategy report."
+          }
+        ],
+        "id": "which-type-of-survey-do-you-need"
+      },
+      {
+        "title": "How Does an Asbestos Management Survey Work?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "1. Request a Quote",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcode, building type, age, approximate floor area and whether you have an earlier survey or register."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. We Confirm Details and Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check the scope, confirm the price and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. The Survey Visit and Lab Analysis",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The surveyor inspects the building and takes samples. The laboratory analyses them. Your provider confirms timings when you book."
+          },
+          {
+            "kind": "subheading",
+            "text": "4. You Receive the Report",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The written report and the asbestos register follow once the results are back."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the surveyor. The surveyor carries out the survey and issues the report. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-does-an-asbestos-management-survey-work"
+      },
+      {
+        "title": "What Happens After the Survey?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Reading the Register",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The register shows each material and its priority. Materials in good condition and unlikely to be disturbed can usually stay where they are."
+          },
+          {
+            "kind": "subheading",
+            "text": "Managing and Monitoring",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The duty holder turns the register into a management plan: label or protect materials, tell contractors, and check the condition of each regularly. The same plan is the sort of record a property safety management service can keep with your other safety checks."
+          },
+          {
+            "kind": "subheading",
+            "text": "Removal or Further Work",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "If a material is damaged or in the way of work, it may need repair, sealing or removal by a licensed contractor. Removal is separate from the survey, and is carried out by specialist contractors."
+          }
+        ],
+        "id": "what-happens-after-the-survey"
+      },
+      {
+        "title": "How Often Should the Survey Be Reviewed?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The survey itself is not repeated on a fixed timetable, but the register must be kept up to date. The condition of known or presumed asbestos should be checked regularly, often every year, as set out in your management plan. Update the register after any building work, damage or change that might disturb asbestos, and arrange a new survey if the building is altered significantly."
+          }
+        ],
+        "id": "how-often-should-the-survey-be-reviewed"
+      },
+      {
+        "title": "Asbestos Survey Cost: What Affects the Price in London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The price of an asbestos survey depends on the building, not on a standard rate. The main factors are the size of the building, its age and construction, the number of rooms and materials to inspect, the number of samples and laboratory analysis, access, and how quickly you need the report. Compare quotes by what they include, and check the laboratory analysis and the register are included."
+          },
+          {
+            "kind": "subheading",
+            "text": "Asbestos Management Survey Cost and Report Cost",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "An asbestos management survey cost is usually set by the floor area or number of rooms, plus the laboratory analysis of the samples. The asbestos report cost should be part of the survey price, not an extra. Ask whether the register is included."
+          }
+        ],
+        "id": "asbestos-survey-cost-what-affects-the-price-in-london"
+      },
+      {
+        "title": "What Is Commonly Found?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Asbestos insulating board in ceilings, partitions and fire doors"
+              },
+              {
+                "kind": "text",
+                "text": "Textured coatings on walls and ceilings"
+              },
+              {
+                "kind": "text",
+                "text": "Pipe and boiler lagging"
+              },
+              {
+                "kind": "text",
+                "text": "Floor tiles and the adhesive beneath them"
+              },
+              {
+                "kind": "text",
+                "text": "Cement sheets in roofs, soffits and flues"
+              },
+              {
+                "kind": "text",
+                "text": "Materials that are damaged or have been drilled by contractors"
+              },
+              {
+                "kind": "text",
+                "text": "No register at all, or one that is out of date"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Most asbestos found in good condition can be left in place and managed. Do not disturb suspect materials."
+          }
+        ],
+        "id": "what-is-commonly-found"
+      },
+      {
+        "title": "Asbestos Survey Near Me? Coverage Across London",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Looking for an asbestos survey near me? We cover all 32 London boroughs and the City, and arrange an asbestos survey London-wide, including an asbestos survey in east London, from Hackney and Newham to Croydon and Richmond. If you want an asbestos inspection near me, or an asbestos inspection London duty holders can use, enter your postcode and we confirm availability."
+          },
+          {
+            "kind": "action",
+            "text": "Check my postcode",
+            "href": "#request"
+          }
+        ],
+        "id": "asbestos-survey-near-me-coverage-across-london"
+      },
+      {
+        "title": "Asbestos Management Survey Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "How much does an asbestos survey cost in London?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the size and age of the building, the number of samples and access. A small property costs less than a large block or factory. We confirm the price before any visit."
+            }
+          },
+          {
+            "question": "How long does it take to get an asbestos survey?",
+            "answer": {
+              "kind": "text",
+              "text": "The survey visit takes from a few hours for a small building to a day or more for a large one. The laboratory results and the report follow afterwards. Your provider gives timings when you book."
+            }
+          },
+          {
+            "question": "Should I get an asbestos survey?",
+            "answer": {
+              "kind": "text",
+              "text": "Yes, if you manage a non-domestic building, or the shared areas of a block of flats, built or refurbished before 2000. It is a legal duty. Homeowners should arrange one before any refurbishment."
+            }
+          },
+          {
+            "question": "Is an asbestos survey a legal requirement?",
+            "answer": {
+              "kind": "text",
+              "text": "The Control of Asbestos Regulations 2012 require the duty holder to manage asbestos in non-domestic buildings and the shared areas of residential buildings. A survey is the usual way to do it."
+            }
+          },
+          {
+            "question": "What is the difference between a management and a refurbishment survey?",
+            "answer": {
+              "kind": "text",
+              "text": "A management survey covers a building in normal use and is not intrusive. A refurbishment or demolition survey is intrusive and is needed before building work."
+            }
+          },
+          {
+            "question": "Do residential landlords need an asbestos survey?",
+            "answer": {
+              "kind": "text",
+              "text": "For the shared areas of blocks of flats and HMOs, yes. For a single let home, there is no legal duty, but a survey is wise before any refurbishment."
+            }
+          },
+          {
+            "question": "What happens if asbestos is found?",
+            "answer": {
+              "kind": "text",
+              "text": "If it is in good condition, it is usually left in place, recorded and monitored. If it is damaged or in the way of work, it needs repair or removal by a licensed contractor."
+            }
+          },
+          {
+            "question": "Can I test for asbestos myself?",
+            "answer": {
+              "kind": "text",
+              "text": "Not safely. Disturbing a suspect material can release fibres. Do not scrape or drill it. A competent person should take samples, and the laboratory should analyse them."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Related Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Property Safety Management",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Checks coordinated across one building or a whole portfolio."
+              }
+            ],
+            "href": "/property-surveys/property-safety-management"
+          },
+          {
+            "title": "Fire Risk Assessment",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A whole-building review of fire safety."
+              }
+            ],
+            "href": "/fire-safety/fire-risk-assessment"
+          },
+          {
+            "title": "Commercial EICR",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Fixed electrical testing for business premises."
+              }
+            ],
+            "href": "/electrical-safety/commercial-eicr"
+          },
+          {
+            "title": "Fire Strategy Report",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A design-stage fire strategy for new builds and conversions."
+              }
+            ],
+            "href": "/fire-safety/fire-strategy-report"
+          }
+        ],
+        "id": "related-services"
+      }
+    ],
+    "quote": {
+      "title": "Request an Asbestos Management Survey",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us your postcode, building type, age and approximate size. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us About Your Building",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  },
+  "property-safety-management": {
+    "title": "Property Safety Management London | Landlord Safety Checks",
+    "description": "Property safety management in London for landlords, agents and block managers. Safety checks, certificates and renewals in one place. Price confirmed first.",
+    "sections": [
+      {
+        "title": "Why Property Safety Management Matters",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Safety duties for a rented or managed property do not arrive in one package. Gas checks fall due every year, electrical reports every five years, fire risk assessments need reviewing, alarms need testing at the start of each tenancy, and older buildings may need an asbestos register. Each has its own provider and its own paperwork."
+          },
+          {
+            "kind": "text",
+            "text": "Managing safety in housing and property means knowing what each property needs, when it falls due, and where the proof is. A missed renewal can mean a fine, a failed inspection or an insurance problem. Property safety management puts the schedule in one place."
+          }
+        ],
+        "id": "why-property-safety-management-matters"
+      },
+      {
+        "title": "What Property Safety Management Includes: Assessment, Scheduling and Renewals",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Working Out What Each Property Needs",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We start with each property: its age, type, use, the appliances and systems it has, and the checks already done. From that we list the checks that apply."
+          },
+          {
+            "kind": "subheading",
+            "text": "Scheduling the Checks",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We arrange the checks with suitable providers, and group visits where we can, so a property is not disturbed more often than it needs to be."
+          },
+          {
+            "kind": "subheading",
+            "text": "Tracking Renewals",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Each certificate and report has a renewal date, which goes into one schedule. Compliance for property management is much easier when the next due date is always visible."
+          }
+        ],
+        "id": "before-the-visit"
+      },
+      {
+        "title": "Certificates and Renewal Schedule: What You Receive",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Your Certificates and Reports in One Place",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "You receive the property safety certificates and reports from each check, filed against each address. They are the records a council, insurer, tenant or buyer may ask for."
+          },
+          {
+            "kind": "subheading",
+            "text": "The Renewal Schedule",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "A schedule showing every check, its date and its next due date for each property. Ask your provider how it is shared and kept up to date."
+          }
+        ],
+        "id": "what-you-receive",
+        "kind": "deliverables"
+      },
+      {
+        "title": "Property Safety Management for Agents, Landlords and Commercial Owners",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Managing Agents and Block Managers",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Agents responsible for several buildings need one view of every duty across the portfolio, and clear records for the owners they report to."
+          },
+          {
+            "kind": "subheading",
+            "text": "Landlords With Several Properties",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Landlords with a handful of rented homes can lose track of which gas record or electrical report expires first. A single schedule removes the guesswork."
+          },
+          {
+            "kind": "subheading",
+            "text": "Commercial Property Owners",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Owners of offices, shops and mixed-use buildings carry duties for fire, electrics, asbestos and more. Some owners look for a property compliance consultant to advise on the law. We arrange the checks, and the providers who carry them out can advise on their own area."
+          }
+        ],
+        "id": "property-safety-management-for-agents-landlords-and-commercial-owners"
+      },
+      {
+        "title": "Fire, Electrical, Gas and Survey Checks We Coordinate",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Fire Safety Checks",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Fire risk assessments, fire door inspections, alarms, extinguishers and emergency lighting.",
+            "links": [
+              {
+                "label": "",
+                "href": "/fire-safety"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "Electrical and Gas Checks",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "EICRs, PAT testing, gas safety checks and carbon monoxide alarms.",
+            "links": [
+              {
+                "label": "gas safety checks",
+                "href": "/gas-safety"
+              }
+            ]
+          },
+          {
+            "kind": "subheading",
+            "text": "Surveys and Alarms",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Asbestos management surveys, and smoke, heat and carbon monoxide alarms.",
+            "links": [
+              {
+                "label": "asbestos management survey",
+                "href": "/property-surveys/asbestos-management-survey"
+              }
+            ]
+          }
+        ],
+        "id": "fire-electrical-gas-and-survey-checks-we-coordinate"
+      },
+      {
+        "title": "How Often Are Checks Renewed?",
+        "blocks": [
+          {
+            "kind": "table",
+            "headings": [
+              "Check",
+              "Typical renewal"
+            ],
+            "rows": [
+              [
+                "Gas safety check (rented homes)",
+                "Every 12 months"
+              ],
+              [
+                "Electrical report, EICR (rented homes)",
+                "At least every five years"
+              ],
+              [
+                "Fire risk assessment",
+                "Reviewed regularly, often every year, and after changes"
+              ],
+              [
+                "Smoke and carbon monoxide alarms",
+                "Tested at the start of each tenancy"
+              ],
+              [
+                "Asbestos register",
+                "Reviewed regularly, often every year"
+              ],
+              [
+                "Fire doors in taller residential blocks",
+                "Communal doors every three months, flat doors every year"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "The exact intervals depend on the property, so check current guidance.",
+            "links": [
+              {
+                "label": "current guidance",
+                "href": "/resources/safety-guides#landlord-checklist"
+              }
+            ]
+          }
+        ],
+        "id": "how-often-are-checks-renewed"
+      },
+      {
+        "title": "Landlord and Responsible Person Duties: Fire, Gas, Electrical and Asbestos",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "Landlord Safety Duties in England",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "What are the safety regulations landlords must follow in the UK? In England, the main duties for a landlord include:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "An annual gas safety check, and a copy of the record for tenants"
+              },
+              {
+                "kind": "text",
+                "text": "An electrical installation report at least every five years"
+              },
+              {
+                "kind": "text",
+                "text": "Smoke alarms on each floor, and carbon monoxide alarms in rooms with a fixed combustion appliance"
+              },
+              {
+                "kind": "text",
+                "text": "Safe furniture and furnishings"
+              },
+              {
+                "kind": "text",
+                "text": "Fire safety in shared areas, and an HMO licence where one applies"
+              },
+              {
+                "kind": "text",
+                "text": "A safe home under the Housing Health and Safety Rating System"
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Rules differ in Scotland, Wales and Northern Ireland. Check current guidance."
+          },
+          {
+            "kind": "subheading",
+            "text": "Duties for Responsible Persons",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The responsible person under the Fire Safety Order must carry out a fire risk assessment. The duty holder under the Control of Asbestos Regulations must manage asbestos. The same person often holds several duties, which is why a single schedule helps."
+          }
+        ],
+        "id": "landlord-and-responsible-person-duties-fire-gas-electrical-and-asbestos"
+      },
+      {
+        "title": "How Does Property Safety Management Work?",
+        "blocks": [
+          {
+            "kind": "subheading",
+            "text": "1. Request a Quote",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "Send your postcodes, the type of each property and the checks you already hold."
+          },
+          {
+            "kind": "subheading",
+            "text": "2. We Review Your Properties and Confirm the Price",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "We check what each property needs, confirm the scope and the price, and agree on a date before anyone visits."
+          },
+          {
+            "kind": "subheading",
+            "text": "3. The Checks Are Scheduled and Carried Out",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "The providers carry out each check, and we keep the dates in one schedule."
+          },
+          {
+            "kind": "subheading",
+            "text": "4. You Receive the Records",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "You receive the certificates and reports, filed by property. Your provider confirms timings when you book."
+          },
+          {
+            "kind": "subheading",
+            "text": "Who Carries Out the Work?",
+            "level": 3
+          },
+          {
+            "kind": "text",
+            "text": "London Fire Safety Group connects you with the providers and keeps the schedule. The providers carry out each check and issue the certificate or report. An enquiry is not a booking."
+          }
+        ],
+        "kind": "process",
+        "id": "how-does-property-safety-management-work"
+      },
+      {
+        "title": "What If a Check Finds a Problem?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A check may find a fault, such as an unsafe appliance, an unsatisfactory electrical report or damaged asbestos. The provider records it and recommends the work. We note the action in the schedule and the check is repeated or the record updated once the work is done. Repairs are separate from the check and are carried out by the right specialist."
+          }
+        ],
+        "id": "what-if-a-check-finds-a-problem"
+      },
+      {
+        "title": "What Problems Are Commonly Found?",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              {
+                "kind": "text",
+                "text": "Gas records that expired without anyone noticing"
+              },
+              {
+                "kind": "text",
+                "text": "Electrical reports that are out of date, or with open actions"
+              },
+              {
+                "kind": "text",
+                "text": "Fire risk assessments that were never reviewed"
+              },
+              {
+                "kind": "text",
+                "text": "No record of alarm testing at the start of a tenancy"
+              },
+              {
+                "kind": "text",
+                "text": "Certificates stored in different places, or lost"
+              },
+              {
+                "kind": "text",
+                "text": "No asbestos register for an older building"
+              },
+              {
+                "kind": "text",
+                "text": "No clear owner for each duty"
+              }
+            ]
+          }
+        ],
+        "id": "what-problems-are-commonly-found"
+      },
+      {
+        "title": "What Affects the Cost of Property Safety Management?",
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The cost depends on the number of properties, the number and type of checks, the age and size of each building, and how often visits are needed. The checks themselves are priced by the provider who carries them out. Ask for a clear price for each check, and what is included in the schedule and records."
+          }
+        ],
+        "id": "what-affects-the-cost-of-property-safety-management"
+      },
+      {
+        "title": "Property Safety Management Questions Answered",
+        "kind": "faq",
+        "id": "questions",
+        "questions": [
+          {
+            "question": "What is property safety management?",
+            "answer": {
+              "kind": "text",
+              "text": "Arranging and tracking the safety checks a property needs, such as gas, electrical, fire and asbestos, and keeping the certificates and renewal dates in one place."
+            }
+          },
+          {
+            "question": "Is property management worth it in London?",
+            "answer": {
+              "kind": "text",
+              "text": "That depends on your needs and is a separate decision. Property management covers rent, tenants and repairs. Property safety management covers the safety checks and records, and we do only that. Many landlords use it with or without a letting agent."
+            }
+          },
+          {
+            "question": "What are the safety regulations that landlords must follow in the UK?",
+            "answer": {
+              "kind": "text",
+              "text": "In England, they include an annual gas safety check, an electrical report at least every five years, smoke and carbon monoxide alarms, safe furnishings and fire safety in shared areas. Rules differ in Scotland, Wales and Northern Ireland."
+            }
+          },
+          {
+            "question": "How does it work for several properties?",
+            "answer": {
+              "kind": "text",
+              "text": "We review each property, list the checks it needs, arrange them and keep every date in one schedule, so you can see what is due and when."
+            }
+          },
+          {
+            "question": "Which checks can be included?",
+            "answer": {
+              "kind": "text",
+              "text": "Fire risk assessments, fire door inspections, alarms, electrical reports, PAT testing, gas safety checks, carbon monoxide alarms and asbestos surveys.",
+              "links": [
+                {
+                  "label": "Fire risk assessments",
+                  "href": "/fire-safety"
+                },
+                {
+                  "label": "electrical reports",
+                  "href": "/electrical-safety"
+                },
+                {
+                  "label": "gas safety checks",
+                  "href": "/gas-safety"
+                }
+              ]
+            }
+          },
+          {
+            "question": "How much does it cost?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the number of properties and checks. We confirm the price before any visit."
+            }
+          },
+          {
+            "question": "How much does a landlord typically pay for a gas safety certificate in London?",
+            "answer": {
+              "kind": "text",
+              "text": "It depends on the number of appliances and the flues. See our gas safety checks page for what affects the price.",
+              "links": [
+                {
+                  "label": "gas safety checks",
+                  "href": "/gas-safety/gas-safety-checks"
+                }
+              ]
+            }
+          },
+          {
+            "question": "Do I get one report or several?",
+            "answer": {
+              "kind": "text",
+              "text": "Each check produces its own certificate or report, because each is issued by a different provider. We file them together by property and keep the schedule."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Related Services",
+        "blocks": [],
+        "kind": "related",
+        "cards": [
+          {
+            "title": "Asbestos Management Survey",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "Find and record asbestos in an older building."
+              }
+            ],
+            "href": "/property-surveys/asbestos-management-survey"
+          },
+          {
+            "title": "Fire Risk Assessment",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "A whole-building review of fire safety."
+              }
+            ],
+            "href": "/fire-safety/fire-risk-assessment"
+          },
+          {
+            "title": "Residential EICR",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "An EICR for homes and rented properties."
+              }
+            ],
+            "href": "/electrical-safety/residential-eicr"
+          },
+          {
+            "title": "Gas Safety Checks",
+            "blocks": [
+              {
+                "kind": "text",
+                "text": "An annual check on gas appliances and flues."
+              }
+            ],
+            "href": "/gas-safety/gas-safety-checks"
+          }
+        ],
+        "id": "related-services"
+      }
+    ],
+    "quote": {
+      "title": "Request Property Safety Management",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Tell us how many properties you manage, where they are and which checks you already hold. We confirm scope and price before any visit. Prefer to talk? Call [phone number]."
+        }
+      ],
+      "formHeading": "Tell Us About Your Properties",
+      "credit": "Last updated 15 December 2026",
+      "button": "Request a Quote"
+    }
+  }
+}

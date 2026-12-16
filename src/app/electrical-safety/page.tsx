@@ -1,11 +1,9 @@
 import type { Metadata } from 'next';
 import { ElectricalSafetyPage } from '@/components/electrical-safety-page';
-import { electricalHub } from '@/content/electrical-safety';
+import { getServiceBrief } from '@/content/service-briefs';
 
-export const metadata: Metadata = {
-  title: electricalHub.title,
-  description: electricalHub.description,
-};
+const { title, description } = getServiceBrief('electrical-safety');
+export const metadata: Metadata = { title, description };
 
 export default function Page() {
   return <ElectricalSafetyPage />;

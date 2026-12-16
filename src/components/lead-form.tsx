@@ -6,7 +6,12 @@ import { audiences } from '@/content/audiences';
 import { Icon } from './icon';
 import styles from './lead-form.module.css';
 
-export function LeadForm({ initialService = '', quote = false, detailsFor }: { initialService?: string; quote?: boolean; detailsFor?: 'contact' | 'home' } = {}) {
+export function LeadForm({ initialService = '', quote = false, detailsFor, serviceQuote }: {
+  initialService?: string;
+  quote?: boolean;
+  detailsFor?: 'contact' | 'home';
+  serviceQuote?: { heading: string; button: string };
+} = {}) {
   const [ready, setReady] = useState(false);
   const [previewed, setPreviewed] = useState(false);
   const [selectedService, setSelectedService] = useState(initialService);
@@ -39,7 +44,7 @@ export function LeadForm({ initialService = '', quote = false, detailsFor }: { i
     };
   }, [initialService]);
 
-  const detailed = detailsFor !== undefined;
+  const detailed = detailsFor !== undefined || serviceQuote !== undefined;
   const serviceField = <>
     <label htmlFor="service">{detailed ? 'Service' : 'I need help with'}</label>
     <select id="service" name="service" required value={selectedService} onChange={event => { setSelectedService(event.target.value); setPreviewed(false); }}>
@@ -53,7 +58,7 @@ export function LeadForm({ initialService = '', quote = false, detailsFor }: { i
 
   return <form className={`lead-form${detailed ? ` ${styles.detailed}` : ''}`} method={detailed ? 'post' : undefined} onChange={detailed ? () => setPreviewed(false) : undefined} onSubmit={(event) => { event.preventDefault(); setPreviewed(true); }}>
     <div className="form-heading">
-      {detailsFor === 'home' ? <h3>Tell Us What Your Property Needs</h3> : detailsFor === 'contact' || quote ? <h2>Request a quote</h2> : <><span className="eyebrow">LET’S START WITH YOU</span><h3>What does your property need?</h3></>}
+      {serviceQuote ? <h3>{serviceQuote.heading}</h3> : detailsFor === 'home' ? <h3>Tell Us What Your Property Needs</h3> : detailsFor === 'contact' || quote ? <h2>Request a quote</h2> : <><span className="eyebrow">LET’S START WITH YOU</span><h3>What does your property need?</h3></>}
       {detailsFor === 'contact' && <p>Tell us about your property and what you need.</p>}
       <p>{detailed ? 'This form is a preview and does not send or store your details.' : quote ? 'Preview the callback form. Your details stay on this page.' : 'Try the callback journey. This preview does not send or save your details.'}</p>
     </div>
@@ -90,7 +95,7 @@ export function LeadForm({ initialService = '', quote = false, detailsFor }: { i
       <div className="form-row">{postcodeField}{phoneField}</div>
       {!quote && <p className="form-note">At launch, our AI agent will call to discuss your request. A callback request will not confirm a booking.</p>}
     </>}
-    <button className="button button-dark" type="submit" disabled={(quote || detailed) && !ready}>{detailsFor === 'home' ? 'Get a Quote' : detailed ? 'Request a Quote' : 'Preview my callback request'} <Icon name="arrow" /></button>
+    <button className="button button-dark" type="submit" disabled={(quote || detailed) && !ready}>{serviceQuote?.button ?? (detailsFor === 'home' ? 'Get a Quote' : detailed ? 'Request a Quote' : 'Preview my callback request')} <Icon name="arrow" /></button>
     {detailed && <p className={styles.paymentNote}>No payment now. We confirm the price before any booking.</p>}
     <p role="status" className="form-status">{previewed ? 'Preview complete. No request was sent, no details were stored and no call will be made.' : 'Demo only · No payment or booking'}</p>
   </form>;

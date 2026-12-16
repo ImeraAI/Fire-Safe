@@ -6,7 +6,7 @@ type CostBlock =
 type CostSection = { id: string; title: string; blocks: CostBlock[] };
 
 export const costIntro = "Most London landlords pay about £80 to £120 for a gas safety check, £130 to £350 for an EICR and from about £300 for a fire risk assessment. This guide gives typical London prices for every check we arrange, what changes the price, and what a quote should include. Figures are indicative ranges drawn from published UK price guides and provider quotes, reviewed December 2026. We confirm your price before any work is booked.";
-export const costReview = "Reviewed by [name and qualification] · Prices reviewed December 2026 · Next review March 2027";
+export const costReview = "Last updated 15 December 2026 · Prices reviewed December 2026 · Next review March 2027";
 export const costFaqTitle = "Cost Guide FAQs";
 
 export const costSections: CostSection[] = [

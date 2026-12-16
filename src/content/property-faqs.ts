@@ -2,7 +2,7 @@ type FaqLink = { label: string; href: string };
 type Faq = { question: string; answer: string; links?: FaqLink[] };
 type FaqSection = { id: string; title: string; intro?: string; questions: Faq[] };
 
-export const faqIntro = "Answers to the questions London landlords, agents, business owners and homeowners ask most about fire, electrical and gas safety checks and property surveys. Prices are typical London ranges, and we confirm the price before any work is booked. Last reviewed [date]. For fuller price breakdowns see our Cost Guides and Safety Guides.";
+export const faqIntro = "Answers to the questions London landlords, agents, business owners and homeowners ask most about fire, electrical and gas safety checks and property surveys. Prices are typical London ranges, and we confirm the price before any work is booked. Last updated 15 December 2026. For fuller price breakdowns see our Cost Guides and Safety Guides.";
 export const faqQuote = {
   "title": "Get a Quote for Your Property Safety Checks",
   "body": "Tell us your postcode, building type and the checks you need. We help you arrange the right fire, gas and electrical checks with suitable professionals, and we confirm scope and price before any work starts. No payment when you enquire. Get a quote. More reading: Cost Guides and Safety Guides."

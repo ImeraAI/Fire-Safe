@@ -6,7 +6,7 @@ type ArticleBlock =
 type ArticleSection = { id: string; title: string; blocks: ArticleBlock[] };
 
 export const articleIntro = ["The new rules for landlords in 2026 changed tenancy law in England on 1 May 2026, but they did not change the core safety certificate rules. You still need a gas safety record every 12 months, an EICR at least every five years, working smoke and carbon monoxide alarms, and a valid EPC. What has changed is the paperwork around those checks: Section 21 has ended, tenancies now roll on, a landlord database is arriving from late 2026, and a higher EPC standard is planned for 1 October 2030.", "This guide separates what has already happened from what is coming, shows which safety rules are unchanged, and ends with a checklist you can work through property by property. It covers private rented homes in England and points out where Wales, Scotland and Northern Ireland differ. It is general information, not legal advice, so check GOV.UK for your own situation."];
-export const articleByline = "By [author name and credentials] · Reviewed by [name and qualification] · Last updated [date]";
+export const articleByline = "Last updated 15 December 2026";
 export const articleQuote = {
   "title": "Arrange Your Landlord Safety Checks",
   "body": "The new rules for landlords in 2026 add paperwork, but the safety checks themselves stay the same. Tell us your postcode, property type and the checks you need, and we connect you with suitable providers, with scope and price agreed before any work is booked. There is no payment when you enquire. Get a quote and keep your renewal dates together with our landlord compliance checklist in the Safety Guides."
